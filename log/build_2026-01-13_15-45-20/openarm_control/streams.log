@@ -1,0 +1,29 @@
+[1.209s] Invoking command in '/home/xm/final_ws/build/openarm_control': PYTHONPATH=/home/xm/final_ws/install/openarm_control/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 setup.py develop --prefix /home/xm/final_ws/install/openarm_control --editable --build-directory /home/xm/final_ws/build/openarm_control/build --no-deps install_data --install-dir /home/xm/final_ws/install/openarm_control
+[1.776s] running develop
+[1.778s] /usr/lib/python3/dist-packages/setuptools/command/easy_install.py:158: EasyInstallDeprecationWarning: easy_install command is deprecated. Use build and pip and other standards-based tools.
+[1.778s]   warnings.warn(
+[1.780s] /usr/lib/python3/dist-packages/setuptools/command/install.py:34: SetuptoolsDeprecationWarning: setup.py install is deprecated. Use build and pip and other standards-based tools.
+[1.780s]   warnings.warn(
+[2.253s] running egg_info
+[2.266s] creating openarm_control.egg-info
+[2.276s] writing openarm_control.egg-info/PKG-INFO
+[2.276s] writing dependency_links to openarm_control.egg-info/dependency_links.txt
+[2.276s] writing entry points to openarm_control.egg-info/entry_points.txt
+[2.276s] writing requirements to openarm_control.egg-info/requires.txt
+[2.276s] writing top-level names to openarm_control.egg-info/top_level.txt
+[2.276s] writing manifest file 'openarm_control.egg-info/SOURCES.txt'
+[2.350s] reading manifest file 'openarm_control.egg-info/SOURCES.txt'
+[2.350s] writing manifest file 'openarm_control.egg-info/SOURCES.txt'
+[2.350s] running build_ext
+[2.350s] Creating /home/xm/final_ws/install/openarm_control/lib/python3.10/site-packages/openarm-control.egg-link (link to .)
+[2.350s] Installing openarm_control_node script to /home/xm/final_ws/install/openarm_control/lib/openarm_control
+[2.350s] Installing send_left_arm_goal script to /home/xm/final_ws/install/openarm_control/lib/openarm_control
+[2.350s] 
+[2.350s] Installed /home/xm/final_ws/build/openarm_control
+[2.350s] running install_data
+[2.351s] creating /home/xm/final_ws/install/openarm_control/share/ament_index
+[2.351s] creating /home/xm/final_ws/install/openarm_control/share/ament_index/resource_index
+[2.351s] creating /home/xm/final_ws/install/openarm_control/share/ament_index/resource_index/packages
+[2.351s] copying resource/openarm_control -> /home/xm/final_ws/install/openarm_control/share/ament_index/resource_index/packages
+[2.351s] copying package.xml -> /home/xm/final_ws/install/openarm_control/share/openarm_control
+[2.399s] Invoked command in '/home/xm/final_ws/build/openarm_control' returned '0': PYTHONPATH=/home/xm/final_ws/install/openarm_control/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 setup.py develop --prefix /home/xm/final_ws/install/openarm_control --editable --build-directory /home/xm/final_ws/build/openarm_control/build --no-deps install_data --install-dir /home/xm/final_ws/install/openarm_control

@@ -1,0 +1,107 @@
+[0.049s] Invoking command in '/home/xm/final_ws/build/openarm_description': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake /home/xm/final_ws/src/openarm_description -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/xm/final_ws/install/openarm_description
+[0.149s] -- The C compiler identification is GNU 11.2.0
+[0.223s] -- The CXX compiler identification is GNU 11.2.0
+[0.232s] -- Detecting C compiler ABI info
+[0.445s] -- Detecting C compiler ABI info - done
+[0.451s] -- Check for working C compiler: /usr/bin/cc - skipped
+[0.452s] -- Detecting C compile features
+[0.453s] -- Detecting C compile features - done
+[0.456s] -- Detecting CXX compiler ABI info
+[0.786s] -- Detecting CXX compiler ABI info - done
+[0.797s] -- Check for working CXX compiler: /usr/bin/c++ - skipped
+[0.797s] -- Detecting CXX compile features
+[0.798s] -- Detecting CXX compile features - done
+[0.808s] -- Found ament_cmake: 1.3.2 (/opt/ros/humble/share/ament_cmake/cmake)
+[1.374s] -- Found Python3: /usr/bin/python3.10 (found version "3.10.4") found components: Interpreter 
+[1.465s] -- Override CMake install command with custom implementation using symlinks instead of copying resources
+[1.638s] -- Found ament_lint_auto: 0.12.4 (/opt/ros/humble/share/ament_lint_auto/cmake)
+[1.939s] -- Added test 'flake8' to check Python code syntax and style conventions
+[2.008s] -- Added test 'lint_cmake' to check CMake code style
+[2.012s] -- Added test 'pep257' to check Python code against some of the docstring style conventions in PEP 257
+[2.012s] -- Added test 'xmllint' to check XML markup files
+[2.033s] -- Configuring done
+[2.099s] -- Generating done
+[2.099s] -- Build files have been written to: /home/xm/final_ws/build/openarm_description
+[2.121s] Invoked command in '/home/xm/final_ws/build/openarm_description' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake /home/xm/final_ws/src/openarm_description -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/xm/final_ws/install/openarm_description
+[2.121s] Invoking command in '/home/xm/final_ws/build/openarm_description': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/xm/final_ws/build/openarm_description -- -j6 -l6
+[2.414s] Invoked command in '/home/xm/final_ws/build/openarm_description' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/xm/final_ws/build/openarm_description -- -j6 -l6
+[2.577s] Invoking command in '/home/xm/final_ws/build/openarm_description': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --install /home/xm/final_ws/build/openarm_description
+[2.597s] -- Install configuration: ""
+[2.598s] -- Execute custom install script
+[2.602s] -- Symlinking: /home/xm/final_ws/install/openarm_description/share/openarm_description/launch/display_openarm.launch.py
+[2.614s] -- Symlinking: /home/xm/final_ws/install/openarm_description/share/openarm_description/meshes/arm/v10/collision/link0_symp.stl
+[2.639s] -- Symlinking: /home/xm/final_ws/install/openarm_description/share/openarm_description/meshes/arm/v10/collision/link1_symp.stl
+[2.651s] -- Symlinking: /home/xm/final_ws/install/openarm_description/share/openarm_description/meshes/arm/v10/collision/link2_symp.stl
+[2.662s] -- Symlinking: /home/xm/final_ws/install/openarm_description/share/openarm_description/meshes/arm/v10/collision/link3_symp.stl
+[2.706s] -- Symlinking: /home/xm/final_ws/install/openarm_description/share/openarm_description/meshes/arm/v10/collision/link4_symp.stl
+[2.766s] -- Symlinking: /home/xm/final_ws/install/openarm_description/share/openarm_description/meshes/arm/v10/collision/link5_symp.stl
+[2.795s] -- Symlinking: /home/xm/final_ws/install/openarm_description/share/openarm_description/meshes/arm/v10/collision/link6_symp.stl
+[2.818s] -- Symlinking: /home/xm/final_ws/install/openarm_description/share/openarm_description/meshes/arm/v10/collision/link7_symp.stl
+[2.844s] -- Symlinking: /home/xm/final_ws/install/openarm_description/share/openarm_description/meshes/arm/v10/visual/link0.dae
+[2.856s] -- Symlinking: /home/xm/final_ws/install/openarm_description/share/openarm_description/meshes/arm/v10/visual/link0.stl
+[2.868s] -- Symlinking: /home/xm/final_ws/install/openarm_description/share/openarm_description/meshes/arm/v10/visual/link1.dae
+[2.892s] -- Symlinking: /home/xm/final_ws/install/openarm_description/share/openarm_description/meshes/arm/v10/visual/link1.stl
+[3.027s] -- Symlinking: /home/xm/final_ws/install/openarm_description/share/openarm_description/meshes/arm/v10/visual/link2.dae
+[3.028s] -- Symlinking: /home/xm/final_ws/install/openarm_description/share/openarm_description/meshes/arm/v10/visual/link2.stl
+[3.066s] -- Symlinking: /home/xm/final_ws/install/openarm_description/share/openarm_description/meshes/arm/v10/visual/link3.dae
+[3.098s] -- Symlinking: /home/xm/final_ws/install/openarm_description/share/openarm_description/meshes/arm/v10/visual/link3.stl
+[3.214s] -- Symlinking: /home/xm/final_ws/install/openarm_description/share/openarm_description/meshes/arm/v10/visual/link4.dae
+[3.215s] -- Symlinking: /home/xm/final_ws/install/openarm_description/share/openarm_description/meshes/arm/v10/visual/link4.stl
+[3.235s] -- Symlinking: /home/xm/final_ws/install/openarm_description/share/openarm_description/meshes/arm/v10/visual/link5.dae
+[3.275s] -- Symlinking: /home/xm/final_ws/install/openarm_description/share/openarm_description/meshes/arm/v10/visual/link5.stl
+[3.301s] -- Symlinking: /home/xm/final_ws/install/openarm_description/share/openarm_description/meshes/arm/v10/visual/link6.dae
+[3.335s] -- Symlinking: /home/xm/final_ws/install/openarm_description/share/openarm_description/meshes/arm/v10/visual/link6.stl
+[3.369s] -- Symlinking: /home/xm/final_ws/install/openarm_description/share/openarm_description/meshes/arm/v10/visual/link7.dae
+[3.399s] -- Symlinking: /home/xm/final_ws/install/openarm_description/share/openarm_description/meshes/arm/v10/visual/link7.stl
+[3.411s] -- Symlinking: /home/xm/final_ws/install/openarm_description/share/openarm_description/meshes/body/v10/collision/body_link0_symp.stl
+[3.446s] -- Symlinking: /home/xm/final_ws/install/openarm_description/share/openarm_description/meshes/body/v10/visual/body_link0.dae
+[3.462s] -- Symlinking: /home/xm/final_ws/install/openarm_description/share/openarm_description/meshes/body/v10/visual/body_link0.stl
+[3.477s] -- Symlinking: /home/xm/final_ws/install/openarm_description/share/openarm_description/meshes/ee/openarm_hand/collision/finger.stl
+[3.549s] -- Symlinking: /home/xm/final_ws/install/openarm_description/share/openarm_description/meshes/ee/openarm_hand/collision/hand.stl
+[3.565s] -- Symlinking: /home/xm/final_ws/install/openarm_description/share/openarm_description/meshes/ee/openarm_hand/visual/finger.dae
+[3.615s] -- Symlinking: /home/xm/final_ws/install/openarm_description/share/openarm_description/meshes/ee/openarm_hand/visual/finger.stl
+[3.656s] -- Symlinking: /home/xm/final_ws/install/openarm_description/share/openarm_description/meshes/ee/openarm_hand/visual/hand.dae
+[3.676s] -- Symlinking: /home/xm/final_ws/install/openarm_description/share/openarm_description/rviz/arm_only.rviz
+[3.738s] -- Symlinking: /home/xm/final_ws/install/openarm_description/share/openarm_description/rviz/bimanual.rviz
+[3.760s] -- Symlinking: /home/xm/final_ws/install/openarm_description/share/openarm_description/urdf/arm/openarm_arm.xacro
+[3.817s] -- Symlinking: /home/xm/final_ws/install/openarm_description/share/openarm_description/urdf/arm/openarm_macro.xacro
+[3.867s] -- Symlinking: /home/xm/final_ws/install/openarm_description/share/openarm_description/urdf/body/openarm_body.xacro
+[3.886s] -- Symlinking: /home/xm/final_ws/install/openarm_description/share/openarm_description/urdf/body/openarm_body_macro.xacro
+[3.914s] -- Symlinking: /home/xm/final_ws/install/openarm_description/share/openarm_description/urdf/ee/ee_with_one_link.xacro
+[3.949s] -- Symlinking: /home/xm/final_ws/install/openarm_description/share/openarm_description/urdf/ee/openarm_hand.xacro
+[3.965s] -- Symlinking: /home/xm/final_ws/install/openarm_description/share/openarm_description/urdf/ee/openarm_hand_arguments.xacro
+[3.976s] -- Symlinking: /home/xm/final_ws/install/openarm_description/share/openarm_description/urdf/ee/openarm_hand_macro.xacro
+[4.010s] -- Symlinking: /home/xm/final_ws/install/openarm_description/share/openarm_description/urdf/robot/openarm.bimanual.urdf
+[4.022s] -- Symlinking: /home/xm/final_ws/install/openarm_description/share/openarm_description/urdf/robot/openarm_fixed.urdf
+[4.047s] -- Symlinking: /home/xm/final_ws/install/openarm_description/share/openarm_description/urdf/robot/openarm_robot.xacro
+[4.057s] -- Symlinking: /home/xm/final_ws/install/openarm_description/share/openarm_description/urdf/robot/v10.urdf.xacro
+[4.161s] -- Symlinking: /home/xm/final_ws/install/openarm_description/share/openarm_description/urdf/ros2_control/openarm.bimanual.ros2_control.xacro
+[4.161s] -- Symlinking: /home/xm/final_ws/install/openarm_description/share/openarm_description/urdf/ros2_control/openarm.ros2_control.xacro
+[4.161s] -- Symlinking: /home/xm/final_ws/install/openarm_description/share/openarm_description/config/arm/v10/inertials.yaml
+[4.161s] -- Symlinking: /home/xm/final_ws/install/openarm_description/share/openarm_description/config/arm/v10/joint_limits.yaml
+[4.161s] -- Symlinking: /home/xm/final_ws/install/openarm_description/share/openarm_description/config/arm/v10/kinematics.yaml
+[4.161s] -- Symlinking: /home/xm/final_ws/install/openarm_description/share/openarm_description/config/arm/v10/kinematics_link.yaml
+[4.161s] -- Symlinking: /home/xm/final_ws/install/openarm_description/share/openarm_description/config/arm/v10/kinematics_offset.yaml
+[4.161s] -- Symlinking: /home/xm/final_ws/install/openarm_description/share/openarm_description/config/body/v10/inertials.yaml
+[4.161s] -- Symlinking: /home/xm/final_ws/install/openarm_description/share/openarm_description/config/body/v10/kinematics.yaml
+[4.162s] -- Symlinking: /home/xm/final_ws/install/openarm_description/share/openarm_description/config/body/v10/kinematics_link.yaml
+[4.162s] -- Symlinking: /home/xm/final_ws/install/openarm_description/share/openarm_description/config/hand/openarm_hand/inertials.yaml
+[4.162s] -- Symlinking: /home/xm/final_ws/install/openarm_description/share/openarm_description/config/hand/openarm_hand/joint_limits.yaml
+[4.162s] -- Symlinking: /home/xm/final_ws/install/openarm_description/share/openarm_description/config/hand/openarm_hand/kinematics.yaml
+[4.163s] -- Symlinking: /home/xm/final_ws/install/openarm_description/share/openarm_description/config/hand/openarm_hand/kinematics_link.yaml
+[4.211s] -- Symlinking: /home/xm/final_ws/install/openarm_description/share/ament_index/resource_index/package_run_dependencies/openarm_description
+[4.231s] -- Symlinking: /home/xm/final_ws/install/openarm_description/share/ament_index/resource_index/parent_prefix_path/openarm_description
+[4.336s] -- Symlinking: /home/xm/final_ws/install/openarm_description/share/openarm_description/environment/ament_prefix_path.sh
+[4.601s] -- Symlinking: /home/xm/final_ws/install/openarm_description/share/openarm_description/environment/ament_prefix_path.dsv
+[4.601s] -- Symlinking: /home/xm/final_ws/install/openarm_description/share/openarm_description/environment/path.sh
+[4.601s] -- Symlinking: /home/xm/final_ws/install/openarm_description/share/openarm_description/environment/path.dsv
+[4.601s] -- Symlinking: /home/xm/final_ws/install/openarm_description/share/openarm_description/local_setup.bash
+[4.601s] -- Symlinking: /home/xm/final_ws/install/openarm_description/share/openarm_description/local_setup.sh
+[4.601s] -- Symlinking: /home/xm/final_ws/install/openarm_description/share/openarm_description/local_setup.zsh
+[4.601s] -- Symlinking: /home/xm/final_ws/install/openarm_description/share/openarm_description/local_setup.dsv
+[4.602s] -- Symlinking: /home/xm/final_ws/install/openarm_description/share/openarm_description/package.dsv
+[4.602s] -- Symlinking: /home/xm/final_ws/install/openarm_description/share/ament_index/resource_index/packages/openarm_description
+[4.602s] -- Symlinking: /home/xm/final_ws/install/openarm_description/share/openarm_description/cmake/openarm_descriptionConfig.cmake
+[4.602s] -- Symlinking: /home/xm/final_ws/install/openarm_description/share/openarm_description/cmake/openarm_descriptionConfig-version.cmake
+[4.602s] -- Symlinking: /home/xm/final_ws/install/openarm_description/share/openarm_description/package.xml
+[4.603s] Invoked command in '/home/xm/final_ws/build/openarm_description' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --install /home/xm/final_ws/build/openarm_description

@@ -1,0 +1,31 @@
+[1.189s] Invoking command in '/home/xm/final_ws/build/openarm_control': PYTHONPATH=/home/xm/final_ws/install/openarm_control/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 setup.py develop --prefix /home/xm/final_ws/install/openarm_control --uninstall --editable --build-directory /home/xm/final_ws/build/openarm_control/build
+[2.234s] running develop
+[2.235s] /usr/lib/python3/dist-packages/setuptools/command/easy_install.py:158: EasyInstallDeprecationWarning: easy_install command is deprecated. Use build and pip and other standards-based tools.
+[2.235s]   warnings.warn(
+[2.235s] /usr/lib/python3/dist-packages/setuptools/command/install.py:34: SetuptoolsDeprecationWarning: setup.py install is deprecated. Use build and pip and other standards-based tools.
+[2.235s]   warnings.warn(
+[2.593s] Invoked command in '/home/xm/final_ws/build/openarm_control' returned '0': PYTHONPATH=/home/xm/final_ws/install/openarm_control/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 setup.py develop --prefix /home/xm/final_ws/install/openarm_control --uninstall --editable --build-directory /home/xm/final_ws/build/openarm_control/build
+[2.593s] Invoking command in '/home/xm/final_ws/src/openarm_control': PYTHONPATH=/home/xm/final_ws/install/openarm_control/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 setup.py egg_info --egg-base ../../build/openarm_control build --build-base /home/xm/final_ws/build/openarm_control/build install --prefix /home/xm/final_ws/install/openarm_control --record /home/xm/final_ws/build/openarm_control/install.log --single-version-externally-managed
+[2.886s] running egg_info
+[2.887s] writing ../../build/openarm_control/openarm_control.egg-info/PKG-INFO
+[2.887s] writing dependency_links to ../../build/openarm_control/openarm_control.egg-info/dependency_links.txt
+[2.899s] writing entry points to ../../build/openarm_control/openarm_control.egg-info/entry_points.txt
+[2.899s] writing requirements to ../../build/openarm_control/openarm_control.egg-info/requires.txt
+[2.899s] writing top-level names to ../../build/openarm_control/openarm_control.egg-info/top_level.txt
+[2.901s] reading manifest file '../../build/openarm_control/openarm_control.egg-info/SOURCES.txt'
+[2.901s] writing manifest file '../../build/openarm_control/openarm_control.egg-info/SOURCES.txt'
+[2.901s] running build
+[2.901s] running build_py
+[2.901s] running install
+[2.902s] /usr/lib/python3/dist-packages/setuptools/command/install.py:34: SetuptoolsDeprecationWarning: setup.py install is deprecated. Use build and pip and other standards-based tools.
+[2.902s]   warnings.warn(
+[2.902s] running install_lib
+[2.914s] running install_data
+[2.914s] running install_egg_info
+[2.914s] removing '/home/xm/final_ws/install/openarm_control/lib/python3.10/site-packages/openarm_control-0.0.0-py3.10.egg-info' (and everything under it)
+[2.927s] Copying ../../build/openarm_control/openarm_control.egg-info to /home/xm/final_ws/install/openarm_control/lib/python3.10/site-packages/openarm_control-0.0.0-py3.10.egg-info
+[2.928s] running install_scripts
+[3.075s] Installing openarm_control_node script to /home/xm/final_ws/install/openarm_control/lib/openarm_control
+[3.075s] Installing send_left_arm_goal script to /home/xm/final_ws/install/openarm_control/lib/openarm_control
+[3.075s] writing list of installed files to '/home/xm/final_ws/build/openarm_control/install.log'
+[3.075s] Invoked command in '/home/xm/final_ws/src/openarm_control' returned '0': PYTHONPATH=/home/xm/final_ws/install/openarm_control/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 setup.py egg_info --egg-base ../../build/openarm_control build --build-base /home/xm/final_ws/build/openarm_control/build install --prefix /home/xm/final_ws/install/openarm_control --record /home/xm/final_ws/build/openarm_control/install.log --single-version-externally-managed

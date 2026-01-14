@@ -1,0 +1,4 @@
+[console_scripts]
+openarm_control_node = openarm_control.openarm_node:main
+send_left_arm_goal = openarm_control.send_joint_goal:main
+

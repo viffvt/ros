@@ -1,0 +1,4 @@
+Invoking command in '/home/xm/final_ws/build/ompl': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/xm/final_ws/build/ompl -- -j6 -l6
+Invoked command in '/home/xm/final_ws/build/ompl' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/xm/final_ws/build/ompl -- -j6 -l6
+Invoking command in '/home/xm/final_ws/build/ompl': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --install /home/xm/final_ws/build/ompl
+Invoked command in '/home/xm/final_ws/build/ompl' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --install /home/xm/final_ws/build/ompl

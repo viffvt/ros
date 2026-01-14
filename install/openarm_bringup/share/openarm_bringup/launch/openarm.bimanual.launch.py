@@ -1,0 +1,1 @@
+/home/xm/final_ws/src/openarm_ros2/openarm_bringup/launch/openarm.bimanual.launch.py

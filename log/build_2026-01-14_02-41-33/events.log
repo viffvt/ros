@@ -1,0 +1,819 @@
+[0.000000] (-) TimerEvent: {}
+[0.002058] (ompl) JobQueued: {'identifier': 'ompl', 'dependencies': OrderedDict()}
+[0.002725] (openarm_bringup) JobQueued: {'identifier': 'openarm_bringup', 'dependencies': OrderedDict()}
+[0.002810] (openarm_control) JobQueued: {'identifier': 'openarm_control', 'dependencies': OrderedDict()}
+[0.002824] (openarm_description) JobQueued: {'identifier': 'openarm_description', 'dependencies': OrderedDict()}
+[0.002833] (openarm_hardware) JobQueued: {'identifier': 'openarm_hardware', 'dependencies': OrderedDict()}
+[0.002841] (openarm) JobQueued: {'identifier': 'openarm', 'dependencies': OrderedDict([('openarm_bringup', '/home/xm/final_ws/install/openarm_bringup'), ('openarm_description', '/home/xm/final_ws/install/openarm_description'), ('openarm_hardware', '/home/xm/final_ws/install/openarm_hardware')])}
+[0.002853] (openarm_moveit_config) JobQueued: {'identifier': 'openarm_moveit_config', 'dependencies': OrderedDict([('openarm_description', '/home/xm/final_ws/install/openarm_description')])}
+[0.002863] (openarm_description) JobStarted: {'identifier': 'openarm_description'}
+[0.018948] (openarm_bringup) JobStarted: {'identifier': 'openarm_bringup'}
+[0.038653] (openarm_hardware) JobStarted: {'identifier': 'openarm_hardware'}
+[0.054050] (ompl) JobStarted: {'identifier': 'ompl'}
+[0.078529] (openarm_control) JobStarted: {'identifier': 'openarm_control'}
+[0.142736] (-) TimerEvent: {}
+[0.161705] (openarm_description) JobProgress: {'identifier': 'openarm_description', 'progress': 'cmake'}
+[0.163618] (openarm_description) JobProgress: {'identifier': 'openarm_description', 'progress': 'build'}
+[0.163740] (openarm_description) Command: {'cmd': ['/usr/bin/cmake', '--build', '/home/xm/final_ws/build/openarm_description', '--', '-j6', '-l6'], 'cwd': '/home/xm/final_ws/build/openarm_description', 'env': OrderedDict([('HOSTNAME', 'xm'), ('SHLVL', '1'), ('LD_LIBRARY_PATH', '/home/xm/final_ws/install/openarm_hardware/lib:/home/xm/final_ws/install/ompl/lib:/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib'), ('HOME', '/root'), ('OLDPWD', '/home/xm'), ('ROS_PYTHON_VERSION', '3'), ('COLCON_PREFIX_PATH', '/home/xm/final_ws/install'), ('ROS_DISTRO', 'humble'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('PKG_CONFIG_PATH', '/home/xm/final_ws/install/ompl/lib/x86_64-linux-gnu/pkgconfig:/home/xm/final_ws/install/ompl/lib/pkgconfig'), ('TERM', 'xterm'), ('ROS_LOCALHOST_ONLY', '0'), ('PATH', '/home/xm/final_ws/install/ompl/bin:/opt/ros/humble/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/scripts/bin/'), ('DISPLAY', 'unix:0'), ('LANG', 'C.UTF-8'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('AMENT_PREFIX_PATH', '/home/xm/final_ws/install/openarm_moveit_config:/home/xm/final_ws/install/openarm:/home/xm/final_ws/install/openarm_hardware:/home/xm/final_ws/install/openarm_description:/home/xm/final_ws/install/openarm_control:/home/xm/final_ws/install/openarm_bringup:/opt/ros/humble'), ('PWD', '/home/xm/final_ws/build/openarm_description'), ('LC_ALL', 'C.UTF-8'), ('PYTHONPATH', '/home/xm/final_ws/install/openarm_control/lib/python3.10/site-packages:/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('COLCON', '1'), ('CMAKE_PREFIX_PATH', '/home/xm/final_ws/install/openarm_moveit_config:/home/xm/final_ws/install/openarm:/home/xm/final_ws/install/openarm_hardware:/home/xm/final_ws/install/openarm_description:/home/xm/final_ws/install/openarm_bringup:/home/xm/final_ws/install/ompl:/home/xm/final_ws/install/openarm_control:/opt/ros/humble')]), 'shell': False}
+[0.196621] (openarm_bringup) JobProgress: {'identifier': 'openarm_bringup', 'progress': 'cmake'}
+[0.196738] (openarm_bringup) JobProgress: {'identifier': 'openarm_bringup', 'progress': 'build'}
+[0.196792] (openarm_bringup) Command: {'cmd': ['/usr/bin/cmake', '--build', '/home/xm/final_ws/build/openarm_bringup', '--', '-j6', '-l6'], 'cwd': '/home/xm/final_ws/build/openarm_bringup', 'env': OrderedDict([('HOSTNAME', 'xm'), ('SHLVL', '1'), ('LD_LIBRARY_PATH', '/home/xm/final_ws/install/openarm_hardware/lib:/home/xm/final_ws/install/ompl/lib:/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib'), ('HOME', '/root'), ('OLDPWD', '/home/xm'), ('ROS_PYTHON_VERSION', '3'), ('COLCON_PREFIX_PATH', '/home/xm/final_ws/install'), ('ROS_DISTRO', 'humble'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('PKG_CONFIG_PATH', '/home/xm/final_ws/install/ompl/lib/x86_64-linux-gnu/pkgconfig:/home/xm/final_ws/install/ompl/lib/pkgconfig'), ('TERM', 'xterm'), ('ROS_LOCALHOST_ONLY', '0'), ('PATH', '/home/xm/final_ws/install/ompl/bin:/opt/ros/humble/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/scripts/bin/'), ('DISPLAY', 'unix:0'), ('LANG', 'C.UTF-8'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('AMENT_PREFIX_PATH', '/home/xm/final_ws/install/openarm_moveit_config:/home/xm/final_ws/install/openarm:/home/xm/final_ws/install/openarm_hardware:/home/xm/final_ws/install/openarm_description:/home/xm/final_ws/install/openarm_control:/home/xm/final_ws/install/openarm_bringup:/opt/ros/humble'), ('PWD', '/home/xm/final_ws/build/openarm_bringup'), ('LC_ALL', 'C.UTF-8'), ('PYTHONPATH', '/home/xm/final_ws/install/openarm_control/lib/python3.10/site-packages:/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('COLCON', '1'), ('CMAKE_PREFIX_PATH', '/home/xm/final_ws/install/openarm_moveit_config:/home/xm/final_ws/install/openarm:/home/xm/final_ws/install/openarm_hardware:/home/xm/final_ws/install/openarm_description:/home/xm/final_ws/install/openarm_bringup:/home/xm/final_ws/install/ompl:/home/xm/final_ws/install/openarm_control:/opt/ros/humble')]), 'shell': False}
+[0.248482] (-) TimerEvent: {}
+[0.261397] (openarm_hardware) JobProgress: {'identifier': 'openarm_hardware', 'progress': 'cmake'}
+[0.261549] (openarm_hardware) JobProgress: {'identifier': 'openarm_hardware', 'progress': 'build'}
+[0.261571] (openarm_hardware) Command: {'cmd': ['/usr/bin/cmake', '--build', '/home/xm/final_ws/build/openarm_hardware', '--', '-j6', '-l6'], 'cwd': '/home/xm/final_ws/build/openarm_hardware', 'env': OrderedDict([('HOSTNAME', 'xm'), ('SHLVL', '1'), ('LD_LIBRARY_PATH', '/home/xm/final_ws/install/openarm_hardware/lib:/home/xm/final_ws/install/ompl/lib:/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib'), ('HOME', '/root'), ('OLDPWD', '/home/xm'), ('ROS_PYTHON_VERSION', '3'), ('COLCON_PREFIX_PATH', '/home/xm/final_ws/install'), ('ROS_DISTRO', 'humble'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('PKG_CONFIG_PATH', '/home/xm/final_ws/install/ompl/lib/x86_64-linux-gnu/pkgconfig:/home/xm/final_ws/install/ompl/lib/pkgconfig'), ('TERM', 'xterm'), ('ROS_LOCALHOST_ONLY', '0'), ('PATH', '/home/xm/final_ws/install/ompl/bin:/opt/ros/humble/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/scripts/bin/'), ('DISPLAY', 'unix:0'), ('LANG', 'C.UTF-8'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('AMENT_PREFIX_PATH', '/home/xm/final_ws/install/openarm_moveit_config:/home/xm/final_ws/install/openarm:/home/xm/final_ws/install/openarm_hardware:/home/xm/final_ws/install/openarm_description:/home/xm/final_ws/install/openarm_control:/home/xm/final_ws/install/openarm_bringup:/opt/ros/humble'), ('PWD', '/home/xm/final_ws/build/openarm_hardware'), ('LC_ALL', 'C.UTF-8'), ('PYTHONPATH', '/home/xm/final_ws/install/openarm_control/lib/python3.10/site-packages:/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('COLCON', '1'), ('CMAKE_PREFIX_PATH', '/home/xm/final_ws/install/openarm_moveit_config:/home/xm/final_ws/install/openarm:/home/xm/final_ws/install/openarm_hardware:/home/xm/final_ws/install/openarm_description:/home/xm/final_ws/install/openarm_bringup:/home/xm/final_ws/install/ompl:/home/xm/final_ws/install/openarm_control:/opt/ros/humble')]), 'shell': False}
+[0.281512] (ompl) JobProgress: {'identifier': 'ompl', 'progress': 'cmake'}
+[0.281582] (ompl) JobProgress: {'identifier': 'ompl', 'progress': 'build'}
+[0.281596] (ompl) Command: {'cmd': ['/usr/bin/cmake', '--build', '/home/xm/final_ws/build/ompl', '--', '-j6', '-l6'], 'cwd': '/home/xm/final_ws/build/ompl', 'env': OrderedDict([('HOSTNAME', 'xm'), ('SHLVL', '1'), ('LD_LIBRARY_PATH', '/home/xm/final_ws/install/openarm_hardware/lib:/home/xm/final_ws/install/ompl/lib:/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib'), ('HOME', '/root'), ('OLDPWD', '/home/xm'), ('ROS_PYTHON_VERSION', '3'), ('COLCON_PREFIX_PATH', '/home/xm/final_ws/install'), ('ROS_DISTRO', 'humble'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('PKG_CONFIG_PATH', '/home/xm/final_ws/install/ompl/lib/x86_64-linux-gnu/pkgconfig:/home/xm/final_ws/install/ompl/lib/pkgconfig'), ('TERM', 'xterm'), ('ROS_LOCALHOST_ONLY', '0'), ('PATH', '/home/xm/final_ws/install/ompl/bin:/opt/ros/humble/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/scripts/bin/'), ('DISPLAY', 'unix:0'), ('LANG', 'C.UTF-8'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('AMENT_PREFIX_PATH', '/home/xm/final_ws/install/openarm_moveit_config:/home/xm/final_ws/install/openarm:/home/xm/final_ws/install/openarm_hardware:/home/xm/final_ws/install/openarm_description:/home/xm/final_ws/install/openarm_control:/home/xm/final_ws/install/openarm_bringup:/opt/ros/humble'), ('PWD', '/home/xm/final_ws/build/ompl'), ('LC_ALL', 'C.UTF-8'), ('PYTHONPATH', '/home/xm/final_ws/install/openarm_control/lib/python3.10/site-packages:/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('COLCON', '1'), ('CMAKE_PREFIX_PATH', '/home/xm/final_ws/install/openarm_moveit_config:/home/xm/final_ws/install/openarm:/home/xm/final_ws/install/openarm_hardware:/home/xm/final_ws/install/openarm_description:/home/xm/final_ws/install/openarm_bringup:/home/xm/final_ws/install/ompl:/home/xm/final_ws/install/openarm_control:/opt/ros/humble')]), 'shell': False}
+[0.350838] (-) TimerEvent: {}
+[0.459777] (-) TimerEvent: {}
+[0.480894] (openarm_hardware) StdoutLine: {'line': b'[ 41%] Built target openarm_hardware\n'}
+[0.481742] (openarm_hardware) StdoutLine: {'line': b'[ 58%] Built target gmock_main\n'}
+[0.482366] (openarm_hardware) StdoutLine: {'line': b'[ 83%] Built target gmock\n'}
+[0.482576] (openarm_hardware) StdoutLine: {'line': b'[100%] Built target test_openarm_hardware\n'}
+[0.484244] (openarm_bringup) CommandEnded: {'returncode': 0}
+[0.486487] (openarm_description) CommandEnded: {'returncode': 0}
+[0.494066] (openarm_hardware) CommandEnded: {'returncode': 0}
+[0.561633] (-) TimerEvent: {}
+[0.622130] (openarm_bringup) JobProgress: {'identifier': 'openarm_bringup', 'progress': 'install'}
+[0.647806] (openarm_bringup) Command: {'cmd': ['/usr/bin/cmake', '--install', '/home/xm/final_ws/build/openarm_bringup'], 'cwd': '/home/xm/final_ws/build/openarm_bringup', 'env': OrderedDict([('HOSTNAME', 'xm'), ('SHLVL', '1'), ('LD_LIBRARY_PATH', '/home/xm/final_ws/install/openarm_hardware/lib:/home/xm/final_ws/install/ompl/lib:/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib'), ('HOME', '/root'), ('OLDPWD', '/home/xm'), ('ROS_PYTHON_VERSION', '3'), ('COLCON_PREFIX_PATH', '/home/xm/final_ws/install'), ('ROS_DISTRO', 'humble'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('PKG_CONFIG_PATH', '/home/xm/final_ws/install/ompl/lib/x86_64-linux-gnu/pkgconfig:/home/xm/final_ws/install/ompl/lib/pkgconfig'), ('TERM', 'xterm'), ('ROS_LOCALHOST_ONLY', '0'), ('PATH', '/home/xm/final_ws/install/ompl/bin:/opt/ros/humble/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/scripts/bin/'), ('DISPLAY', 'unix:0'), ('LANG', 'C.UTF-8'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('AMENT_PREFIX_PATH', '/home/xm/final_ws/install/openarm_moveit_config:/home/xm/final_ws/install/openarm:/home/xm/final_ws/install/openarm_hardware:/home/xm/final_ws/install/openarm_description:/home/xm/final_ws/install/openarm_control:/home/xm/final_ws/install/openarm_bringup:/opt/ros/humble'), ('PWD', '/home/xm/final_ws/build/openarm_bringup'), ('LC_ALL', 'C.UTF-8'), ('PYTHONPATH', '/home/xm/final_ws/install/openarm_control/lib/python3.10/site-packages:/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('COLCON', '1'), ('CMAKE_PREFIX_PATH', '/home/xm/final_ws/install/openarm_moveit_config:/home/xm/final_ws/install/openarm:/home/xm/final_ws/install/openarm_hardware:/home/xm/final_ws/install/openarm_description:/home/xm/final_ws/install/openarm_bringup:/home/xm/final_ws/install/ompl:/home/xm/final_ws/install/openarm_control:/opt/ros/humble')]), 'shell': False}
+[0.653655] (openarm_description) JobProgress: {'identifier': 'openarm_description', 'progress': 'install'}
+[0.653746] (openarm_description) Command: {'cmd': ['/usr/bin/cmake', '--install', '/home/xm/final_ws/build/openarm_description'], 'cwd': '/home/xm/final_ws/build/openarm_description', 'env': OrderedDict([('HOSTNAME', 'xm'), ('SHLVL', '1'), ('LD_LIBRARY_PATH', '/home/xm/final_ws/install/openarm_hardware/lib:/home/xm/final_ws/install/ompl/lib:/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib'), ('HOME', '/root'), ('OLDPWD', '/home/xm'), ('ROS_PYTHON_VERSION', '3'), ('COLCON_PREFIX_PATH', '/home/xm/final_ws/install'), ('ROS_DISTRO', 'humble'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('PKG_CONFIG_PATH', '/home/xm/final_ws/install/ompl/lib/x86_64-linux-gnu/pkgconfig:/home/xm/final_ws/install/ompl/lib/pkgconfig'), ('TERM', 'xterm'), ('ROS_LOCALHOST_ONLY', '0'), ('PATH', '/home/xm/final_ws/install/ompl/bin:/opt/ros/humble/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/scripts/bin/'), ('DISPLAY', 'unix:0'), ('LANG', 'C.UTF-8'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('AMENT_PREFIX_PATH', '/home/xm/final_ws/install/openarm_moveit_config:/home/xm/final_ws/install/openarm:/home/xm/final_ws/install/openarm_hardware:/home/xm/final_ws/install/openarm_description:/home/xm/final_ws/install/openarm_control:/home/xm/final_ws/install/openarm_bringup:/opt/ros/humble'), ('PWD', '/home/xm/final_ws/build/openarm_description'), ('LC_ALL', 'C.UTF-8'), ('PYTHONPATH', '/home/xm/final_ws/install/openarm_control/lib/python3.10/site-packages:/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('COLCON', '1'), ('CMAKE_PREFIX_PATH', '/home/xm/final_ws/install/openarm_moveit_config:/home/xm/final_ws/install/openarm:/home/xm/final_ws/install/openarm_hardware:/home/xm/final_ws/install/openarm_description:/home/xm/final_ws/install/openarm_bringup:/home/xm/final_ws/install/ompl:/home/xm/final_ws/install/openarm_control:/opt/ros/humble')]), 'shell': False}
+[0.654509] (openarm_bringup) StdoutLine: {'line': b'-- Install configuration: ""\n'}
+[0.655052] (openarm_bringup) StdoutLine: {'line': b'-- Execute custom install script\n'}
+[0.655558] (openarm_bringup) StdoutLine: {'line': b'-- Up-to-date symlink: /home/xm/final_ws/install/openarm_bringup/share/openarm_bringup/launch/openarm.bimanual.launch.py\n'}
+[0.657580] (openarm_bringup) StdoutLine: {'line': b'-- Up-to-date symlink: /home/xm/final_ws/install/openarm_bringup/share/openarm_bringup/launch/openarm.launch.py\n'}
+[0.657677] (openarm_bringup) StdoutLine: {'line': b'-- Up-to-date symlink: /home/xm/final_ws/install/openarm_bringup/share/openarm_bringup/config/v10_controllers/openarm_v10_bimanual_controllers.yaml\n'}
+[0.657720] (openarm_bringup) StdoutLine: {'line': b'-- Up-to-date symlink: /home/xm/final_ws/install/openarm_bringup/share/openarm_bringup/config/v10_controllers/openarm_v10_bimanual_controllers_wildcard.yaml\n'}
+[0.657752] (openarm_bringup) StdoutLine: {'line': b'-- Up-to-date symlink: /home/xm/final_ws/install/openarm_bringup/share/openarm_bringup/config/v10_controllers/openarm_v10_controllers.yaml\n'}
+[0.657781] (openarm_bringup) StdoutLine: {'line': b'-- Up-to-date symlink: /home/xm/final_ws/install/openarm_bringup/share/ament_index/resource_index/package_run_dependencies/openarm_bringup\n'}
+[0.657807] (openarm_bringup) StdoutLine: {'line': b'-- Up-to-date symlink: /home/xm/final_ws/install/openarm_bringup/share/ament_index/resource_index/parent_prefix_path/openarm_bringup\n'}
+[0.657832] (openarm_bringup) StdoutLine: {'line': b'-- Up-to-date symlink: /home/xm/final_ws/install/openarm_bringup/share/openarm_bringup/environment/ament_prefix_path.sh\n'}
+[0.657858] (openarm_bringup) StdoutLine: {'line': b'-- Up-to-date symlink: /home/xm/final_ws/install/openarm_bringup/share/openarm_bringup/environment/ament_prefix_path.dsv\n'}
+[0.657883] (openarm_bringup) StdoutLine: {'line': b'-- Up-to-date symlink: /home/xm/final_ws/install/openarm_bringup/share/openarm_bringup/environment/path.sh\n'}
+[0.657909] (openarm_bringup) StdoutLine: {'line': b'-- Up-to-date symlink: /home/xm/final_ws/install/openarm_bringup/share/openarm_bringup/environment/path.dsv\n'}
+[0.657934] (openarm_bringup) StdoutLine: {'line': b'-- Up-to-date symlink: /home/xm/final_ws/install/openarm_bringup/share/openarm_bringup/local_setup.bash\n'}
+[0.657959] (openarm_bringup) StdoutLine: {'line': b'-- Up-to-date symlink: /home/xm/final_ws/install/openarm_bringup/share/openarm_bringup/local_setup.sh\n'}
+[0.657984] (openarm_bringup) StdoutLine: {'line': b'-- Up-to-date symlink: /home/xm/final_ws/install/openarm_bringup/share/openarm_bringup/local_setup.zsh\n'}
+[0.658008] (openarm_bringup) StdoutLine: {'line': b'-- Up-to-date symlink: /home/xm/final_ws/install/openarm_bringup/share/openarm_bringup/local_setup.dsv\n'}
+[0.658032] (openarm_bringup) StdoutLine: {'line': b'-- Symlinking: /home/xm/final_ws/install/openarm_bringup/share/openarm_bringup/package.dsv\n'}
+[0.663689] (-) TimerEvent: {}
+[0.667667] (openarm_description) StdoutLine: {'line': b'-- Install configuration: ""\n'}
+[0.669219] (openarm_description) StdoutLine: {'line': b'-- Execute custom install script\n'}
+[0.670033] (openarm_description) StdoutLine: {'line': b'-- Up-to-date symlink: /home/xm/final_ws/install/openarm_description/share/openarm_description/launch/display_openarm.launch.py\n'}
+[0.670282] (openarm_description) StdoutLine: {'line': b'-- Up-to-date symlink: /home/xm/final_ws/install/openarm_description/share/openarm_description/meshes/arm/v10/collision/link0_symp.stl\n'}
+[0.670657] (openarm_description) StdoutLine: {'line': b'-- Up-to-date symlink: /home/xm/final_ws/install/openarm_description/share/openarm_description/meshes/arm/v10/collision/link1_symp.stl\n'}
+[0.670716] (openarm_description) StdoutLine: {'line': b'-- Up-to-date symlink: /home/xm/final_ws/install/openarm_description/share/openarm_description/meshes/arm/v10/collision/link2_symp.stl\n'}
+[0.671186] (openarm_description) StdoutLine: {'line': b'-- Up-to-date symlink: /home/xm/final_ws/install/openarm_description/share/openarm_description/meshes/arm/v10/collision/link3_symp.stl\n'}
+[0.671281] (openarm_description) StdoutLine: {'line': b'-- Up-to-date symlink: /home/xm/final_ws/install/openarm_description/share/openarm_description/meshes/arm/v10/collision/link4_symp.stl\n'}
+[0.671355] (openarm_description) StdoutLine: {'line': b'-- Up-to-date symlink: /home/xm/final_ws/install/openarm_description/share/openarm_description/meshes/arm/v10/collision/link5_symp.stl\n'}
+[0.672050] (openarm_description) StdoutLine: {'line': b'-- Up-to-date symlink: /home/xm/final_ws/install/openarm_description/share/openarm_description/meshes/arm/v10/collision/link6_symp.stl\n'}
+[0.672145] (openarm_description) StdoutLine: {'line': b'-- Up-to-date symlink: /home/xm/final_ws/install/openarm_description/share/openarm_description/meshes/arm/v10/collision/link7_symp.stl\n'}
+[0.672176] (openarm_description) StdoutLine: {'line': b'-- Up-to-date symlink: /home/xm/final_ws/install/openarm_description/share/openarm_description/meshes/arm/v10/visual/link0.dae\n'}
+[0.672598] (openarm_description) StdoutLine: {'line': b'-- Up-to-date symlink: /home/xm/final_ws/install/openarm_description/share/openarm_description/meshes/arm/v10/visual/link0.stl\n'}
+[0.672691] (openarm_description) StdoutLine: {'line': b'-- Up-to-date symlink: /home/xm/final_ws/install/openarm_description/share/openarm_description/meshes/arm/v10/visual/link1.dae\n'}
+[0.673228] (openarm_description) StdoutLine: {'line': b'-- Up-to-date symlink: /home/xm/final_ws/install/openarm_description/share/openarm_description/meshes/arm/v10/visual/link1.stl\n'}
+[0.673312] (openarm_description) StdoutLine: {'line': b'-- Up-to-date symlink: /home/xm/final_ws/install/openarm_description/share/openarm_description/meshes/arm/v10/visual/link2.dae\n'}
+[0.673995] (openarm_description) StdoutLine: {'line': b'-- Up-to-date symlink: /home/xm/final_ws/install/openarm_description/share/openarm_description/meshes/arm/v10/visual/link2.stl\n'}
+[0.674100] (openarm_description) StdoutLine: {'line': b'-- Up-to-date symlink: /home/xm/final_ws/install/openarm_description/share/openarm_description/meshes/arm/v10/visual/link3.dae\n'}
+[0.674218] (openarm_description) StdoutLine: {'line': b'-- Up-to-date symlink: /home/xm/final_ws/install/openarm_description/share/openarm_description/meshes/arm/v10/visual/link3.stl\n'}
+[0.674458] (openarm_description) StdoutLine: {'line': b'-- Up-to-date symlink: /home/xm/final_ws/install/openarm_description/share/openarm_description/meshes/arm/v10/visual/link4.dae\n'}
+[0.674750] (openarm_description) StdoutLine: {'line': b'-- Up-to-date symlink: /home/xm/final_ws/install/openarm_description/share/openarm_description/meshes/arm/v10/visual/link4.stl\n'}
+[0.683111] (openarm_bringup) StdoutLine: {'line': b'-- Up-to-date symlink: /home/xm/final_ws/install/openarm_bringup/share/ament_index/resource_index/packages/openarm_bringup\n'}
+[0.683792] (openarm_bringup) StdoutLine: {'line': b'-- Up-to-date symlink: /home/xm/final_ws/install/openarm_bringup/share/openarm_bringup/cmake/openarm_bringupConfig.cmake\n'}
+[0.683900] (openarm_bringup) StdoutLine: {'line': b'-- Up-to-date symlink: /home/xm/final_ws/install/openarm_bringup/share/openarm_bringup/cmake/openarm_bringupConfig-version.cmake\n'}
+[0.683984] (openarm_bringup) StdoutLine: {'line': b'-- Up-to-date symlink: /home/xm/final_ws/install/openarm_bringup/share/openarm_bringup/package.xml\n'}
+[0.689051] (openarm_description) StdoutLine: {'line': b'-- Up-to-date symlink: /home/xm/final_ws/install/openarm_description/share/openarm_description/meshes/arm/v10/visual/link5.dae\n'}
+[0.689287] (openarm_description) StdoutLine: {'line': b'-- Up-to-date symlink: /home/xm/final_ws/install/openarm_description/share/openarm_description/meshes/arm/v10/visual/link5.stl\n'}
+[0.689396] (openarm_description) StdoutLine: {'line': b'-- Up-to-date symlink: /home/xm/final_ws/install/openarm_description/share/openarm_description/meshes/arm/v10/visual/link6.dae\n'}
+[0.691149] (openarm_description) StdoutLine: {'line': b'-- Up-to-date symlink: /home/xm/final_ws/install/openarm_description/share/openarm_description/meshes/arm/v10/visual/link6.stl\n'}
+[0.691186] (openarm_description) StdoutLine: {'line': b'-- Up-to-date symlink: /home/xm/final_ws/install/openarm_description/share/openarm_description/meshes/arm/v10/visual/link7.dae\n'}
+[0.691226] (openarm_description) StdoutLine: {'line': b'-- Up-to-date symlink: /home/xm/final_ws/install/openarm_description/share/openarm_description/meshes/arm/v10/visual/link7.stl\n'}
+[0.691252] (openarm_description) StdoutLine: {'line': b'-- Up-to-date symlink: /home/xm/final_ws/install/openarm_description/share/openarm_description/meshes/body/v10/collision/body_link0_symp.stl\n'}
+[0.691283] (openarm_description) StdoutLine: {'line': b'-- Up-to-date symlink: /home/xm/final_ws/install/openarm_description/share/openarm_description/meshes/body/v10/visual/body_link0.dae\n'}
+[0.691309] (openarm_description) StdoutLine: {'line': b'-- Up-to-date symlink: /home/xm/final_ws/install/openarm_description/share/openarm_description/meshes/body/v10/visual/body_link0.stl\n'}
+[0.691334] (openarm_description) StdoutLine: {'line': b'-- Up-to-date symlink: /home/xm/final_ws/install/openarm_description/share/openarm_description/meshes/ee/openarm_hand/collision/finger.stl\n'}
+[0.691359] (openarm_description) StdoutLine: {'line': b'-- Up-to-date symlink: /home/xm/final_ws/install/openarm_description/share/openarm_description/meshes/ee/openarm_hand/collision/hand.stl\n'}
+[0.691383] (openarm_description) StdoutLine: {'line': b'-- Up-to-date symlink: /home/xm/final_ws/install/openarm_description/share/openarm_description/meshes/ee/openarm_hand/visual/finger.dae\n'}
+[0.691413] (openarm_description) StdoutLine: {'line': b'-- Up-to-date symlink: /home/xm/final_ws/install/openarm_description/share/openarm_description/meshes/ee/openarm_hand/visual/finger.stl\n'}
+[0.691438] (openarm_description) StdoutLine: {'line': b'-- Up-to-date symlink: /home/xm/final_ws/install/openarm_description/share/openarm_description/meshes/ee/openarm_hand/visual/hand.dae\n'}
+[0.691463] (openarm_description) StdoutLine: {'line': b'-- Up-to-date symlink: /home/xm/final_ws/install/openarm_description/share/openarm_description/rviz/arm_only.rviz\n'}
+[0.691490] (openarm_description) StdoutLine: {'line': b'-- Up-to-date symlink: /home/xm/final_ws/install/openarm_description/share/openarm_description/rviz/bimanual.rviz\n'}
+[0.691520] (openarm_description) StdoutLine: {'line': b'-- Up-to-date symlink: /home/xm/final_ws/install/openarm_description/share/openarm_description/urdf/arm/openarm_arm.xacro\n'}
+[0.691548] (openarm_description) StdoutLine: {'line': b'-- Up-to-date symlink: /home/xm/final_ws/install/openarm_description/share/openarm_description/urdf/arm/openarm_macro.xacro\n'}
+[0.691573] (openarm_description) StdoutLine: {'line': b'-- Up-to-date symlink: /home/xm/final_ws/install/openarm_description/share/openarm_description/urdf/body/openarm_body.xacro\n'}
+[0.693183] (openarm_description) StdoutLine: {'line': b'-- Up-to-date symlink: /home/xm/final_ws/install/openarm_description/share/openarm_description/urdf/body/openarm_body_macro.xacro\n'}
+[0.693348] (openarm_description) StdoutLine: {'line': b'-- Up-to-date symlink: /home/xm/final_ws/install/openarm_description/share/openarm_description/urdf/ee/ee_with_one_link.xacro\n'}
+[0.693558] (openarm_description) StdoutLine: {'line': b'-- Up-to-date symlink: /home/xm/final_ws/install/openarm_description/share/openarm_description/urdf/ee/openarm_hand.xacro\n'}
+[0.693602] (openarm_description) StdoutLine: {'line': b'-- Up-to-date symlink: /home/xm/final_ws/install/openarm_description/share/openarm_description/urdf/ee/openarm_hand_arguments.xacro\n'}
+[0.693632] (openarm_description) StdoutLine: {'line': b'-- Up-to-date symlink: /home/xm/final_ws/install/openarm_description/share/openarm_description/urdf/ee/openarm_hand_macro.xacro\n'}
+[0.693660] (openarm_description) StdoutLine: {'line': b'-- Up-to-date symlink: /home/xm/final_ws/install/openarm_description/share/openarm_description/urdf/robot/openarm.bimanual.urdf\n'}
+[0.693686] (openarm_description) StdoutLine: {'line': b'-- Up-to-date symlink: /home/xm/final_ws/install/openarm_description/share/openarm_description/urdf/robot/openarm_fixed.urdf\n'}
+[0.693712] (openarm_description) StdoutLine: {'line': b'-- Up-to-date symlink: /home/xm/final_ws/install/openarm_description/share/openarm_description/urdf/robot/openarm_robot.xacro\n'}
+[0.693738] (openarm_description) StdoutLine: {'line': b'-- Up-to-date symlink: /home/xm/final_ws/install/openarm_description/share/openarm_description/urdf/robot/v10.urdf.xacro\n'}
+[0.693765] (openarm_description) StdoutLine: {'line': b'-- Up-to-date symlink: /home/xm/final_ws/install/openarm_description/share/openarm_description/urdf/ros2_control/openarm.bimanual.ros2_control.xacro\n'}
+[0.693803] (openarm_description) StdoutLine: {'line': b'-- Up-to-date symlink: /home/xm/final_ws/install/openarm_description/share/openarm_description/urdf/ros2_control/openarm.ros2_control.xacro\n'}
+[0.693828] (openarm_description) StdoutLine: {'line': b'-- Up-to-date symlink: /home/xm/final_ws/install/openarm_description/share/openarm_description/config/arm/v10/inertials.yaml\n'}
+[0.693853] (openarm_description) StdoutLine: {'line': b'-- Up-to-date symlink: /home/xm/final_ws/install/openarm_description/share/openarm_description/config/arm/v10/joint_limits.yaml\n'}
+[0.693877] (openarm_description) StdoutLine: {'line': b'-- Up-to-date symlink: /home/xm/final_ws/install/openarm_description/share/openarm_description/config/arm/v10/kinematics.yaml\n'}
+[0.693902] (openarm_description) StdoutLine: {'line': b'-- Up-to-date symlink: /home/xm/final_ws/install/openarm_description/share/openarm_description/config/arm/v10/kinematics_link.yaml\n'}
+[0.693927] (openarm_description) StdoutLine: {'line': b'-- Up-to-date symlink: /home/xm/final_ws/install/openarm_description/share/openarm_description/config/arm/v10/kinematics_offset.yaml\n'}
+[0.693955] (openarm_description) StdoutLine: {'line': b'-- Up-to-date symlink: /home/xm/final_ws/install/openarm_description/share/openarm_description/config/body/v10/inertials.yaml\n'}
+[0.693981] (openarm_description) StdoutLine: {'line': b'-- Up-to-date symlink: /home/xm/final_ws/install/openarm_description/share/openarm_description/config/body/v10/kinematics.yaml\n'}
+[0.694133] (openarm_description) StdoutLine: {'line': b'-- Up-to-date symlink: /home/xm/final_ws/install/openarm_description/share/openarm_description/config/body/v10/kinematics_link.yaml\n'}
+[0.694172] (openarm_description) StdoutLine: {'line': b'-- Up-to-date symlink: /home/xm/final_ws/install/openarm_description/share/openarm_description/config/hand/openarm_hand/inertials.yaml\n'}
+[0.694202] (openarm_description) StdoutLine: {'line': b'-- Up-to-date symlink: /home/xm/final_ws/install/openarm_description/share/openarm_description/config/hand/openarm_hand/joint_limits.yaml\n'}
+[0.694229] (openarm_description) StdoutLine: {'line': b'-- Up-to-date symlink: /home/xm/final_ws/install/openarm_description/share/openarm_description/config/hand/openarm_hand/kinematics.yaml\n'}
+[0.694256] (openarm_description) StdoutLine: {'line': b'-- Up-to-date symlink: /home/xm/final_ws/install/openarm_description/share/openarm_description/config/hand/openarm_hand/kinematics_link.yaml\n'}
+[0.694283] (openarm_description) StdoutLine: {'line': b'-- Up-to-date symlink: /home/xm/final_ws/install/openarm_description/share/ament_index/resource_index/package_run_dependencies/openarm_description\n'}
+[0.694311] (openarm_bringup) CommandEnded: {'returncode': 0}
+[0.694467] (openarm_description) StdoutLine: {'line': b'-- Up-to-date symlink: /home/xm/final_ws/install/openarm_description/share/ament_index/resource_index/parent_prefix_path/openarm_description\n'}
+[0.694510] (openarm_description) StdoutLine: {'line': b'-- Up-to-date symlink: /home/xm/final_ws/install/openarm_description/share/openarm_description/environment/ament_prefix_path.sh\n'}
+[0.694539] (openarm_description) StdoutLine: {'line': b'-- Up-to-date symlink: /home/xm/final_ws/install/openarm_description/share/openarm_description/environment/ament_prefix_path.dsv\n'}
+[0.694567] (openarm_description) StdoutLine: {'line': b'-- Up-to-date symlink: /home/xm/final_ws/install/openarm_description/share/openarm_description/environment/path.sh\n'}
+[0.694594] (openarm_description) StdoutLine: {'line': b'-- Up-to-date symlink: /home/xm/final_ws/install/openarm_description/share/openarm_description/environment/path.dsv\n'}
+[0.694621] (openarm_description) StdoutLine: {'line': b'-- Up-to-date symlink: /home/xm/final_ws/install/openarm_description/share/openarm_description/local_setup.bash\n'}
+[0.694647] (openarm_description) StdoutLine: {'line': b'-- Up-to-date symlink: /home/xm/final_ws/install/openarm_description/share/openarm_description/local_setup.sh\n'}
+[0.700820] (openarm_description) StdoutLine: {'line': b'-- Up-to-date symlink: /home/xm/final_ws/install/openarm_description/share/openarm_description/local_setup.zsh\n'}
+[0.700881] (openarm_description) StdoutLine: {'line': b'-- Up-to-date symlink: /home/xm/final_ws/install/openarm_description/share/openarm_description/local_setup.dsv\n'}
+[0.700913] (openarm_description) StdoutLine: {'line': b'-- Symlinking: /home/xm/final_ws/install/openarm_description/share/openarm_description/package.dsv\n'}
+[0.736635] (openarm_description) StdoutLine: {'line': b'-- Up-to-date symlink: /home/xm/final_ws/install/openarm_description/share/ament_index/resource_index/packages/openarm_description\n'}
+[0.740702] (openarm_description) StdoutLine: {'line': b'-- Up-to-date symlink: /home/xm/final_ws/install/openarm_description/share/openarm_description/cmake/openarm_descriptionConfig.cmake\n'}
+[0.741757] (openarm_description) StdoutLine: {'line': b'-- Up-to-date symlink: /home/xm/final_ws/install/openarm_description/share/openarm_description/cmake/openarm_descriptionConfig-version.cmake\n'}
+[0.742340] (openarm_description) StdoutLine: {'line': b'-- Up-to-date symlink: /home/xm/final_ws/install/openarm_description/share/openarm_description/package.xml\n'}
+[0.752577] (openarm_hardware) JobProgress: {'identifier': 'openarm_hardware', 'progress': 'install'}
+[0.752839] (openarm_hardware) Command: {'cmd': ['/usr/bin/cmake', '--install', '/home/xm/final_ws/build/openarm_hardware'], 'cwd': '/home/xm/final_ws/build/openarm_hardware', 'env': OrderedDict([('HOSTNAME', 'xm'), ('SHLVL', '1'), ('LD_LIBRARY_PATH', '/home/xm/final_ws/install/openarm_hardware/lib:/home/xm/final_ws/install/ompl/lib:/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib'), ('HOME', '/root'), ('OLDPWD', '/home/xm'), ('ROS_PYTHON_VERSION', '3'), ('COLCON_PREFIX_PATH', '/home/xm/final_ws/install'), ('ROS_DISTRO', 'humble'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('PKG_CONFIG_PATH', '/home/xm/final_ws/install/ompl/lib/x86_64-linux-gnu/pkgconfig:/home/xm/final_ws/install/ompl/lib/pkgconfig'), ('TERM', 'xterm'), ('ROS_LOCALHOST_ONLY', '0'), ('PATH', '/home/xm/final_ws/install/ompl/bin:/opt/ros/humble/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/scripts/bin/'), ('DISPLAY', 'unix:0'), ('LANG', 'C.UTF-8'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('AMENT_PREFIX_PATH', '/home/xm/final_ws/install/openarm_moveit_config:/home/xm/final_ws/install/openarm:/home/xm/final_ws/install/openarm_hardware:/home/xm/final_ws/install/openarm_description:/home/xm/final_ws/install/openarm_control:/home/xm/final_ws/install/openarm_bringup:/opt/ros/humble'), ('PWD', '/home/xm/final_ws/build/openarm_hardware'), ('LC_ALL', 'C.UTF-8'), ('PYTHONPATH', '/home/xm/final_ws/install/openarm_control/lib/python3.10/site-packages:/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('COLCON', '1'), ('CMAKE_PREFIX_PATH', '/home/xm/final_ws/install/openarm_moveit_config:/home/xm/final_ws/install/openarm:/home/xm/final_ws/install/openarm_hardware:/home/xm/final_ws/install/openarm_description:/home/xm/final_ws/install/openarm_bringup:/home/xm/final_ws/install/ompl:/home/xm/final_ws/install/openarm_control:/opt/ros/humble')]), 'shell': False}
+[0.760866] (openarm_description) CommandEnded: {'returncode': 0}
+[0.764231] (-) TimerEvent: {}
+[0.764635] (openarm_hardware) StdoutLine: {'line': b'-- Install configuration: ""\n'}
+[0.773727] (openarm_hardware) StdoutLine: {'line': b'-- Execute custom install script\n'}
+[0.776647] (openarm_hardware) StdoutLine: {'line': b'-- Up-to-date symlink: /home/xm/final_ws/install/openarm_hardware/share/openarm_hardware//openarm_hardware.xml\n'}
+[0.777153] (openarm_hardware) StdoutLine: {'line': b'-- Up-to-date symlink: /home/xm/final_ws/install/openarm_hardware/lib/libopenarm_hardware.so\n'}
+[0.777238] (openarm_hardware) StdoutLine: {'line': b'-- Up-to-date symlink: /home/xm/final_ws/install/openarm_hardware/include/openarm_hardware/canbus.hpp\n'}
+[0.777314] (openarm_hardware) StdoutLine: {'line': b'-- Up-to-date symlink: /home/xm/final_ws/install/openarm_hardware/include/openarm_hardware/motor.hpp\n'}
+[0.777452] (openarm_hardware) StdoutLine: {'line': b'-- Up-to-date symlink: /home/xm/final_ws/install/openarm_hardware/include/openarm_hardware/motor_control.hpp\n'}
+[0.777625] (openarm_hardware) StdoutLine: {'line': b'-- Up-to-date symlink: /home/xm/final_ws/install/openarm_hardware/include/openarm_hardware/openarm_hardware.hpp\n'}
+[0.777730] (openarm_hardware) StdoutLine: {'line': b'-- Up-to-date symlink: /home/xm/final_ws/install/openarm_hardware/include/openarm_hardware/visibility_control.h\n'}
+[0.777829] (openarm_hardware) StdoutLine: {'line': b'-- Up-to-date symlink: /home/xm/final_ws/install/openarm_hardware/share/openarm_hardware/environment/library_path.sh\n'}
+[0.777907] (openarm_hardware) StdoutLine: {'line': b'-- Up-to-date symlink: /home/xm/final_ws/install/openarm_hardware/share/openarm_hardware/environment/library_path.dsv\n'}
+[0.777979] (openarm_hardware) StdoutLine: {'line': b'-- Up-to-date symlink: /home/xm/final_ws/install/openarm_hardware/share/ament_index/resource_index/package_run_dependencies/openarm_hardware\n'}
+[0.778010] (openarm_hardware) StdoutLine: {'line': b'-- Up-to-date symlink: /home/xm/final_ws/install/openarm_hardware/share/ament_index/resource_index/parent_prefix_path/openarm_hardware\n'}
+[0.778096] (openarm_hardware) StdoutLine: {'line': b'-- Up-to-date symlink: /home/xm/final_ws/install/openarm_hardware/share/openarm_hardware/environment/ament_prefix_path.sh\n'}
+[0.778200] (openarm_hardware) StdoutLine: {'line': b'-- Up-to-date symlink: /home/xm/final_ws/install/openarm_hardware/share/openarm_hardware/environment/ament_prefix_path.dsv\n'}
+[0.778302] (openarm_hardware) StdoutLine: {'line': b'-- Up-to-date symlink: /home/xm/final_ws/install/openarm_hardware/share/openarm_hardware/environment/path.sh\n'}
+[0.778955] (openarm_hardware) StdoutLine: {'line': b'-- Up-to-date symlink: /home/xm/final_ws/install/openarm_hardware/share/openarm_hardware/environment/path.dsv\n'}
+[0.779067] (openarm_hardware) StdoutLine: {'line': b'-- Up-to-date symlink: /home/xm/final_ws/install/openarm_hardware/share/openarm_hardware/local_setup.bash\n'}
+[0.779166] (openarm_hardware) StdoutLine: {'line': b'-- Up-to-date symlink: /home/xm/final_ws/install/openarm_hardware/share/openarm_hardware/local_setup.sh\n'}
+[0.779243] (openarm_hardware) StdoutLine: {'line': b'-- Up-to-date symlink: /home/xm/final_ws/install/openarm_hardware/share/openarm_hardware/local_setup.zsh\n'}
+[0.779354] (openarm_hardware) StdoutLine: {'line': b'-- Up-to-date symlink: /home/xm/final_ws/install/openarm_hardware/share/openarm_hardware/local_setup.dsv\n'}
+[0.779457] (openarm_hardware) StdoutLine: {'line': b'-- Symlinking: /home/xm/final_ws/install/openarm_hardware/share/openarm_hardware/package.dsv\n'}
+[0.781725] (openarm_hardware) StdoutLine: {'line': b'-- Up-to-date symlink: /home/xm/final_ws/install/openarm_hardware/share/ament_index/resource_index/packages/openarm_hardware\n'}
+[0.785645] (openarm_hardware) StdoutLine: {'line': b'-- Up-to-date symlink: /home/xm/final_ws/install/openarm_hardware/share/ament_index/resource_index/hardware_interface__pluginlib__plugin/openarm_hardware\n'}
+[0.785943] (openarm_hardware) StdoutLine: {'line': b'-- Up-to-date symlink: /home/xm/final_ws/install/openarm_hardware/share/openarm_hardware/cmake/ament_cmake_export_include_directories-extras.cmake\n'}
+[0.786030] (openarm_hardware) StdoutLine: {'line': b'-- Up-to-date symlink: /home/xm/final_ws/install/openarm_hardware/share/openarm_hardware/cmake/ament_cmake_export_libraries-extras.cmake\n'}
+[0.786137] (openarm_hardware) StdoutLine: {'line': b'-- Up-to-date symlink: /home/xm/final_ws/install/openarm_hardware/share/openarm_hardware/cmake/ament_cmake_export_dependencies-extras.cmake\n'}
+[0.787639] (openarm_hardware) StdoutLine: {'line': b'-- Up-to-date symlink: /home/xm/final_ws/install/openarm_hardware/share/openarm_hardware/cmake/openarm_hardwareConfig.cmake\n'}
+[0.791076] (openarm_hardware) StdoutLine: {'line': b'-- Up-to-date symlink: /home/xm/final_ws/install/openarm_hardware/share/openarm_hardware/cmake/openarm_hardwareConfig-version.cmake\n'}
+[0.791128] (openarm_hardware) StdoutLine: {'line': b'-- Up-to-date symlink: /home/xm/final_ws/install/openarm_hardware/share/openarm_hardware/package.xml\n'}
+[0.815816] (ompl) StdoutLine: {'line': b'[ 65%] Built target ompl\n'}
+[0.847980] (openarm_hardware) CommandEnded: {'returncode': 0}
+[0.865315] (-) TimerEvent: {}
+[0.902163] (ompl) StdoutLine: {'line': b'[ 65%] Built target test_heap\n'}
+[0.902860] (ompl) StdoutLine: {'line': b'[ 66%] Built target test_adjacency_list\n'}
+[0.905243] (ompl) StdoutLine: {'line': b'[ 67%] Built target test_grid\n'}
+[0.981071] (ompl) StdoutLine: {'line': b'[ 67%] Built target test_gridb\n'}
+[0.981260] (-) TimerEvent: {}
+[0.981810] (ompl) StdoutLine: {'line': b'[ 68%] Built target test_pdf\n'}
+[0.986757] (ompl) StdoutLine: {'line': b'[ 69%] Built target test_nearestneighbors\n'}
+[0.993181] (ompl) StdoutLine: {'line': b'[ 70%] Built target test_random\n'}
+[1.015491] (openarm_description) JobEnded: {'identifier': 'openarm_description', 'rc': 0}
+[1.037098] (ompl) StdoutLine: {'line': b'[ 71%] Built target test_halton_sampling\n'}
+[1.040915] (openarm_bringup) JobEnded: {'identifier': 'openarm_bringup', 'rc': 0}
+[1.050121] (openarm_moveit_config) JobStarted: {'identifier': 'openarm_moveit_config'}
+[1.050212] (ompl) StdoutLine: {'line': b'[ 72%] Built target test_state_spaces\n'}
+[1.083335] (ompl) StdoutLine: {'line': b'[ 72%] Built target test_state_operations\n'}
+[1.083612] (-) TimerEvent: {}
+[1.107523] (openarm_moveit_config) JobProgress: {'identifier': 'openarm_moveit_config', 'progress': 'cmake'}
+[1.157494] (openarm_moveit_config) JobProgress: {'identifier': 'openarm_moveit_config', 'progress': 'build'}
+[1.157706] (openarm_moveit_config) Command: {'cmd': ['/usr/bin/cmake', '--build', '/home/xm/final_ws/build/openarm_moveit_config', '--', '-j6', '-l6'], 'cwd': '/home/xm/final_ws/build/openarm_moveit_config', 'env': OrderedDict([('HOSTNAME', 'xm'), ('SHLVL', '1'), ('LD_LIBRARY_PATH', '/home/xm/final_ws/install/openarm_hardware/lib:/home/xm/final_ws/install/ompl/lib:/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib'), ('HOME', '/root'), ('OLDPWD', '/home/xm'), ('ROS_PYTHON_VERSION', '3'), ('COLCON_PREFIX_PATH', '/home/xm/final_ws/install'), ('ROS_DISTRO', 'humble'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('PKG_CONFIG_PATH', '/home/xm/final_ws/install/ompl/lib/x86_64-linux-gnu/pkgconfig:/home/xm/final_ws/install/ompl/lib/pkgconfig'), ('TERM', 'xterm'), ('ROS_LOCALHOST_ONLY', '0'), ('PATH', '/home/xm/final_ws/install/ompl/bin:/opt/ros/humble/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/scripts/bin/'), ('DISPLAY', 'unix:0'), ('LANG', 'C.UTF-8'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('AMENT_PREFIX_PATH', '/home/xm/final_ws/install/openarm_moveit_config:/home/xm/final_ws/install/openarm:/home/xm/final_ws/install/openarm_hardware:/home/xm/final_ws/install/openarm_description:/home/xm/final_ws/install/openarm_control:/home/xm/final_ws/install/openarm_bringup:/opt/ros/humble'), ('PWD', '/home/xm/final_ws/build/openarm_moveit_config'), ('LC_ALL', 'C.UTF-8'), ('PYTHONPATH', '/home/xm/final_ws/install/openarm_control/lib/python3.10/site-packages:/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('COLCON', '1'), ('CMAKE_PREFIX_PATH', '/home/xm/final_ws/install/openarm_description:/home/xm/final_ws/install/openarm_moveit_config:/home/xm/final_ws/install/openarm:/home/xm/final_ws/install/openarm_hardware:/home/xm/final_ws/install/openarm_bringup:/home/xm/final_ws/install/ompl:/home/xm/final_ws/install/openarm_control:/opt/ros/humble')]), 'shell': False}
+[1.162080] (ompl) StdoutLine: {'line': b'[ 72%] Built target test_ptc\n'}
+[1.171834] (ompl) StdoutLine: {'line': b'[ 73%] Built target test_state_storage\n'}
+[1.177911] (ompl) StdoutLine: {'line': b'[ 73%] Built target test_planner_data\n'}
+[1.187205] (-) TimerEvent: {}
+[1.198020] (ompl) StdoutLine: {'line': b'[ 74%] Built target test_2dmap_ik\n'}
+[1.198562] (ompl) StdoutLine: {'line': b'[ 75%] Built target test_2denvs_geometric\n'}
+[1.201802] (ompl) StdoutLine: {'line': b'[ 76%] Built target test_2dmap_geometric_simple\n'}
+[1.230497] (openarm_moveit_config) CommandEnded: {'returncode': 0}
+[1.259421] (ompl) StdoutLine: {'line': b'[ 76%] Built target test_2dpath_simplifying\n'}
+[1.265193] (ompl) StdoutLine: {'line': b'[ 76%] Built target test_2dcircles_opt_geometric\n'}
+[1.266971] (openarm_control) Command: {'cmd': ['/usr/bin/python3', 'setup.py', 'develop', '--prefix', '/home/xm/final_ws/install/openarm_control', '--uninstall', '--editable', '--build-directory', '/home/xm/final_ws/build/openarm_control/build'], 'cwd': '/home/xm/final_ws/build/openarm_control', 'env': {'HOSTNAME': 'xm', 'SHLVL': '1', 'LD_LIBRARY_PATH': '/home/xm/final_ws/install/openarm_hardware/lib:/home/xm/final_ws/install/ompl/lib:/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib', 'HOME': '/root', 'OLDPWD': '/home/xm', 'ROS_PYTHON_VERSION': '3', 'COLCON_PREFIX_PATH': '/home/xm/final_ws/install', 'ROS_DISTRO': 'humble', '_': '/usr/bin/colcon', 'ROS_VERSION': '2', 'PKG_CONFIG_PATH': '/home/xm/final_ws/install/ompl/lib/x86_64-linux-gnu/pkgconfig:/home/xm/final_ws/install/ompl/lib/pkgconfig', 'TERM': 'xterm', 'ROS_LOCALHOST_ONLY': '0', 'PATH': '/home/xm/final_ws/install/ompl/bin:/opt/ros/humble/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/scripts/bin/', 'DISPLAY': 'unix:0', 'LANG': 'C.UTF-8', 'LS_COLORS': 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:', 'AMENT_PREFIX_PATH': '/home/xm/final_ws/install/openarm_moveit_config:/home/xm/final_ws/install/openarm:/home/xm/final_ws/install/openarm_hardware:/home/xm/final_ws/install/openarm_description:/home/xm/final_ws/install/openarm_control:/home/xm/final_ws/install/openarm_bringup:/opt/ros/humble', 'PWD': '/home/xm/final_ws/build/openarm_control', 'LC_ALL': 'C.UTF-8', 'PYTHONPATH': '/home/xm/final_ws/install/openarm_control/lib/python3.10/site-packages:/home/xm/final_ws/install/openarm_control/lib/python3.10/site-packages:/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages', 'COLCON': '1', 'CMAKE_PREFIX_PATH': '/home/xm/final_ws/install/openarm_moveit_config:/home/xm/final_ws/install/openarm:/home/xm/final_ws/install/openarm_hardware:/home/xm/final_ws/install/openarm_description:/home/xm/final_ws/install/openarm_bringup:/home/xm/final_ws/install/ompl'}, 'shell': False}
+[1.288431] (-) TimerEvent: {}
+[1.319560] (openarm_moveit_config) JobProgress: {'identifier': 'openarm_moveit_config', 'progress': 'install'}
+[1.319686] (openarm_moveit_config) Command: {'cmd': ['/usr/bin/cmake', '--install', '/home/xm/final_ws/build/openarm_moveit_config'], 'cwd': '/home/xm/final_ws/build/openarm_moveit_config', 'env': OrderedDict([('HOSTNAME', 'xm'), ('SHLVL', '1'), ('LD_LIBRARY_PATH', '/home/xm/final_ws/install/openarm_hardware/lib:/home/xm/final_ws/install/ompl/lib:/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib'), ('HOME', '/root'), ('OLDPWD', '/home/xm'), ('ROS_PYTHON_VERSION', '3'), ('COLCON_PREFIX_PATH', '/home/xm/final_ws/install'), ('ROS_DISTRO', 'humble'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('PKG_CONFIG_PATH', '/home/xm/final_ws/install/ompl/lib/x86_64-linux-gnu/pkgconfig:/home/xm/final_ws/install/ompl/lib/pkgconfig'), ('TERM', 'xterm'), ('ROS_LOCALHOST_ONLY', '0'), ('PATH', '/home/xm/final_ws/install/ompl/bin:/opt/ros/humble/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/scripts/bin/'), ('DISPLAY', 'unix:0'), ('LANG', 'C.UTF-8'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('AMENT_PREFIX_PATH', '/home/xm/final_ws/install/openarm_moveit_config:/home/xm/final_ws/install/openarm:/home/xm/final_ws/install/openarm_hardware:/home/xm/final_ws/install/openarm_description:/home/xm/final_ws/install/openarm_control:/home/xm/final_ws/install/openarm_bringup:/opt/ros/humble'), ('PWD', '/home/xm/final_ws/build/openarm_moveit_config'), ('LC_ALL', 'C.UTF-8'), ('PYTHONPATH', '/home/xm/final_ws/install/openarm_control/lib/python3.10/site-packages:/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('COLCON', '1'), ('CMAKE_PREFIX_PATH', '/home/xm/final_ws/install/openarm_description:/home/xm/final_ws/install/openarm_moveit_config:/home/xm/final_ws/install/openarm:/home/xm/final_ws/install/openarm_hardware:/home/xm/final_ws/install/openarm_bringup:/home/xm/final_ws/install/ompl:/home/xm/final_ws/install/openarm_control:/opt/ros/humble')]), 'shell': False}
+[1.320742] (ompl) StdoutLine: {'line': b'[ 77%] Built target regression_test\n'}
+[1.320818] (ompl) StdoutLine: {'line': b'[ 77%] Built target test_2dmap_control\n'}
+[1.320851] (ompl) StdoutLine: {'line': b'[ 78%] Built target test_planner_data_control\n'}
+[1.320879] (ompl) StdoutLine: {'line': b'[ 78%] Built target test_constraint_sphere\n'}
+[1.329794] (ompl) StdoutLine: {'line': b'[ 79%] Built target demo_RigidBodyPlanningWithIK\n'}
+[1.330040] (openarm_moveit_config) StdoutLine: {'line': b'-- Install configuration: ""\n'}
+[1.330094] (openarm_moveit_config) StdoutLine: {'line': b'-- Execute custom install script\n'}
+[1.330123] (openarm_moveit_config) StdoutLine: {'line': b'-- Up-to-date symlink: /home/xm/final_ws/install/openarm_moveit_config/share/ament_index/resource_index/package_run_dependencies/openarm_moveit_config\n'}
+[1.330152] (openarm_moveit_config) StdoutLine: {'line': b'-- Up-to-date symlink: /home/xm/final_ws/install/openarm_moveit_config/share/ament_index/resource_index/parent_prefix_path/openarm_moveit_config\n'}
+[1.330179] (openarm_moveit_config) StdoutLine: {'line': b'-- Up-to-date symlink: /home/xm/final_ws/install/openarm_moveit_config/share/openarm_moveit_config/environment/ament_prefix_path.sh\n'}
+[1.330206] (openarm_moveit_config) StdoutLine: {'line': b'-- Up-to-date symlink: /home/xm/final_ws/install/openarm_moveit_config/share/openarm_moveit_config/environment/ament_prefix_path.dsv\n'}
+[1.330235] (openarm_moveit_config) StdoutLine: {'line': b'-- Up-to-date symlink: /home/xm/final_ws/install/openarm_moveit_config/share/openarm_moveit_config/environment/path.sh\n'}
+[1.330262] (openarm_moveit_config) StdoutLine: {'line': b'-- Up-to-date symlink: /home/xm/final_ws/install/openarm_moveit_config/share/openarm_moveit_config/environment/path.dsv\n'}
+[1.330287] (openarm_moveit_config) StdoutLine: {'line': b'-- Up-to-date symlink: /home/xm/final_ws/install/openarm_moveit_config/share/openarm_moveit_config/local_setup.bash\n'}
+[1.335760] (openarm_moveit_config) StdoutLine: {'line': b'-- Up-to-date symlink: /home/xm/final_ws/install/openarm_moveit_config/share/openarm_moveit_config/local_setup.sh\n'}
+[1.335969] (openarm_moveit_config) StdoutLine: {'line': b'-- Up-to-date symlink: /home/xm/final_ws/install/openarm_moveit_config/share/openarm_moveit_config/local_setup.zsh\n'}
+[1.336006] (openarm_moveit_config) StdoutLine: {'line': b'-- Up-to-date symlink: /home/xm/final_ws/install/openarm_moveit_config/share/openarm_moveit_config/local_setup.dsv\n'}
+[1.336077] (openarm_moveit_config) StdoutLine: {'line': b'-- Symlinking: /home/xm/final_ws/install/openarm_moveit_config/share/openarm_moveit_config/package.dsv\n'}
+[1.390836] (-) TimerEvent: {}
+[1.395206] (openarm_hardware) JobEnded: {'identifier': 'openarm_hardware', 'rc': 0}
+[1.415981] (openarm) JobStarted: {'identifier': 'openarm'}
+[1.418153] (ompl) StdoutLine: {'line': b'[ 80%] Built target demo_RigidBodyPlanning\n'}
+[1.432780] (openarm_moveit_config) StdoutLine: {'line': b'-- Up-to-date symlink: /home/xm/final_ws/install/openarm_moveit_config/share/ament_index/resource_index/packages/openarm_moveit_config\n'}
+[1.433502] (openarm_moveit_config) StdoutLine: {'line': b'-- Up-to-date symlink: /home/xm/final_ws/install/openarm_moveit_config/share/openarm_moveit_config/cmake/openarm_moveit_configConfig.cmake\n'}
+[1.433557] (openarm_moveit_config) StdoutLine: {'line': b'-- Up-to-date symlink: /home/xm/final_ws/install/openarm_moveit_config/share/openarm_moveit_config/cmake/openarm_moveit_configConfig-version.cmake\n'}
+[1.433957] (openarm_moveit_config) StdoutLine: {'line': b'-- Up-to-date symlink: /home/xm/final_ws/install/openarm_moveit_config/share/openarm_moveit_config/package.xml\n'}
+[1.433995] (openarm_moveit_config) StdoutLine: {'line': b'-- Up-to-date symlink: /home/xm/final_ws/install/openarm_moveit_config/share/openarm_moveit_config/launch/demo.launch.py\n'}
+[1.434025] (openarm_moveit_config) StdoutLine: {'line': b'-- Up-to-date symlink: /home/xm/final_ws/install/openarm_moveit_config/share/openarm_moveit_config/launch/demo_full.launch.py\n'}
+[1.434053] (openarm_moveit_config) StdoutLine: {'line': b'-- Up-to-date symlink: /home/xm/final_ws/install/openarm_moveit_config/share/openarm_moveit_config/launch/demo_full_V2.launch.py\n'}
+[1.434079] (openarm_moveit_config) StdoutLine: {'line': b'-- Up-to-date symlink: /home/xm/final_ws/install/openarm_moveit_config/share/openarm_moveit_config/launch/move_group.launch.py\n'}
+[1.434105] (openarm_moveit_config) StdoutLine: {'line': b'-- Up-to-date symlink: /home/xm/final_ws/install/openarm_moveit_config/share/openarm_moveit_config/launch/moveit_rviz.launch.py\n'}
+[1.434141] (openarm_moveit_config) StdoutLine: {'line': b'-- Up-to-date symlink: /home/xm/final_ws/install/openarm_moveit_config/share/openarm_moveit_config/launch/rsp.launch.py\n'}
+[1.434167] (openarm_moveit_config) StdoutLine: {'line': b'-- Up-to-date symlink: /home/xm/final_ws/install/openarm_moveit_config/share/openarm_moveit_config/launch/setup_assistant.launch.py\n'}
+[1.434193] (openarm_moveit_config) StdoutLine: {'line': b'-- Up-to-date symlink: /home/xm/final_ws/install/openarm_moveit_config/share/openarm_moveit_config/launch/spawn_controllers.launch.py\n'}
+[1.434218] (openarm_moveit_config) StdoutLine: {'line': b'-- Up-to-date symlink: /home/xm/final_ws/install/openarm_moveit_config/share/openarm_moveit_config/launch/static_virtual_joint_tfs.launch.py\n'}
+[1.434243] (openarm_moveit_config) StdoutLine: {'line': b'-- Up-to-date symlink: /home/xm/final_ws/install/openarm_moveit_config/share/openarm_moveit_config/launch/warehouse_db.launch.py\n'}
+[1.434272] (openarm_moveit_config) StdoutLine: {'line': b'-- Up-to-date symlink: /home/xm/final_ws/install/openarm_moveit_config/share/openarm_moveit_config/config/initial_positions.yaml\n'}
+[1.434296] (openarm_moveit_config) StdoutLine: {'line': b'-- Up-to-date symlink: /home/xm/final_ws/install/openarm_moveit_config/share/openarm_moveit_config/config/joint_limits.yaml\n'}
+[1.434321] (openarm_moveit_config) StdoutLine: {'line': b'-- Up-to-date symlink: /home/xm/final_ws/install/openarm_moveit_config/share/openarm_moveit_config/config/kinematics.yaml\n'}
+[1.434346] (openarm_moveit_config) StdoutLine: {'line': b'-- Up-to-date symlink: /home/xm/final_ws/install/openarm_moveit_config/share/openarm_moveit_config/config/moveit.rviz\n'}
+[1.434372] (openarm_moveit_config) StdoutLine: {'line': b'-- Up-to-date symlink: /home/xm/final_ws/install/openarm_moveit_config/share/openarm_moveit_config/config/moveit_controllers.yaml\n'}
+[1.436564] (openarm_moveit_config) StdoutLine: {'line': b'-- Up-to-date symlink: /home/xm/final_ws/install/openarm_moveit_config/share/openarm_moveit_config/config/openarm.ros2_control.xacro\n'}
+[1.437067] (openarm_moveit_config) StdoutLine: {'line': b'-- Up-to-date symlink: /home/xm/final_ws/install/openarm_moveit_config/share/openarm_moveit_config/config/openarm.srdf\n'}
+[1.437138] (openarm_moveit_config) StdoutLine: {'line': b'-- Up-to-date symlink: /home/xm/final_ws/install/openarm_moveit_config/share/openarm_moveit_config/config/openarm.urdf.xacro\n'}
+[1.437169] (openarm_moveit_config) StdoutLine: {'line': b'-- Up-to-date symlink: /home/xm/final_ws/install/openarm_moveit_config/share/openarm_moveit_config/config/pilz_cartesian_limits.yaml\n'}
+[1.437199] (openarm_moveit_config) StdoutLine: {'line': b'-- Up-to-date symlink: /home/xm/final_ws/install/openarm_moveit_config/share/openarm_moveit_config/config/ros2_controllers.yaml\n'}
+[1.437226] (openarm_moveit_config) StdoutLine: {'line': b'-- Up-to-date symlink: /home/xm/final_ws/install/openarm_moveit_config/share/openarm_moveit_config/config/sensors_3d.yaml\n'}
+[1.437254] (openarm_moveit_config) StdoutLine: {'line': b'-- Up-to-date symlink: /home/xm/final_ws/install/openarm_moveit_config/share/openarm_moveit_config/.setup_assistant\n'}
+[1.437281] (ompl) StdoutLine: {'line': b'[ 80%] Built target demo_RigidBodyPlanningWithIntegrationAndControls\n'}
+[1.440790] (ompl) StdoutLine: {'line': b'[ 80%] Built target demo_RigidBodyPlanningWithControls\n'}
+[1.459065] (openarm_moveit_config) CommandEnded: {'returncode': 0}
+[1.461090] (ompl) StdoutLine: {'line': b'[ 81%] Built target demo_StateSampling\n'}
+[1.481986] (ompl) StdoutLine: {'line': b'[ 82%] Built target demo_RigidBodyPlanningWithODESolverAndControls\n'}
+[1.485256] (openarm) JobProgress: {'identifier': 'openarm', 'progress': 'cmake'}
+[1.493921] (openarm) JobProgress: {'identifier': 'openarm', 'progress': 'build'}
+[1.494105] (-) TimerEvent: {}
+[1.494531] (openarm) Command: {'cmd': ['/usr/bin/cmake', '--build', '/home/xm/final_ws/build/openarm', '--', '-j6', '-l6'], 'cwd': '/home/xm/final_ws/build/openarm', 'env': OrderedDict([('HOSTNAME', 'xm'), ('SHLVL', '1'), ('LD_LIBRARY_PATH', '/home/xm/final_ws/install/openarm_hardware/lib:/home/xm/final_ws/install/ompl/lib:/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib'), ('HOME', '/root'), ('OLDPWD', '/home/xm'), ('ROS_PYTHON_VERSION', '3'), ('COLCON_PREFIX_PATH', '/home/xm/final_ws/install'), ('ROS_DISTRO', 'humble'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('PKG_CONFIG_PATH', '/home/xm/final_ws/install/ompl/lib/x86_64-linux-gnu/pkgconfig:/home/xm/final_ws/install/ompl/lib/pkgconfig'), ('TERM', 'xterm'), ('ROS_LOCALHOST_ONLY', '0'), ('PATH', '/home/xm/final_ws/install/ompl/bin:/opt/ros/humble/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/scripts/bin/'), ('DISPLAY', 'unix:0'), ('LANG', 'C.UTF-8'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('AMENT_PREFIX_PATH', '/home/xm/final_ws/install/openarm_moveit_config:/home/xm/final_ws/install/openarm:/home/xm/final_ws/install/openarm_hardware:/home/xm/final_ws/install/openarm_description:/home/xm/final_ws/install/openarm_control:/home/xm/final_ws/install/openarm_bringup:/opt/ros/humble'), ('PWD', '/home/xm/final_ws/build/openarm'), ('LC_ALL', 'C.UTF-8'), ('PYTHONPATH', '/home/xm/final_ws/install/openarm_control/lib/python3.10/site-packages:/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('COLCON', '1'), ('CMAKE_PREFIX_PATH', '/home/xm/final_ws/install/openarm_hardware:/home/xm/final_ws/install/openarm_description:/home/xm/final_ws/install/openarm_bringup:/home/xm/final_ws/install/openarm_moveit_config:/home/xm/final_ws/install/openarm:/home/xm/final_ws/install/ompl:/home/xm/final_ws/install/openarm_control:/opt/ros/humble')]), 'shell': False}
+[1.506758] (ompl) StdoutLine: {'line': b'[ 83%] Built target demo_GeometricCarPlanning\n'}
+[1.514735] (ompl) StdoutLine: {'line': b'[ 83%] Built target demo_Point2DPlanning\n'}
+[1.571963] (ompl) StdoutLine: {'line': b'[ 83%] Built target demo_HypercubeBenchmark\n'}
+[1.594448] (-) TimerEvent: {}
+[1.624511] (ompl) StdoutLine: {'line': b'[ 84%] Built target demo_KinematicChainBenchmark\n'}
+[1.664514] (ompl) StdoutLine: {'line': b'[ 85%] Built target demo_HybridSystemPlanning\n'}
+[1.701884] (-) TimerEvent: {}
+[1.723293] (openarm) CommandEnded: {'returncode': 0}
+[1.741767] (ompl) StdoutLine: {'line': b'[ 85%] Built target demo_OptimalPlanning\n'}
+[1.756627] (ompl) StdoutLine: {'line': b'[ 87%] Built target demo_Koules\n'}
+[1.758964] (openarm_moveit_config) JobEnded: {'identifier': 'openarm_moveit_config', 'rc': 0}
+[1.759870] (ompl) StdoutLine: {'line': b'[ 88%] Built target demo_ThunderLightning\n'}
+[1.790802] (ompl) StdoutLine: {'line': b'[ 89%] Built target demo_PlannerData\n'}
+[1.802475] (-) TimerEvent: {}
+[1.817512] (ompl) StdoutLine: {'line': b'[ 90%] Built target demo_PlannerProgressProperties\n'}
+[1.831971] (ompl) StdoutLine: {'line': b'[ 90%] Built target demo_CForestCircleGridBenchmark\n'}
+[1.841991] (ompl) StdoutLine: {'line': b'[ 90%] Built target demo_VectorFieldConservative\n'}
+[1.903026] (-) TimerEvent: {}
+[1.915426] (ompl) StdoutLine: {'line': b'[ 91%] Built target demo_VectorFieldNonconservative\n'}
+[1.948676] (ompl) StdoutLine: {'line': b'[ 92%] Built target demo_ConstrainedPlanningTorus\n'}
+[1.948858] (ompl) StdoutLine: {'line': b'[ 92%] Built target demo_ConstrainedPlanningSphere\n'}
+[1.948898] (ompl) StdoutLine: {'line': b'[ 92%] Built target demo_Diagonal\n'}
+[1.960930] (ompl) StdoutLine: {'line': b'[ 92%] Built target demo_ConstrainedPlanningImplicitParallel\n'}
+[1.990502] (openarm) JobProgress: {'identifier': 'openarm', 'progress': 'install'}
+[1.990679] (openarm) Command: {'cmd': ['/usr/bin/cmake', '--install', '/home/xm/final_ws/build/openarm'], 'cwd': '/home/xm/final_ws/build/openarm', 'env': OrderedDict([('HOSTNAME', 'xm'), ('SHLVL', '1'), ('LD_LIBRARY_PATH', '/home/xm/final_ws/install/openarm_hardware/lib:/home/xm/final_ws/install/ompl/lib:/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib'), ('HOME', '/root'), ('OLDPWD', '/home/xm'), ('ROS_PYTHON_VERSION', '3'), ('COLCON_PREFIX_PATH', '/home/xm/final_ws/install'), ('ROS_DISTRO', 'humble'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('PKG_CONFIG_PATH', '/home/xm/final_ws/install/ompl/lib/x86_64-linux-gnu/pkgconfig:/home/xm/final_ws/install/ompl/lib/pkgconfig'), ('TERM', 'xterm'), ('ROS_LOCALHOST_ONLY', '0'), ('PATH', '/home/xm/final_ws/install/ompl/bin:/opt/ros/humble/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/scripts/bin/'), ('DISPLAY', 'unix:0'), ('LANG', 'C.UTF-8'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('AMENT_PREFIX_PATH', '/home/xm/final_ws/install/openarm_moveit_config:/home/xm/final_ws/install/openarm:/home/xm/final_ws/install/openarm_hardware:/home/xm/final_ws/install/openarm_description:/home/xm/final_ws/install/openarm_control:/home/xm/final_ws/install/openarm_bringup:/opt/ros/humble'), ('PWD', '/home/xm/final_ws/build/openarm'), ('LC_ALL', 'C.UTF-8'), ('PYTHONPATH', '/home/xm/final_ws/install/openarm_control/lib/python3.10/site-packages:/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('COLCON', '1'), ('CMAKE_PREFIX_PATH', '/home/xm/final_ws/install/openarm_hardware:/home/xm/final_ws/install/openarm_description:/home/xm/final_ws/install/openarm_bringup:/home/xm/final_ws/install/openarm_moveit_config:/home/xm/final_ws/install/openarm:/home/xm/final_ws/install/ompl:/home/xm/final_ws/install/openarm_control:/opt/ros/humble')]), 'shell': False}
+[2.008360] (ompl) StdoutLine: {'line': b'[ 93%] Built target demo_ConstrainedPlanningImplicitChain\n'}
+[2.008603] (-) TimerEvent: {}
+[2.052312] (ompl) StdoutLine: {'line': b'[ 94%] Built target demo_ConstrainedPlanningKinematicChain\n'}
+[2.073154] (openarm) StdoutLine: {'line': b'-- Install configuration: ""\n'}
+[2.092940] (openarm) StdoutLine: {'line': b'-- Execute custom install script\n'}
+[2.093095] (openarm) StdoutLine: {'line': b'-- Up-to-date symlink: /home/xm/final_ws/install/openarm/share/ament_index/resource_index/package_run_dependencies/openarm\n'}
+[2.093143] (openarm) StdoutLine: {'line': b'-- Up-to-date symlink: /home/xm/final_ws/install/openarm/share/ament_index/resource_index/parent_prefix_path/openarm\n'}
+[2.093172] (openarm) StdoutLine: {'line': b'-- Up-to-date symlink: /home/xm/final_ws/install/openarm/share/openarm/environment/ament_prefix_path.sh\n'}
+[2.093200] (openarm) StdoutLine: {'line': b'-- Up-to-date symlink: /home/xm/final_ws/install/openarm/share/openarm/environment/ament_prefix_path.dsv\n'}
+[2.093225] (openarm) StdoutLine: {'line': b'-- Up-to-date symlink: /home/xm/final_ws/install/openarm/share/openarm/environment/path.sh\n'}
+[2.093250] (openarm) StdoutLine: {'line': b'-- Up-to-date symlink: /home/xm/final_ws/install/openarm/share/openarm/environment/path.dsv\n'}
+[2.093275] (openarm) StdoutLine: {'line': b'-- Up-to-date symlink: /home/xm/final_ws/install/openarm/share/openarm/local_setup.bash\n'}
+[2.093299] (openarm) StdoutLine: {'line': b'-- Up-to-date symlink: /home/xm/final_ws/install/openarm/share/openarm/local_setup.sh\n'}
+[2.093324] (openarm) StdoutLine: {'line': b'-- Up-to-date symlink: /home/xm/final_ws/install/openarm/share/openarm/local_setup.zsh\n'}
+[2.093349] (openarm) StdoutLine: {'line': b'-- Up-to-date symlink: /home/xm/final_ws/install/openarm/share/openarm/local_setup.dsv\n'}
+[2.093373] (openarm) StdoutLine: {'line': b'-- Symlinking: /home/xm/final_ws/install/openarm/share/openarm/package.dsv\n'}
+[2.113856] (-) TimerEvent: {}
+[2.129823] (ompl) StdoutLine: {'line': b'[ 95%] Built target demo_MultiLevelPlanningKinematicChain\n'}
+[2.148703] (ompl) StdoutLine: {'line': b'[ 96%] Built target demo_MultiLevelPlanningRigidBody2D\n'}
+[2.161669] (ompl) StdoutLine: {'line': b'[ 96%] Built target demo_MultiLevelPlanningRigidBody3D\n'}
+[2.173476] (openarm) StdoutLine: {'line': b'-- Up-to-date symlink: /home/xm/final_ws/install/openarm/share/ament_index/resource_index/packages/openarm\n'}
+[2.173733] (openarm) StdoutLine: {'line': b'-- Up-to-date symlink: /home/xm/final_ws/install/openarm/share/openarm/cmake/openarmConfig.cmake\n'}
+[2.173923] (openarm) StdoutLine: {'line': b'-- Up-to-date symlink: /home/xm/final_ws/install/openarm/share/openarm/cmake/openarmConfig-version.cmake\n'}
+[2.174272] (openarm) StdoutLine: {'line': b'-- Up-to-date symlink: /home/xm/final_ws/install/openarm/share/openarm/package.xml\n'}
+[2.187368] (openarm) CommandEnded: {'returncode': 0}
+[2.191028] (ompl) StdoutLine: {'line': b'[ 96%] Built target demo_MultiLevelPlanningHyperCubeBenchmark\n'}
+[2.214911] (ompl) StdoutLine: {'line': b'[ 97%] Built target demo_MultiLevelPlanningHyperCube\n'}
+[2.215120] (-) TimerEvent: {}
+[2.262606] (ompl) StdoutLine: {'line': b'[ 98%] Built target demo_PlanarManipulator\n'}
+[2.262783] (ompl) StdoutLine: {'line': b'[ 98%] Built target demo_SpaceTimePlanning\n'}
+[2.263951] (ompl) StdoutLine: {'line': b'[ 99%] Built target demo_MultiLevelPlanarManipulator\n'}
+[2.297080] (openarm_control) StdoutLine: {'line': b'running develop\n'}
+[2.313295] (openarm_control) StderrLine: {'line': b'/usr/lib/python3/dist-packages/setuptools/command/easy_install.py:158: EasyInstallDeprecationWarning: easy_install command is deprecated. Use build and pip and other standards-based tools.\n'}
+[2.313401] (openarm_control) StderrLine: {'line': b'  warnings.warn(\n'}
+[2.313434] (openarm_control) StderrLine: {'line': b'/usr/lib/python3/dist-packages/setuptools/command/install.py:34: SetuptoolsDeprecationWarning: setup.py install is deprecated. Use build and pip and other standards-based tools.\n'}
+[2.313463] (openarm_control) StderrLine: {'line': b'  warnings.warn(\n'}
+[2.314780] (ompl) StdoutLine: {'line': b'[100%] Built target demo_OpenDERigidBodyPlanning\n'}
+[2.315259] (-) TimerEvent: {}
+[2.421101] (-) TimerEvent: {}
+[2.433747] (openarm) JobEnded: {'identifier': 'openarm', 'rc': 0}
+[2.448310] (ompl) CommandEnded: {'returncode': 0}
+[2.524489] (-) TimerEvent: {}
+[2.629269] (-) TimerEvent: {}
+[2.671095] (openarm_control) CommandEnded: {'returncode': 0}
+[2.671394] (openarm_control) Command: {'cmd': ['/usr/bin/python3', 'setup.py', 'egg_info', '--egg-base', '../../build/openarm_control', 'build', '--build-base', '/home/xm/final_ws/build/openarm_control/build', 'install', '--prefix', '/home/xm/final_ws/install/openarm_control', '--record', '/home/xm/final_ws/build/openarm_control/install.log', '--single-version-externally-managed'], 'cwd': '/home/xm/final_ws/src/openarm_control', 'env': {'HOSTNAME': 'xm', 'SHLVL': '1', 'LD_LIBRARY_PATH': '/home/xm/final_ws/install/openarm_hardware/lib:/home/xm/final_ws/install/ompl/lib:/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib', 'HOME': '/root', 'OLDPWD': '/home/xm', 'ROS_PYTHON_VERSION': '3', 'COLCON_PREFIX_PATH': '/home/xm/final_ws/install', 'ROS_DISTRO': 'humble', '_': '/usr/bin/colcon', 'ROS_VERSION': '2', 'PKG_CONFIG_PATH': '/home/xm/final_ws/install/ompl/lib/x86_64-linux-gnu/pkgconfig:/home/xm/final_ws/install/ompl/lib/pkgconfig', 'TERM': 'xterm', 'ROS_LOCALHOST_ONLY': '0', 'PATH': '/home/xm/final_ws/install/ompl/bin:/opt/ros/humble/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/scripts/bin/', 'DISPLAY': 'unix:0', 'LANG': 'C.UTF-8', 'LS_COLORS': 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:', 'AMENT_PREFIX_PATH': '/home/xm/final_ws/install/openarm_moveit_config:/home/xm/final_ws/install/openarm:/home/xm/final_ws/install/openarm_hardware:/home/xm/final_ws/install/openarm_description:/home/xm/final_ws/install/openarm_control:/home/xm/final_ws/install/openarm_bringup:/opt/ros/humble', 'PWD': '/home/xm/final_ws/build/openarm_control', 'LC_ALL': 'C.UTF-8', 'PYTHONPATH': '/home/xm/final_ws/install/openarm_control/lib/python3.10/site-packages:/home/xm/final_ws/install/openarm_control/lib/python3.10/site-packages:/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages', 'COLCON': '1', 'CMAKE_PREFIX_PATH': '/home/xm/final_ws/install/openarm_moveit_config:/home/xm/final_ws/install/openarm:/home/xm/final_ws/install/openarm_hardware:/home/xm/final_ws/install/openarm_description:/home/xm/final_ws/install/openarm_bringup:/home/xm/final_ws/install/ompl'}, 'shell': False}
+[2.731078] (-) TimerEvent: {}
+[2.836565] (-) TimerEvent: {}
+[2.937303] (-) TimerEvent: {}
+[2.964972] (openarm_control) StdoutLine: {'line': b'running egg_info\n'}
+[2.965374] (openarm_control) StdoutLine: {'line': b'writing ../../build/openarm_control/openarm_control.egg-info/PKG-INFO\n'}
+[2.965591] (openarm_control) StdoutLine: {'line': b'writing dependency_links to ../../build/openarm_control/openarm_control.egg-info/dependency_links.txt\n'}
+[2.977472] (ompl) JobProgress: {'identifier': 'ompl', 'progress': 'install'}
+[2.977535] (ompl) Command: {'cmd': ['/usr/bin/cmake', '--install', '/home/xm/final_ws/build/ompl'], 'cwd': '/home/xm/final_ws/build/ompl', 'env': OrderedDict([('HOSTNAME', 'xm'), ('SHLVL', '1'), ('LD_LIBRARY_PATH', '/home/xm/final_ws/install/openarm_hardware/lib:/home/xm/final_ws/install/ompl/lib:/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib'), ('HOME', '/root'), ('OLDPWD', '/home/xm'), ('ROS_PYTHON_VERSION', '3'), ('COLCON_PREFIX_PATH', '/home/xm/final_ws/install'), ('ROS_DISTRO', 'humble'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('PKG_CONFIG_PATH', '/home/xm/final_ws/install/ompl/lib/x86_64-linux-gnu/pkgconfig:/home/xm/final_ws/install/ompl/lib/pkgconfig'), ('TERM', 'xterm'), ('ROS_LOCALHOST_ONLY', '0'), ('PATH', '/home/xm/final_ws/install/ompl/bin:/opt/ros/humble/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/scripts/bin/'), ('DISPLAY', 'unix:0'), ('LANG', 'C.UTF-8'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('AMENT_PREFIX_PATH', '/home/xm/final_ws/install/openarm_moveit_config:/home/xm/final_ws/install/openarm:/home/xm/final_ws/install/openarm_hardware:/home/xm/final_ws/install/openarm_description:/home/xm/final_ws/install/openarm_control:/home/xm/final_ws/install/openarm_bringup:/opt/ros/humble'), ('PWD', '/home/xm/final_ws/build/ompl'), ('LC_ALL', 'C.UTF-8'), ('PYTHONPATH', '/home/xm/final_ws/install/openarm_control/lib/python3.10/site-packages:/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('COLCON', '1'), ('CMAKE_PREFIX_PATH', '/home/xm/final_ws/install/openarm_moveit_config:/home/xm/final_ws/install/openarm:/home/xm/final_ws/install/openarm_hardware:/home/xm/final_ws/install/openarm_description:/home/xm/final_ws/install/openarm_bringup:/home/xm/final_ws/install/ompl:/home/xm/final_ws/install/openarm_control:/opt/ros/humble')]), 'shell': False}
+[2.977866] (openarm_control) StdoutLine: {'line': b'writing entry points to ../../build/openarm_control/openarm_control.egg-info/entry_points.txt\n'}
+[2.977992] (openarm_control) StdoutLine: {'line': b'writing requirements to ../../build/openarm_control/openarm_control.egg-info/requires.txt\n'}
+[2.978094] (openarm_control) StdoutLine: {'line': b'writing top-level names to ../../build/openarm_control/openarm_control.egg-info/top_level.txt\n'}
+[2.979554] (openarm_control) StdoutLine: {'line': b"reading manifest file '../../build/openarm_control/openarm_control.egg-info/SOURCES.txt'\n"}
+[2.979655] (openarm_control) StdoutLine: {'line': b"writing manifest file '../../build/openarm_control/openarm_control.egg-info/SOURCES.txt'\n"}
+[2.979689] (openarm_control) StdoutLine: {'line': b'running build\n'}
+[2.979718] (openarm_control) StdoutLine: {'line': b'running build_py\n'}
+[2.980064] (openarm_control) StdoutLine: {'line': b'running install\n'}
+[2.980498] (openarm_control) StderrLine: {'line': b'/usr/lib/python3/dist-packages/setuptools/command/install.py:34: SetuptoolsDeprecationWarning: setup.py install is deprecated. Use build and pip and other standards-based tools.\n'}
+[2.980564] (openarm_control) StderrLine: {'line': b'  warnings.warn(\n'}
+[2.980769] (openarm_control) StdoutLine: {'line': b'running install_lib\n'}
+[2.992142] (openarm_control) StdoutLine: {'line': b'running install_data\n'}
+[2.992566] (openarm_control) StdoutLine: {'line': b'running install_egg_info\n'}
+[2.992695] (openarm_control) StdoutLine: {'line': b"removing '/home/xm/final_ws/install/openarm_control/lib/python3.10/site-packages/openarm_control-0.0.0-py3.10.egg-info' (and everything under it)\n"}
+[3.005973] (openarm_control) StdoutLine: {'line': b'Copying ../../build/openarm_control/openarm_control.egg-info to /home/xm/final_ws/install/openarm_control/lib/python3.10/site-packages/openarm_control-0.0.0-py3.10.egg-info\n'}
+[3.006317] (openarm_control) StdoutLine: {'line': b'running install_scripts\n'}
+[3.009647] (ompl) StdoutLine: {'line': b'-- Install configuration: "Release"\n'}
+[3.009758] (ompl) StdoutLine: {'line': b'-- Up-to-date: /home/xm/final_ws/install/ompl/lib/pkgconfig/ompl.pc\n'}
+[3.009793] (ompl) StdoutLine: {'line': b'-- Up-to-date: /home/xm/final_ws/install/ompl/share/ompl/cmake/omplConfig.cmake\n'}
+[3.009825] (ompl) StdoutLine: {'line': b'-- Up-to-date: /home/xm/final_ws/install/ompl/share/ompl/cmake/omplConfigVersion.cmake\n'}
+[3.009854] (ompl) StdoutLine: {'line': b'-- Up-to-date: /home/xm/final_ws/install/ompl/share/ompl/package.xml\n'}
+[3.010039] (ompl) StdoutLine: {'line': b'-- Up-to-date: /home/xm/final_ws/install/ompl/share/ament_index/resource_index/packages/ompl\n'}
+[3.010075] (ompl) StdoutLine: {'line': b'-- Up-to-date: /home/xm/final_ws/install/ompl/include/ompl-1.6/ompl\n'}
+[3.010103] (ompl) StdoutLine: {'line': b'-- Up-to-date: /home/xm/final_ws/install/ompl/include/ompl-1.6/ompl/geometric\n'}
+[3.010166] (ompl) StdoutLine: {'line': b'-- Up-to-date: /home/xm/final_ws/install/ompl/include/ompl-1.6/ompl/geometric/GeneticSearch.h\n'}
+[3.010209] (ompl) StdoutLine: {'line': b'-- Up-to-date: /home/xm/final_ws/install/ompl/include/ompl-1.6/ompl/geometric/PathSimplifier.h\n'}
+[3.010238] (ompl) StdoutLine: {'line': b'-- Up-to-date: /home/xm/final_ws/install/ompl/include/ompl-1.6/ompl/geometric/PathHybridization.h\n'}
+[3.010310] (ompl) StdoutLine: {'line': b'-- Up-to-date: /home/xm/final_ws/install/ompl/include/ompl-1.6/ompl/geometric/SimpleSetup.h\n'}
+[3.010340] (ompl) StdoutLine: {'line': b'-- Up-to-date: /home/xm/final_ws/install/ompl/include/ompl-1.6/ompl/geometric/PathGeometric.h\n'}
+[3.010369] (ompl) StdoutLine: {'line': b'-- Up-to-date: /home/xm/final_ws/install/ompl/include/ompl-1.6/ompl/geometric/planners\n'}
+[3.010483] (ompl) StdoutLine: {'line': b'-- Up-to-date: /home/xm/final_ws/install/ompl/include/ompl-1.6/ompl/geometric/planners/kpiece\n'}
+[3.010575] (ompl) StdoutLine: {'line': b'-- Up-to-date: /home/xm/final_ws/install/ompl/include/ompl-1.6/ompl/geometric/planners/kpiece/Discretization.h\n'}
+[3.010606] (ompl) StdoutLine: {'line': b'-- Up-to-date: /home/xm/final_ws/install/ompl/include/ompl-1.6/ompl/geometric/planners/kpiece/BKPIECE1.h\n'}
+[3.010634] (ompl) StdoutLine: {'line': b'-- Up-to-date: /home/xm/final_ws/install/ompl/include/ompl-1.6/ompl/geometric/planners/kpiece/LBKPIECE1.h\n'}
+[3.010670] (ompl) StdoutLine: {'line': b'-- Up-to-date: /home/xm/final_ws/install/ompl/include/ompl-1.6/ompl/geometric/planners/kpiece/KPIECE1.h\n'}
+[3.010742] (ompl) StdoutLine: {'line': b'-- Up-to-date: /home/xm/final_ws/install/ompl/include/ompl-1.6/ompl/geometric/planners/informedtrees\n'}
+[3.010823] (ompl) StdoutLine: {'line': b'-- Up-to-date: /home/xm/final_ws/install/ompl/include/ompl-1.6/ompl/geometric/planners/informedtrees/ABITstar.h\n'}
+[3.010858] (ompl) StdoutLine: {'line': b'-- Up-to-date: /home/xm/final_ws/install/ompl/include/ompl-1.6/ompl/geometric/planners/informedtrees/aitstar\n'}
+[3.010887] (ompl) StdoutLine: {'line': b'-- Up-to-date: /home/xm/final_ws/install/ompl/include/ompl-1.6/ompl/geometric/planners/informedtrees/aitstar/Edge.h\n'}
+[3.010917] (ompl) StdoutLine: {'line': b'-- Up-to-date: /home/xm/final_ws/install/ompl/include/ompl-1.6/ompl/geometric/planners/informedtrees/aitstar/ImplicitGraph.h\n'}
+[3.010946] (ompl) StdoutLine: {'line': b'-- Up-to-date: /home/xm/final_ws/install/ompl/include/ompl-1.6/ompl/geometric/planners/informedtrees/aitstar/Queuetypes.h\n'}
+[3.010974] (ompl) StdoutLine: {'line': b'-- Up-to-date: /home/xm/final_ws/install/ompl/include/ompl-1.6/ompl/geometric/planners/informedtrees/aitstar/Vertex.h\n'}
+[3.011001] (ompl) StdoutLine: {'line': b'-- Up-to-date: /home/xm/final_ws/install/ompl/include/ompl-1.6/ompl/geometric/planners/informedtrees/bitstar\n'}
+[3.011027] (ompl) StdoutLine: {'line': b'-- Up-to-date: /home/xm/final_ws/install/ompl/include/ompl-1.6/ompl/geometric/planners/informedtrees/bitstar/HelperFunctions.h\n'}
+[3.011052] (ompl) StdoutLine: {'line': b'-- Up-to-date: /home/xm/final_ws/install/ompl/include/ompl-1.6/ompl/geometric/planners/informedtrees/bitstar/ImplicitGraph.h\n'}
+[3.011076] (ompl) StdoutLine: {'line': b'-- Up-to-date: /home/xm/final_ws/install/ompl/include/ompl-1.6/ompl/geometric/planners/informedtrees/bitstar/SearchQueue.h\n'}
+[3.011101] (ompl) StdoutLine: {'line': b'-- Up-to-date: /home/xm/final_ws/install/ompl/include/ompl-1.6/ompl/geometric/planners/informedtrees/bitstar/CostHelper.h\n'}
+[3.011126] (ompl) StdoutLine: {'line': b'-- Up-to-date: /home/xm/final_ws/install/ompl/include/ompl-1.6/ompl/geometric/planners/informedtrees/bitstar/IdGenerator.h\n'}
+[3.011150] (ompl) StdoutLine: {'line': b'-- Up-to-date: /home/xm/final_ws/install/ompl/include/ompl-1.6/ompl/geometric/planners/informedtrees/bitstar/Vertex.h\n'}
+[3.011176] (ompl) StdoutLine: {'line': b'-- Up-to-date: /home/xm/final_ws/install/ompl/include/ompl-1.6/ompl/geometric/planners/informedtrees/AITstar.h\n'}
+[3.011200] (ompl) StdoutLine: {'line': b'-- Up-to-date: /home/xm/final_ws/install/ompl/include/ompl-1.6/ompl/geometric/planners/informedtrees/BITstar.h\n'}
+[3.011577] (ompl) StdoutLine: {'line': b'-- Up-to-date: /home/xm/final_ws/install/ompl/include/ompl-1.6/ompl/geometric/planners/cforest\n'}
+[3.011873] (ompl) StdoutLine: {'line': b'-- Up-to-date: /home/xm/final_ws/install/ompl/include/ompl-1.6/ompl/geometric/planners/cforest/CForestStateSampler.h\n'}
+[3.012084] (ompl) StdoutLine: {'line': b'-- Up-to-date: /home/xm/final_ws/install/ompl/include/ompl-1.6/ompl/geometric/planners/cforest/CForestStateSpaceWrapper.h\n'}
+[3.012124] (ompl) StdoutLine: {'line': b'-- Up-to-date: /home/xm/final_ws/install/ompl/include/ompl-1.6/ompl/geometric/planners/cforest/CForest.h\n'}
+[3.012287] (ompl) StdoutLine: {'line': b'-- Up-to-date: /home/xm/final_ws/install/ompl/include/ompl-1.6/ompl/geometric/planners/sbl\n'}
+[3.012333] (ompl) StdoutLine: {'line': b'-- Up-to-date: /home/xm/final_ws/install/ompl/include/ompl-1.6/ompl/geometric/planners/sbl/SBL.h\n'}
+[3.012370] (ompl) StdoutLine: {'line': b'-- Up-to-date: /home/xm/final_ws/install/ompl/include/ompl-1.6/ompl/geometric/planners/sbl/pSBL.h\n'}
+[3.014820] (ompl) StdoutLine: {'line': b'-- Up-to-date: /home/xm/final_ws/install/ompl/include/ompl-1.6/ompl/geometric/planners/sst\n'}
+[3.014873] (ompl) StdoutLine: {'line': b'-- Up-to-date: /home/xm/final_ws/install/ompl/include/ompl-1.6/ompl/geometric/planners/sst/SST.h\n'}
+[3.027076] (ompl) StdoutLine: {'line': b'-- Up-to-date: /home/xm/final_ws/install/ompl/include/ompl-1.6/ompl/geometric/planners/pdst\n'}
+[3.027141] (ompl) StdoutLine: {'line': b'-- Up-to-date: /home/xm/final_ws/install/ompl/include/ompl-1.6/ompl/geometric/planners/pdst/PDST.h\n'}
+[3.027173] (ompl) StdoutLine: {'line': b'-- Up-to-date: /home/xm/final_ws/install/ompl/include/ompl-1.6/ompl/geometric/planners/prm\n'}
+[3.027208] (ompl) StdoutLine: {'line': b'-- Up-to-date: /home/xm/final_ws/install/ompl/include/ompl-1.6/ompl/geometric/planners/prm/PRM.h\n'}
+[3.027236] (ompl) StdoutLine: {'line': b'-- Up-to-date: /home/xm/final_ws/install/ompl/include/ompl-1.6/ompl/geometric/planners/prm/PRMstar.h\n'}
+[3.027262] (ompl) StdoutLine: {'line': b'-- Up-to-date: /home/xm/final_ws/install/ompl/include/ompl-1.6/ompl/geometric/planners/prm/LazyPRMstar.h\n'}
+[3.027287] (ompl) StdoutLine: {'line': b'-- Up-to-date: /home/xm/final_ws/install/ompl/include/ompl-1.6/ompl/geometric/planners/prm/ConnectionStrategy.h\n'}
+[3.027312] (ompl) StdoutLine: {'line': b'-- Up-to-date: /home/xm/final_ws/install/ompl/include/ompl-1.6/ompl/geometric/planners/prm/SPARS.h\n'}
+[3.027337] (ompl) StdoutLine: {'line': b'-- Up-to-date: /home/xm/final_ws/install/ompl/include/ompl-1.6/ompl/geometric/planners/prm/SPARStwo.h\n'}
+[3.027361] (ompl) StdoutLine: {'line': b'-- Up-to-date: /home/xm/final_ws/install/ompl/include/ompl-1.6/ompl/geometric/planners/prm/LazyPRM.h\n'}
+[3.027384] (ompl) StdoutLine: {'line': b'-- Up-to-date: /home/xm/final_ws/install/ompl/include/ompl-1.6/ompl/geometric/planners/experience\n'}
+[3.027409] (ompl) StdoutLine: {'line': b'-- Up-to-date: /home/xm/final_ws/install/ompl/include/ompl-1.6/ompl/geometric/planners/experience/LightningRetrieveRepair.h\n'}
+[3.027438] (ompl) StdoutLine: {'line': b'-- Up-to-date: /home/xm/final_ws/install/ompl/include/ompl-1.6/ompl/geometric/planners/experience/ThunderRetrieveRepair.h\n'}
+[3.027462] (ompl) StdoutLine: {'line': b'-- Up-to-date: /home/xm/final_ws/install/ompl/include/ompl-1.6/ompl/geometric/planners/xxl\n'}
+[3.027486] (ompl) StdoutLine: {'line': b'-- Up-to-date: /home/xm/final_ws/install/ompl/include/ompl-1.6/ompl/geometric/planners/xxl/XXL.h\n'}
+[3.027509] (ompl) StdoutLine: {'line': b'-- Up-to-date: /home/xm/final_ws/install/ompl/include/ompl-1.6/ompl/geometric/planners/xxl/XXLDecomposition.h\n'}
+[3.027532] (ompl) StdoutLine: {'line': b'-- Up-to-date: /home/xm/final_ws/install/ompl/include/ompl-1.6/ompl/geometric/planners/xxl/XXLPositionDecomposition.h\n'}
+[3.027556] (ompl) StdoutLine: {'line': b'-- Up-to-date: /home/xm/final_ws/install/ompl/include/ompl-1.6/ompl/geometric/planners/xxl/XXLPlanarDecomposition.h\n'}
+[3.027579] (ompl) StdoutLine: {'line': b'-- Up-to-date: /home/xm/final_ws/install/ompl/include/ompl-1.6/ompl/geometric/planners/PlannerIncludes.h\n'}
+[3.027604] (ompl) StdoutLine: {'line': b'-- Up-to-date: /home/xm/final_ws/install/ompl/include/ompl-1.6/ompl/geometric/planners/rlrt\n'}
+[3.027627] (ompl) StdoutLine: {'line': b'-- Up-to-date: /home/xm/final_ws/install/ompl/include/ompl-1.6/ompl/geometric/planners/rlrt/BiRLRT.h\n'}
+[3.027651] (ompl) StdoutLine: {'line': b'-- Up-to-date: /home/xm/final_ws/install/ompl/include/ompl-1.6/ompl/geometric/planners/rlrt/RLRT.h\n'}
+[3.027673] (ompl) StdoutLine: {'line': b'-- Up-to-date: /home/xm/final_ws/install/ompl/include/ompl-1.6/ompl/geometric/planners/est\n'}
+[3.027696] (ompl) StdoutLine: {'line': b'-- Up-to-date: /home/xm/final_ws/install/ompl/include/ompl-1.6/ompl/geometric/planners/est/BiEST.h\n'}
+[3.027718] (ompl) StdoutLine: {'line': b'-- Up-to-date: /home/xm/final_ws/install/ompl/include/ompl-1.6/ompl/geometric/planners/est/ProjEST.h\n'}
+[3.027741] (ompl) StdoutLine: {'line': b'-- Up-to-date: /home/xm/final_ws/install/ompl/include/ompl-1.6/ompl/geometric/planners/est/EST.h\n'}
+[3.027763] (ompl) StdoutLine: {'line': b'-- Up-to-date: /home/xm/final_ws/install/ompl/include/ompl-1.6/ompl/geometric/planners/stride\n'}
+[3.027786] (ompl) StdoutLine: {'line': b'-- Up-to-date: /home/xm/final_ws/install/ompl/include/ompl-1.6/ompl/geometric/planners/stride/STRIDE.h\n'}
+[3.027808] (ompl) StdoutLine: {'line': b'-- Up-to-date: /home/xm/final_ws/install/ompl/include/ompl-1.6/ompl/geometric/planners/rrt\n'}
+[3.027830] (ompl) StdoutLine: {'line': b'-- Up-to-date: /home/xm/final_ws/install/ompl/include/ompl-1.6/ompl/geometric/planners/rrt/pRRT.h\n'}
+[3.027855] (ompl) StdoutLine: {'line': b'-- Up-to-date: /home/xm/final_ws/install/ompl/include/ompl-1.6/ompl/geometric/planners/rrt/LBTRRT.h\n'}
+[3.027944] (ompl) StdoutLine: {'line': b'-- Up-to-date: /home/xm/final_ws/install/ompl/include/ompl-1.6/ompl/geometric/planners/rrt/STRRTstar.h\n'}
+[3.028051] (ompl) StdoutLine: {'line': b'-- Up-to-date: /home/xm/final_ws/install/ompl/include/ompl-1.6/ompl/geometric/planners/rrt/TSRRT.h\n'}
+[3.028149] (ompl) StdoutLine: {'line': b'-- Up-to-date: /home/xm/final_ws/install/ompl/include/ompl-1.6/ompl/geometric/planners/rrt/VFRRT.h\n'}
+[3.028231] (ompl) StdoutLine: {'line': b'-- Up-to-date: /home/xm/final_ws/install/ompl/include/ompl-1.6/ompl/geometric/planners/rrt/LazyLBTRRT.h\n'}
+[3.028325] (ompl) StdoutLine: {'line': b'-- Up-to-date: /home/xm/final_ws/install/ompl/include/ompl-1.6/ompl/geometric/planners/rrt/BiTRRT.h\n'}
+[3.028402] (ompl) StdoutLine: {'line': b'-- Up-to-date: /home/xm/final_ws/install/ompl/include/ompl-1.6/ompl/geometric/planners/rrt/RRTConnect.h\n'}
+[3.030800] (ompl) StdoutLine: {'line': b'-- Up-to-date: /home/xm/final_ws/install/ompl/include/ompl-1.6/ompl/geometric/planners/rrt/LazyRRT.h\n'}
+[3.031108] (ompl) StdoutLine: {'line': b'-- Up-to-date: /home/xm/final_ws/install/ompl/include/ompl-1.6/ompl/geometric/planners/rrt/RRTstar.h\n'}
+[3.031627] (ompl) StdoutLine: {'line': b'-- Up-to-date: /home/xm/final_ws/install/ompl/include/ompl-1.6/ompl/geometric/planners/rrt/SORRTstar.h\n'}
+[3.031985] (ompl) StdoutLine: {'line': b'-- Up-to-date: /home/xm/final_ws/install/ompl/include/ompl-1.6/ompl/geometric/planners/rrt/RRTsharp.h\n'}
+[3.032134] (ompl) StdoutLine: {'line': b'-- Up-to-date: /home/xm/final_ws/install/ompl/include/ompl-1.6/ompl/geometric/planners/rrt/RRT.h\n'}
+[3.032299] (ompl) StdoutLine: {'line': b'-- Up-to-date: /home/xm/final_ws/install/ompl/include/ompl-1.6/ompl/geometric/planners/rrt/TRRT.h\n'}
+[3.032479] (ompl) StdoutLine: {'line': b'-- Up-to-date: /home/xm/final_ws/install/ompl/include/ompl-1.6/ompl/geometric/planners/rrt/RRTXstatic.h\n'}
+[3.032666] (ompl) StdoutLine: {'line': b'-- Up-to-date: /home/xm/final_ws/install/ompl/include/ompl-1.6/ompl/geometric/planners/rrt/InformedRRTstar.h\n'}
+[3.032828] (ompl) StdoutLine: {'line': b'-- Up-to-date: /home/xm/final_ws/install/ompl/include/ompl-1.6/ompl/geometric/planners/fmt\n'}
+[3.045223] (-) TimerEvent: {}
+[3.045807] (ompl) StdoutLine: {'line': b'-- Up-to-date: /home/xm/final_ws/install/ompl/include/ompl-1.6/ompl/geometric/planners/fmt/BFMT.h\n'}
+[3.045991] (ompl) StdoutLine: {'line': b'-- Up-to-date: /home/xm/final_ws/install/ompl/include/ompl-1.6/ompl/geometric/planners/fmt/FMT.h\n'}
+[3.046038] (ompl) StdoutLine: {'line': b'-- Up-to-date: /home/xm/final_ws/install/ompl/include/ompl-1.6/ompl/geometric/planners/AnytimePathShortening.h\n'}
+[3.046246] (ompl) StdoutLine: {'line': b'-- Up-to-date: /home/xm/final_ws/install/ompl/include/ompl-1.6/ompl/geometric/HillClimbing.h\n'}
+[3.046330] (ompl) StdoutLine: {'line': b'-- Up-to-date: /home/xm/final_ws/install/ompl/include/ompl-1.6/ompl/multilevel\n'}
+[3.046530] (ompl) StdoutLine: {'line': b'-- Up-to-date: /home/xm/final_ws/install/ompl/include/ompl-1.6/ompl/multilevel/datastructures\n'}
+[3.046641] (ompl) StdoutLine: {'line': b'-- Up-to-date: /home/xm/final_ws/install/ompl/include/ompl-1.6/ompl/multilevel/datastructures/BundleSpace.h\n'}
+[3.047240] (ompl) StdoutLine: {'line': b'-- Up-to-date: /home/xm/final_ws/install/ompl/include/ompl-1.6/ompl/multilevel/datastructures/graphsampler\n'}
+[3.047272] (ompl) StdoutLine: {'line': b'-- Up-to-date: /home/xm/final_ws/install/ompl/include/ompl-1.6/ompl/multilevel/datastructures/graphsampler/RandomDegreeVertex.h\n'}
+[3.047300] (ompl) StdoutLine: {'line': b'-- Up-to-date: /home/xm/final_ws/install/ompl/include/ompl-1.6/ompl/multilevel/datastructures/graphsampler/RandomEdge.h\n'}
+[3.047326] (ompl) StdoutLine: {'line': b'-- Up-to-date: /home/xm/final_ws/install/ompl/include/ompl-1.6/ompl/multilevel/datastructures/graphsampler/GraphSampler.h\n'}
+[3.047353] (ompl) StdoutLine: {'line': b'-- Up-to-date: /home/xm/final_ws/install/ompl/include/ompl-1.6/ompl/multilevel/datastructures/graphsampler/RandomVertex.h\n'}
+[3.047380] (ompl) StdoutLine: {'line': b'-- Up-to-date: /home/xm/final_ws/install/ompl/include/ompl-1.6/ompl/multilevel/datastructures/metrics\n'}
+[3.047406] (ompl) StdoutLine: {'line': b'-- Up-to-date: /home/xm/final_ws/install/ompl/include/ompl-1.6/ompl/multilevel/datastructures/metrics/Geodesic.h\n'}
+[3.047431] (ompl) StdoutLine: {'line': b'-- Up-to-date: /home/xm/final_ws/install/ompl/include/ompl-1.6/ompl/multilevel/datastructures/metrics/BundleSpaceMetric.h\n'}
+[3.047455] (ompl) StdoutLine: {'line': b'-- Up-to-date: /home/xm/final_ws/install/ompl/include/ompl-1.6/ompl/multilevel/datastructures/PlannerMultiLevel.h\n'}
+[3.047480] (ompl) StdoutLine: {'line': b'-- Up-to-date: /home/xm/final_ws/install/ompl/include/ompl-1.6/ompl/multilevel/datastructures/PlannerDataVertexAnnotated.h\n'}
+[3.047504] (ompl) StdoutLine: {'line': b'-- Up-to-date: /home/xm/final_ws/install/ompl/include/ompl-1.6/ompl/multilevel/datastructures/ParameterExponentialDecay.h\n'}
+[3.047528] (ompl) StdoutLine: {'line': b'-- Up-to-date: /home/xm/final_ws/install/ompl/include/ompl-1.6/ompl/multilevel/datastructures/pathrestriction\n'}
+[3.047550] (ompl) StdoutLine: {'line': b'-- Up-to-date: /home/xm/final_ws/install/ompl/include/ompl-1.6/ompl/multilevel/datastructures/pathrestriction/FindSectionSideStep.h\n'}
+[3.047574] (ompl) StdoutLine: {'line': b'-- Up-to-date: /home/xm/final_ws/install/ompl/include/ompl-1.6/ompl/multilevel/datastructures/pathrestriction/PathSection.h\n'}
+[3.047598] (ompl) StdoutLine: {'line': b'-- Up-to-date: /home/xm/final_ws/install/ompl/include/ompl-1.6/ompl/multilevel/datastructures/pathrestriction/Head.h\n'}
+[3.047623] (ompl) StdoutLine: {'line': b'-- Up-to-date: /home/xm/final_ws/install/ompl/include/ompl-1.6/ompl/multilevel/datastructures/pathrestriction/PathRestriction.h\n'}
+[3.047649] (ompl) StdoutLine: {'line': b'-- Up-to-date: /home/xm/final_ws/install/ompl/include/ompl-1.6/ompl/multilevel/datastructures/pathrestriction/FindSectionTypes.h\n'}
+[3.047671] (ompl) StdoutLine: {'line': b'-- Up-to-date: /home/xm/final_ws/install/ompl/include/ompl-1.6/ompl/multilevel/datastructures/pathrestriction/HeadAnalyzer.h\n'}
+[3.047694] (ompl) StdoutLine: {'line': b'-- Up-to-date: /home/xm/final_ws/install/ompl/include/ompl-1.6/ompl/multilevel/datastructures/pathrestriction/FindSection.h\n'}
+[3.047717] (ompl) StdoutLine: {'line': b'-- Up-to-date: /home/xm/final_ws/install/ompl/include/ompl-1.6/ompl/multilevel/datastructures/projections\n'}
+[3.047740] (ompl) StdoutLine: {'line': b'-- Up-to-date: /home/xm/final_ws/install/ompl/include/ompl-1.6/ompl/multilevel/datastructures/projections/EmptySet.h\n'}
+[3.047764] (ompl) StdoutLine: {'line': b'-- Up-to-date: /home/xm/final_ws/install/ompl/include/ompl-1.6/ompl/multilevel/datastructures/projections/SE3RN_R3.h\n'}
+[3.047787] (ompl) StdoutLine: {'line': b'-- Up-to-date: /home/xm/final_ws/install/ompl/include/ompl-1.6/ompl/multilevel/datastructures/projections/FiberedProjection.h\n'}
+[3.047809] (ompl) StdoutLine: {'line': b'-- Up-to-date: /home/xm/final_ws/install/ompl/include/ompl-1.6/ompl/multilevel/datastructures/projections/XRN_X.h\n'}
+[3.047831] (ompl) StdoutLine: {'line': b'-- Up-to-date: /home/xm/final_ws/install/ompl/include/ompl-1.6/ompl/multilevel/datastructures/projections/Relaxation.h\n'}
+[3.047855] (ompl) StdoutLine: {'line': b'-- Up-to-date: /home/xm/final_ws/install/ompl/include/ompl-1.6/ompl/multilevel/datastructures/projections/XRN_XRM_SO2.h\n'}
+[3.047878] (ompl) StdoutLine: {'line': b'-- Up-to-date: /home/xm/final_ws/install/ompl/include/ompl-1.6/ompl/multilevel/datastructures/projections/SE2_R2.h\n'}
+[3.047901] (ompl) StdoutLine: {'line': b'-- Up-to-date: /home/xm/final_ws/install/ompl/include/ompl-1.6/ompl/multilevel/datastructures/projections/XRN_XRM_SE2.h\n'}
+[3.047923] (ompl) StdoutLine: {'line': b'-- Up-to-date: /home/xm/final_ws/install/ompl/include/ompl-1.6/ompl/multilevel/datastructures/projections/RNSO2_RN.h\n'}
+[3.047946] (ompl) StdoutLine: {'line': b'-- Up-to-date: /home/xm/final_ws/install/ompl/include/ompl-1.6/ompl/multilevel/datastructures/projections/Identity.h\n'}
+[3.047972] (ompl) StdoutLine: {'line': b'-- Up-to-date: /home/xm/final_ws/install/ompl/include/ompl-1.6/ompl/multilevel/datastructures/projections/SO2N_SO2M.h\n'}
+[3.047998] (ompl) StdoutLine: {'line': b'-- Up-to-date: /home/xm/final_ws/install/ompl/include/ompl-1.6/ompl/multilevel/datastructures/projections/XRN_XRM.h\n'}
+[3.048024] (ompl) StdoutLine: {'line': b'-- Up-to-date: /home/xm/final_ws/install/ompl/include/ompl-1.6/ompl/multilevel/datastructures/projections/XRN_X_SE2.h\n'}
+[3.048050] (ompl) StdoutLine: {'line': b'-- Up-to-date: /home/xm/final_ws/install/ompl/include/ompl-1.6/ompl/multilevel/datastructures/projections/SE2RN_R2.h\n'}
+[3.048075] (ompl) StdoutLine: {'line': b'-- Up-to-date: /home/xm/final_ws/install/ompl/include/ompl-1.6/ompl/multilevel/datastructures/projections/None.h\n'}
+[3.048106] (ompl) StdoutLine: {'line': b'-- Up-to-date: /home/xm/final_ws/install/ompl/include/ompl-1.6/ompl/multilevel/datastructures/projections/XRN_X_SO2.h\n'}
+[3.048130] (ompl) StdoutLine: {'line': b'-- Up-to-date: /home/xm/final_ws/install/ompl/include/ompl-1.6/ompl/multilevel/datastructures/projections/XRN_XRM_SO3.h\n'}
+[3.048153] (ompl) StdoutLine: {'line': b'-- Up-to-date: /home/xm/final_ws/install/ompl/include/ompl-1.6/ompl/multilevel/datastructures/projections/XRN_X_SE3.h\n'}
+[3.048177] (ompl) StdoutLine: {'line': b'-- Up-to-date: /home/xm/final_ws/install/ompl/include/ompl-1.6/ompl/multilevel/datastructures/projections/XRN_X_SO3.h\n'}
+[3.048201] (ompl) StdoutLine: {'line': b'-- Up-to-date: /home/xm/final_ws/install/ompl/include/ompl-1.6/ompl/multilevel/datastructures/projections/SE3_R3.h\n'}
+[3.048256] (ompl) StdoutLine: {'line': b'-- Up-to-date: /home/xm/final_ws/install/ompl/include/ompl-1.6/ompl/multilevel/datastructures/projections/RN_RM.h\n'}
+[3.048285] (ompl) StdoutLine: {'line': b'-- Up-to-date: /home/xm/final_ws/install/ompl/include/ompl-1.6/ompl/multilevel/datastructures/projections/XRN_XRM_SE3.h\n'}
+[3.048312] (ompl) StdoutLine: {'line': b'-- Up-to-date: /home/xm/final_ws/install/ompl/include/ompl-1.6/ompl/multilevel/datastructures/Projection.h\n'}
+[3.048338] (ompl) StdoutLine: {'line': b'-- Up-to-date: /home/xm/final_ws/install/ompl/include/ompl-1.6/ompl/multilevel/datastructures/ProjectionTypes.h\n'}
+[3.048363] (ompl) StdoutLine: {'line': b'-- Up-to-date: /home/xm/final_ws/install/ompl/include/ompl-1.6/ompl/multilevel/datastructures/ParameterSmoothStep.h\n'}
+[3.048389] (ompl) StdoutLine: {'line': b'-- Up-to-date: /home/xm/final_ws/install/ompl/include/ompl-1.6/ompl/multilevel/datastructures/propagators\n'}
+[3.048413] (ompl) StdoutLine: {'line': b'-- Up-to-date: /home/xm/final_ws/install/ompl/include/ompl-1.6/ompl/multilevel/datastructures/propagators/BundleSpacePropagator.h\n'}
+[3.048439] (ompl) StdoutLine: {'line': b'-- Up-to-date: /home/xm/final_ws/install/ompl/include/ompl-1.6/ompl/multilevel/datastructures/propagators/Geometric.h\n'}
+[3.048467] (ompl) StdoutLine: {'line': b'-- Up-to-date: /home/xm/final_ws/install/ompl/include/ompl-1.6/ompl/multilevel/datastructures/importance\n'}
+[3.048493] (ompl) StdoutLine: {'line': b'-- Up-to-date: /home/xm/final_ws/install/ompl/include/ompl-1.6/ompl/multilevel/datastructures/importance/BundleSpaceImportance.h\n'}
+[3.048517] (ompl) StdoutLine: {'line': b'-- Up-to-date: /home/xm/final_ws/install/ompl/include/ompl-1.6/ompl/multilevel/datastructures/importance/Uniform.h\n'}
+[3.048541] (ompl) StdoutLine: {'line': b'-- Up-to-date: /home/xm/final_ws/install/ompl/include/ompl-1.6/ompl/multilevel/datastructures/importance/Exponential.h\n'}
+[3.048565] (ompl) StdoutLine: {'line': b'-- Up-to-date: /home/xm/final_ws/install/ompl/include/ompl-1.6/ompl/multilevel/datastructures/importance/Greedy.h\n'}
+[3.048589] (ompl) StdoutLine: {'line': b'-- Up-to-date: /home/xm/final_ws/install/ompl/include/ompl-1.6/ompl/multilevel/datastructures/Parameter.h\n'}
+[3.048642] (ompl) StdoutLine: {'line': b'-- Up-to-date: /home/xm/final_ws/install/ompl/include/ompl-1.6/ompl/multilevel/datastructures/BundleSpaceSequenceImpl.h\n'}
+[3.048676] (ompl) StdoutLine: {'line': b'-- Up-to-date: /home/xm/final_ws/install/ompl/include/ompl-1.6/ompl/multilevel/datastructures/BundleSpaceGraph.h\n'}
+[3.048703] (ompl) StdoutLine: {'line': b'-- Up-to-date: /home/xm/final_ws/install/ompl/include/ompl-1.6/ompl/multilevel/datastructures/ProjectionFactory.h\n'}
+[3.048729] (ompl) StdoutLine: {'line': b'-- Up-to-date: /home/xm/final_ws/install/ompl/include/ompl-1.6/ompl/multilevel/datastructures/BundleSpaceSequence.h\n'}
+[3.048755] (ompl) StdoutLine: {'line': b'-- Up-to-date: /home/xm/final_ws/install/ompl/include/ompl-1.6/ompl/multilevel/planners\n'}
+[3.048782] (ompl) StdoutLine: {'line': b'-- Up-to-date: /home/xm/final_ws/install/ompl/include/ompl-1.6/ompl/multilevel/planners/qrrt\n'}
+[3.048808] (ompl) StdoutLine: {'line': b'-- Up-to-date: /home/xm/final_ws/install/ompl/include/ompl-1.6/ompl/multilevel/planners/qrrt/QRRT.h\n'}
+[3.048834] (ompl) StdoutLine: {'line': b'-- Up-to-date: /home/xm/final_ws/install/ompl/include/ompl-1.6/ompl/multilevel/planners/qrrt/QRRTImpl.h\n'}
+[3.048859] (ompl) StdoutLine: {'line': b'-- Up-to-date: /home/xm/final_ws/install/ompl/include/ompl-1.6/ompl/multilevel/planners/qrrt/QRRTStarImpl.h\n'}
+[3.048882] (ompl) StdoutLine: {'line': b'-- Up-to-date: /home/xm/final_ws/install/ompl/include/ompl-1.6/ompl/multilevel/planners/qrrt/QRRTStar.h\n'}
+[3.048906] (ompl) StdoutLine: {'line': b'-- Up-to-date: /home/xm/final_ws/install/ompl/include/ompl-1.6/ompl/multilevel/planners/qmp\n'}
+[3.048930] (ompl) StdoutLine: {'line': b'-- Up-to-date: /home/xm/final_ws/install/ompl/include/ompl-1.6/ompl/multilevel/planners/qmp/QMP.h\n'}
+[3.048955] (ompl) StdoutLine: {'line': b'-- Up-to-date: /home/xm/final_ws/install/ompl/include/ompl-1.6/ompl/multilevel/planners/qmp/QMPStarImpl.h\n'}
+[3.048979] (ompl) StdoutLine: {'line': b'-- Up-to-date: /home/xm/final_ws/install/ompl/include/ompl-1.6/ompl/multilevel/planners/qmp/QMPImpl.h\n'}
+[3.049003] (ompl) StdoutLine: {'line': b'-- Up-to-date: /home/xm/final_ws/install/ompl/include/ompl-1.6/ompl/multilevel/planners/qmp/QMPStar.h\n'}
+[3.049027] (ompl) StdoutLine: {'line': b'-- Up-to-date: /home/xm/final_ws/install/ompl/include/ompl-1.6/ompl/tools\n'}
+[3.049050] (ompl) StdoutLine: {'line': b'-- Up-to-date: /home/xm/final_ws/install/ompl/include/ompl-1.6/ompl/tools/thunder\n'}
+[3.049078] (ompl) StdoutLine: {'line': b'-- Up-to-date: /home/xm/final_ws/install/ompl/include/ompl-1.6/ompl/tools/thunder/Thunder.h\n'}
+[3.049107] (ompl) StdoutLine: {'line': b'-- Up-to-date: /home/xm/final_ws/install/ompl/include/ompl-1.6/ompl/tools/thunder/SPARSdb.h\n'}
+[3.049130] (ompl) StdoutLine: {'line': b'-- Up-to-date: /home/xm/final_ws/install/ompl/include/ompl-1.6/ompl/tools/thunder/ThunderDB.h\n'}
+[3.049155] (ompl) StdoutLine: {'line': b'-- Up-to-date: /home/xm/final_ws/install/ompl/include/ompl-1.6/ompl/tools/lightning\n'}
+[3.049179] (ompl) StdoutLine: {'line': b'-- Up-to-date: /home/xm/final_ws/install/ompl/include/ompl-1.6/ompl/tools/lightning/LightningDB.h\n'}
+[3.049202] (ompl) StdoutLine: {'line': b'-- Up-to-date: /home/xm/final_ws/install/ompl/include/ompl-1.6/ompl/tools/lightning/DynamicTimeWarp.h\n'}
+[3.049226] (ompl) StdoutLine: {'line': b'-- Up-to-date: /home/xm/final_ws/install/ompl/include/ompl-1.6/ompl/tools/lightning/Lightning.h\n'}
+[3.049249] (ompl) StdoutLine: {'line': b'-- Up-to-date: /home/xm/final_ws/install/ompl/include/ompl-1.6/ompl/tools/experience\n'}
+[3.049273] (ompl) StdoutLine: {'line': b'-- Up-to-date: /home/xm/final_ws/install/ompl/include/ompl-1.6/ompl/tools/experience/ExperienceSetup.h\n'}
+[3.049298] (ompl) StdoutLine: {'line': b'-- Up-to-date: /home/xm/final_ws/install/ompl/include/ompl-1.6/ompl/tools/multiplan\n'}
+[3.049322] (ompl) StdoutLine: {'line': b'-- Up-to-date: /home/xm/final_ws/install/ompl/include/ompl-1.6/ompl/tools/multiplan/OptimizePlan.h\n'}
+[3.049346] (ompl) StdoutLine: {'line': b'-- Up-to-date: /home/xm/final_ws/install/ompl/include/ompl-1.6/ompl/tools/multiplan/ParallelPlan.h\n'}
+[3.049371] (ompl) StdoutLine: {'line': b'-- Up-to-date: /home/xm/final_ws/install/ompl/include/ompl-1.6/ompl/tools/debug\n'}
+[3.049397] (ompl) StdoutLine: {'line': b'-- Up-to-date: /home/xm/final_ws/install/ompl/include/ompl-1.6/ompl/tools/debug/Profiler.h\n'}
+[3.049420] (ompl) StdoutLine: {'line': b'-- Up-to-date: /home/xm/final_ws/install/ompl/include/ompl-1.6/ompl/tools/debug/PlannerMonitor.h\n'}
+[3.049446] (ompl) StdoutLine: {'line': b'-- Up-to-date: /home/xm/final_ws/install/ompl/include/ompl-1.6/ompl/tools/config\n'}
+[3.049470] (ompl) StdoutLine: {'line': b'-- Up-to-date: /home/xm/final_ws/install/ompl/include/ompl-1.6/ompl/tools/config/SelfConfig.h\n'}
+[3.049494] (ompl) StdoutLine: {'line': b'-- Up-to-date: /home/xm/final_ws/install/ompl/include/ompl-1.6/ompl/tools/config/MagicConstants.h\n'}
+[3.049518] (ompl) StdoutLine: {'line': b'-- Up-to-date: /home/xm/final_ws/install/ompl/include/ompl-1.6/ompl/tools/benchmark\n'}
+[3.049541] (ompl) StdoutLine: {'line': b'-- Up-to-date: /home/xm/final_ws/install/ompl/include/ompl-1.6/ompl/tools/benchmark/MachineSpecs.h\n'}
+[3.051100] (ompl) StdoutLine: {'line': b'-- Up-to-date: /home/xm/final_ws/install/ompl/include/ompl-1.6/ompl/tools/benchmark/Benchmark.h\n'}
+[3.051135] (ompl) StdoutLine: {'line': b'-- Up-to-date: /home/xm/final_ws/install/ompl/include/ompl-1.6/ompl/base\n'}
+[3.051163] (ompl) StdoutLine: {'line': b'-- Up-to-date: /home/xm/final_ws/install/ompl/include/ompl-1.6/ompl/base/PlannerDataStorage.h\n'}
+[3.051189] (ompl) StdoutLine: {'line': b'-- Up-to-date: /home/xm/final_ws/install/ompl/include/ompl-1.6/ompl/base/TypedSpaceInformation.h\n'}
+[3.051214] (ompl) StdoutLine: {'line': b'-- Up-to-date: /home/xm/final_ws/install/ompl/include/ompl-1.6/ompl/base/PlannerData.h\n'}
+[3.051239] (ompl) StdoutLine: {'line': b'-- Up-to-date: /home/xm/final_ws/install/ompl/include/ompl-1.6/ompl/base/GoalTypes.h\n'}
+[3.051262] (ompl) StdoutLine: {'line': b'-- Up-to-date: /home/xm/final_ws/install/ompl/include/ompl-1.6/ompl/base/MotionValidator.h\n'}
+[3.051286] (ompl) StdoutLine: {'line': b'-- Up-to-date: /home/xm/final_ws/install/ompl/include/ompl-1.6/ompl/base/objectives\n'}
+[3.051309] (ompl) StdoutLine: {'line': b'-- Up-to-date: /home/xm/final_ws/install/ompl/include/ompl-1.6/ompl/base/objectives/PathLengthOptimizationObjective.h\n'}
+[3.051334] (ompl) StdoutLine: {'line': b'-- Up-to-date: /home/xm/final_ws/install/ompl/include/ompl-1.6/ompl/base/objectives/MechanicalWorkOptimizationObjective.h\n'}
+[3.051357] (ompl) StdoutLine: {'line': b'-- Up-to-date: /home/xm/final_ws/install/ompl/include/ompl-1.6/ompl/base/objectives/MinimizeArrivalTime.h\n'}
+[3.051381] (ompl) StdoutLine: {'line': b'-- Up-to-date: /home/xm/final_ws/install/ompl/include/ompl-1.6/ompl/base/objectives/VFMechanicalWorkOptimizationObjective.h\n'}
+[3.051406] (ompl) StdoutLine: {'line': b'-- Up-to-date: /home/xm/final_ws/install/ompl/include/ompl-1.6/ompl/base/objectives/ControlDurationObjective.h\n'}
+[3.051430] (ompl) StdoutLine: {'line': b'-- Up-to-date: /home/xm/final_ws/install/ompl/include/ompl-1.6/ompl/base/objectives/MinimaxObjective.h\n'}
+[3.051453] (ompl) StdoutLine: {'line': b'-- Up-to-date: /home/xm/final_ws/install/ompl/include/ompl-1.6/ompl/base/objectives/VFUpstreamCriterionOptimizationObjective.h\n'}
+[3.051475] (ompl) StdoutLine: {'line': b'-- Up-to-date: /home/xm/final_ws/install/ompl/include/ompl-1.6/ompl/base/objectives/MaximizeMinClearanceObjective.h\n'}
+[3.051499] (ompl) StdoutLine: {'line': b'-- Up-to-date: /home/xm/final_ws/install/ompl/include/ompl-1.6/ompl/base/objectives/StateCostIntegralObjective.h\n'}
+[3.051522] (ompl) StdoutLine: {'line': b'-- Up-to-date: /home/xm/final_ws/install/ompl/include/ompl-1.6/ompl/base/StateValidityChecker.h\n'}
+[3.051545] (ompl) StdoutLine: {'line': b'-- Up-to-date: /home/xm/final_ws/install/ompl/include/ompl-1.6/ompl/base/Cost.h\n'}
+[3.051569] (ompl) StdoutLine: {'line': b'-- Up-to-date: /home/xm/final_ws/install/ompl/include/ompl-1.6/ompl/base/Constraint.h\n'}
+[3.051592] (ompl) StdoutLine: {'line': b'-- Up-to-date: /home/xm/final_ws/install/ompl/include/ompl-1.6/ompl/base/DiscreteMotionValidator.h\n'}
+[3.051614] (ompl) StdoutLine: {'line': b'-- Up-to-date: /home/xm/final_ws/install/ompl/include/ompl-1.6/ompl/base/ProblemDefinition.h\n'}
+[3.051643] (ompl) StdoutLine: {'line': b'-- Up-to-date: /home/xm/final_ws/install/ompl/include/ompl-1.6/ompl/base/StateSamplerArray.h\n'}
+[3.051665] (ompl) StdoutLine: {'line': b'-- Up-to-date: /home/xm/final_ws/install/ompl/include/ompl-1.6/ompl/base/Path.h\n'}
+[3.051692] (ompl) StdoutLine: {'line': b'-- Up-to-date: /home/xm/final_ws/install/ompl/include/ompl-1.6/ompl/base/Goal.h\n'}
+[3.051890] (ompl) StdoutLine: {'line': b'-- Up-to-date: /home/xm/final_ws/install/ompl/include/ompl-1.6/ompl/base/terminationconditions\n'}
+[3.051937] (ompl) StdoutLine: {'line': b'-- Up-to-date: /home/xm/final_ws/install/ompl/include/ompl-1.6/ompl/base/terminationconditions/IterationTerminationCondition.h\n'}
+[3.051966] (ompl) StdoutLine: {'line': b'-- Up-to-date: /home/xm/final_ws/install/ompl/include/ompl-1.6/ompl/base/terminationconditions/CostConvergenceTerminationCondition.h\n'}
+[3.051995] (ompl) StdoutLine: {'line': b'-- Up-to-date: /home/xm/final_ws/install/ompl/include/ompl-1.6/ompl/base/GenericParam.h\n'}
+[3.052023] (ompl) StdoutLine: {'line': b'-- Up-to-date: /home/xm/final_ws/install/ompl/include/ompl-1.6/ompl/base/StateSampler.h\n'}
+[3.052048] (ompl) StdoutLine: {'line': b'-- Up-to-date: /home/xm/final_ws/install/ompl/include/ompl-1.6/ompl/base/samplers\n'}
+[3.052074] (ompl) StdoutLine: {'line': b'-- Up-to-date: /home/xm/final_ws/install/ompl/include/ompl-1.6/ompl/base/samplers/BridgeTestValidStateSampler.h\n'}
+[3.052101] (ompl) StdoutLine: {'line': b'-- Up-to-date: /home/xm/final_ws/install/ompl/include/ompl-1.6/ompl/base/samplers/UniformValidStateSampler.h\n'}
+[3.052133] (ompl) StdoutLine: {'line': b'-- Up-to-date: /home/xm/final_ws/install/ompl/include/ompl-1.6/ompl/base/samplers/deterministic\n'}
+[3.052158] (ompl) StdoutLine: {'line': b'-- Up-to-date: /home/xm/final_ws/install/ompl/include/ompl-1.6/ompl/base/samplers/deterministic/DeterministicSequence.h\n'}
+[3.052183] (ompl) StdoutLine: {'line': b'-- Up-to-date: /home/xm/final_ws/install/ompl/include/ompl-1.6/ompl/base/samplers/deterministic/PrecomputedSequence.h\n'}
+[3.052208] (ompl) StdoutLine: {'line': b'-- Up-to-date: /home/xm/final_ws/install/ompl/include/ompl-1.6/ompl/base/samplers/deterministic/HaltonSequence.h\n'}
+[3.052233] (ompl) StdoutLine: {'line': b'-- Up-to-date: /home/xm/final_ws/install/ompl/include/ompl-1.6/ompl/base/samplers/informed\n'}
+[3.052257] (ompl) StdoutLine: {'line': b'-- Up-to-date: /home/xm/final_ws/install/ompl/include/ompl-1.6/ompl/base/samplers/informed/RejectionInfSampler.h\n'}
+[3.052281] (ompl) StdoutLine: {'line': b'-- Up-to-date: /home/xm/final_ws/install/ompl/include/ompl-1.6/ompl/base/samplers/informed/PathLengthDirectInfSampler.h\n'}
+[3.052305] (ompl) StdoutLine: {'line': b'-- Up-to-date: /home/xm/final_ws/install/ompl/include/ompl-1.6/ompl/base/samplers/informed/OrderedInfSampler.h\n'}
+[3.052329] (ompl) StdoutLine: {'line': b'-- Up-to-date: /home/xm/final_ws/install/ompl/include/ompl-1.6/ompl/base/samplers/MinimumClearanceValidStateSampler.h\n'}
+[3.052352] (ompl) StdoutLine: {'line': b'-- Up-to-date: /home/xm/final_ws/install/ompl/include/ompl-1.6/ompl/base/samplers/MaximizeClearanceValidStateSampler.h\n'}
+[3.052376] (ompl) StdoutLine: {'line': b'-- Up-to-date: /home/xm/final_ws/install/ompl/include/ompl-1.6/ompl/base/samplers/ObstacleBasedValidStateSampler.h\n'}
+[3.052400] (ompl) StdoutLine: {'line': b'-- Up-to-date: /home/xm/final_ws/install/ompl/include/ompl-1.6/ompl/base/samplers/GaussianValidStateSampler.h\n'}
+[3.052424] (ompl) StdoutLine: {'line': b'-- Up-to-date: /home/xm/final_ws/install/ompl/include/ompl-1.6/ompl/base/samplers/InformedStateSampler.h\n'}
+[3.052448] (ompl) StdoutLine: {'line': b'-- Up-to-date: /home/xm/final_ws/install/ompl/include/ompl-1.6/ompl/base/samplers/DeterministicStateSampler.h\n'}
+[3.052472] (ompl) StdoutLine: {'line': b'-- Up-to-date: /home/xm/final_ws/install/ompl/include/ompl-1.6/ompl/base/samplers/ConditionalStateSampler.h\n'}
+[3.052496] (ompl) StdoutLine: {'line': b'-- Up-to-date: /home/xm/final_ws/install/ompl/include/ompl-1.6/ompl/base/ValidStateSampler.h\n'}
+[3.052522] (ompl) StdoutLine: {'line': b'-- Up-to-date: /home/xm/final_ws/install/ompl/include/ompl-1.6/ompl/base/SolutionNonExistenceProof.h\n'}
+[3.052546] (ompl) StdoutLine: {'line': b'-- Up-to-date: /home/xm/final_ws/install/ompl/include/ompl-1.6/ompl/base/spaces\n'}
+[3.052570] (ompl) StdoutLine: {'line': b'-- Up-to-date: /home/xm/final_ws/install/ompl/include/ompl-1.6/ompl/base/spaces/SE2StateSpace.h\n'}
+[3.052594] (ompl) StdoutLine: {'line': b'-- Up-to-date: /home/xm/final_ws/install/ompl/include/ompl-1.6/ompl/base/spaces/constraint\n'}
+[3.052617] (ompl) StdoutLine: {'line': b'-- Up-to-date: /home/xm/final_ws/install/ompl/include/ompl-1.6/ompl/base/spaces/constraint/ConstrainedStateSpace.h\n'}
+[3.052641] (ompl) StdoutLine: {'line': b'-- Up-to-date: /home/xm/final_ws/install/ompl/include/ompl-1.6/ompl/base/spaces/constraint/ProjectedStateSpace.h\n'}
+[3.052664] (ompl) StdoutLine: {'line': b'-- Up-to-date: /home/xm/final_ws/install/ompl/include/ompl-1.6/ompl/base/spaces/constraint/AtlasStateSpace.h\n'}
+[3.052687] (ompl) StdoutLine: {'line': b'-- Up-to-date: /home/xm/final_ws/install/ompl/include/ompl-1.6/ompl/base/spaces/constraint/AtlasChart.h\n'}
+[3.052711] (ompl) StdoutLine: {'line': b'-- Up-to-date: /home/xm/final_ws/install/ompl/include/ompl-1.6/ompl/base/spaces/constraint/TangentBundleStateSpace.h\n'}
+[3.052734] (ompl) StdoutLine: {'line': b'-- Up-to-date: /home/xm/final_ws/install/ompl/include/ompl-1.6/ompl/base/spaces/DiscreteStateSpace.h\n'}
+[3.052757] (ompl) StdoutLine: {'line': b'-- Up-to-date: /home/xm/final_ws/install/ompl/include/ompl-1.6/ompl/base/spaces/SpaceTimeStateSpace.h\n'}
+[3.052780] (ompl) StdoutLine: {'line': b'-- Up-to-date: /home/xm/final_ws/install/ompl/include/ompl-1.6/ompl/base/spaces/TimeStateSpace.h\n'}
+[3.052803] (ompl) StdoutLine: {'line': b'-- Up-to-date: /home/xm/final_ws/install/ompl/include/ompl-1.6/ompl/base/spaces/RealVectorBounds.h\n'}
+[3.052826] (ompl) StdoutLine: {'line': b'-- Up-to-date: /home/xm/final_ws/install/ompl/include/ompl-1.6/ompl/base/spaces/RealVectorStateSpace.h\n'}
+[3.052854] (ompl) StdoutLine: {'line': b'-- Up-to-date: /home/xm/final_ws/install/ompl/include/ompl-1.6/ompl/base/spaces/ReedsSheppStateSpace.h\n'}
+[3.052878] (ompl) StdoutLine: {'line': b'-- Up-to-date: /home/xm/final_ws/install/ompl/include/ompl-1.6/ompl/base/spaces/SO2StateSpace.h\n'}
+[3.052901] (ompl) StdoutLine: {'line': b'-- Up-to-date: /home/xm/final_ws/install/ompl/include/ompl-1.6/ompl/base/spaces/WrapperStateSpace.h\n'}
+[3.052924] (ompl) StdoutLine: {'line': b'-- Up-to-date: /home/xm/final_ws/install/ompl/include/ompl-1.6/ompl/base/spaces/SE3StateSpace.h\n'}
+[3.052946] (ompl) StdoutLine: {'line': b'-- Up-to-date: /home/xm/final_ws/install/ompl/include/ompl-1.6/ompl/base/spaces/DubinsStateSpace.h\n'}
+[3.052971] (ompl) StdoutLine: {'line': b'-- Up-to-date: /home/xm/final_ws/install/ompl/include/ompl-1.6/ompl/base/spaces/RealVectorStateProjections.h\n'}
+[3.052998] (ompl) StdoutLine: {'line': b'-- Up-to-date: /home/xm/final_ws/install/ompl/include/ompl-1.6/ompl/base/spaces/EmptyStateSpace.h\n'}
+[3.053021] (ompl) StdoutLine: {'line': b'-- Up-to-date: /home/xm/final_ws/install/ompl/include/ompl-1.6/ompl/base/spaces/SO3StateSpace.h\n'}
+[3.053044] (ompl) StdoutLine: {'line': b'-- Up-to-date: /home/xm/final_ws/install/ompl/include/ompl-1.6/ompl/base/spaces/special\n'}
+[3.053067] (ompl) StdoutLine: {'line': b'-- Up-to-date: /home/xm/final_ws/install/ompl/include/ompl-1.6/ompl/base/spaces/special/MobiusStateSpace.h\n'}
+[3.053089] (ompl) StdoutLine: {'line': b'-- Up-to-date: /home/xm/final_ws/install/ompl/include/ompl-1.6/ompl/base/spaces/special/KleinBottleStateSpace.h\n'}
+[3.053113] (ompl) StdoutLine: {'line': b'-- Up-to-date: /home/xm/final_ws/install/ompl/include/ompl-1.6/ompl/base/spaces/special/SphereStateSpace.h\n'}
+[3.053135] (ompl) StdoutLine: {'line': b'-- Up-to-date: /home/xm/final_ws/install/ompl/include/ompl-1.6/ompl/base/spaces/special/TorusStateSpace.h\n'}
+[3.053158] (ompl) StdoutLine: {'line': b'-- Up-to-date: /home/xm/final_ws/install/ompl/include/ompl-1.6/ompl/base/OptimizationObjective.h\n'}
+[3.053184] (ompl) StdoutLine: {'line': b'-- Up-to-date: /home/xm/final_ws/install/ompl/include/ompl-1.6/ompl/base/ProjectionEvaluator.h\n'}
+[3.053207] (ompl) StdoutLine: {'line': b'-- Up-to-date: /home/xm/final_ws/install/ompl/include/ompl-1.6/ompl/base/ScopedState.h\n'}
+[3.053268] (ompl) StdoutLine: {'line': b'-- Up-to-date: /home/xm/final_ws/install/ompl/include/ompl-1.6/ompl/base/PlannerTerminationCondition.h\n'}
+[3.053298] (ompl) StdoutLine: {'line': b'-- Up-to-date: /home/xm/final_ws/install/ompl/include/ompl-1.6/ompl/base/goals\n'}
+[3.053324] (ompl) StdoutLine: {'line': b'-- Up-to-date: /home/xm/final_ws/install/ompl/include/ompl-1.6/ompl/base/goals/GoalSampleableRegion.h\n'}
+[3.053349] (ompl) StdoutLine: {'line': b'-- Up-to-date: /home/xm/final_ws/install/ompl/include/ompl-1.6/ompl/base/goals/GoalLazySamples.h\n'}
+[3.053375] (ompl) StdoutLine: {'line': b'-- Up-to-date: /home/xm/final_ws/install/ompl/include/ompl-1.6/ompl/base/goals/GoalStates.h\n'}
+[3.053402] (ompl) StdoutLine: {'line': b'-- Up-to-date: /home/xm/final_ws/install/ompl/include/ompl-1.6/ompl/base/goals/GoalState.h\n'}
+[3.053427] (ompl) StdoutLine: {'line': b'-- Up-to-date: /home/xm/final_ws/install/ompl/include/ompl-1.6/ompl/base/goals/GoalSpace.h\n'}
+[3.053451] (ompl) StdoutLine: {'line': b'-- Up-to-date: /home/xm/final_ws/install/ompl/include/ompl-1.6/ompl/base/goals/GoalRegion.h\n'}
+[3.053475] (ompl) StdoutLine: {'line': b'-- Up-to-date: /home/xm/final_ws/install/ompl/include/ompl-1.6/ompl/base/Planner.h\n'}
+[3.053499] (ompl) StdoutLine: {'line': b'-- Up-to-date: /home/xm/final_ws/install/ompl/include/ompl-1.6/ompl/base/StateSpace.h\n'}
+[3.053523] (ompl) StdoutLine: {'line': b'-- Up-to-date: /home/xm/final_ws/install/ompl/include/ompl-1.6/ompl/base/TypedStateValidityChecker.h\n'}
+[3.053547] (ompl) StdoutLine: {'line': b'-- Up-to-date: /home/xm/final_ws/install/ompl/include/ompl-1.6/ompl/base/StateStorage.h\n'}
+[3.053570] (ompl) StdoutLine: {'line': b'-- Up-to-date: /home/xm/final_ws/install/ompl/include/ompl-1.6/ompl/base/PrecomputedStateSampler.h\n'}
+[3.053594] (ompl) StdoutLine: {'line': b'-- Up-to-date: /home/xm/final_ws/install/ompl/include/ompl-1.6/ompl/base/PlannerDataGraph.h\n'}
+[3.053618] (ompl) StdoutLine: {'line': b'-- Up-to-date: /home/xm/final_ws/install/ompl/include/ompl-1.6/ompl/base/SpaceInformation.h\n'}
+[3.053641] (ompl) StdoutLine: {'line': b'-- Up-to-date: /home/xm/final_ws/install/ompl/include/ompl-1.6/ompl/base/ConstrainedSpaceInformation.h\n'}
+[3.053666] (ompl) StdoutLine: {'line': b'-- Up-to-date: /home/xm/final_ws/install/ompl/include/ompl-1.6/ompl/base/State.h\n'}
+[3.053689] (ompl) StdoutLine: {'line': b'-- Up-to-date: /home/xm/final_ws/install/ompl/include/ompl-1.6/ompl/base/PlannerStatus.h\n'}
+[3.053712] (ompl) StdoutLine: {'line': b'-- Up-to-date: /home/xm/final_ws/install/ompl/include/ompl-1.6/ompl/base/StateSpaceTypes.h\n'}
+[3.053735] (ompl) StdoutLine: {'line': b'-- Up-to-date: /home/xm/final_ws/install/ompl/include/ompl-1.6/ompl/util\n'}
+[3.053757] (ompl) StdoutLine: {'line': b'-- Up-to-date: /home/xm/final_ws/install/ompl/include/ompl-1.6/ompl/util/DisableCompilerWarning.h\n'}
+[3.053782] (ompl) StdoutLine: {'line': b'-- Up-to-date: /home/xm/final_ws/install/ompl/include/ompl-1.6/ompl/util/RandomNumbers.h\n'}
+[3.053805] (ompl) StdoutLine: {'line': b'-- Up-to-date: /home/xm/final_ws/install/ompl/include/ompl-1.6/ompl/util/PPM.h\n'}
+[3.053829] (ompl) StdoutLine: {'line': b'-- Up-to-date: /home/xm/final_ws/install/ompl/include/ompl-1.6/ompl/util/String.h\n'}
+[3.053852] (ompl) StdoutLine: {'line': b'-- Up-to-date: /home/xm/final_ws/install/ompl/include/ompl-1.6/ompl/util/ClassForward.h\n'}
+[3.053876] (ompl) StdoutLine: {'line': b'-- Up-to-date: /home/xm/final_ws/install/ompl/include/ompl-1.6/ompl/util/Time.h\n'}
+[3.053900] (ompl) StdoutLine: {'line': b'-- Up-to-date: /home/xm/final_ws/install/ompl/include/ompl-1.6/ompl/util/GeometricEquations.h\n'}
+[3.070316] (ompl) StdoutLine: {'line': b'-- Up-to-date: /home/xm/final_ws/install/ompl/include/ompl-1.6/ompl/util/ProlateHyperspheroid.h\n'}
+[3.070388] (ompl) StdoutLine: {'line': b'-- Up-to-date: /home/xm/final_ws/install/ompl/include/ompl-1.6/ompl/util/Hash.h\n'}
+[3.070419] (ompl) StdoutLine: {'line': b'-- Up-to-date: /home/xm/final_ws/install/ompl/include/ompl-1.6/ompl/util/Exception.h\n'}
+[3.070448] (ompl) StdoutLine: {'line': b'-- Up-to-date: /home/xm/final_ws/install/ompl/include/ompl-1.6/ompl/util/Console.h\n'}
+[3.070473] (ompl) StdoutLine: {'line': b'-- Up-to-date: /home/xm/final_ws/install/ompl/include/ompl-1.6/ompl/datastructures\n'}
+[3.070499] (ompl) StdoutLine: {'line': b'-- Up-to-date: /home/xm/final_ws/install/ompl/include/ompl-1.6/ompl/datastructures/GridB.h\n'}
+[3.070523] (ompl) StdoutLine: {'line': b'-- Up-to-date: /home/xm/final_ws/install/ompl/include/ompl-1.6/ompl/datastructures/NearestNeighborsLinear.h\n'}
+[3.070549] (ompl) StdoutLine: {'line': b'-- Up-to-date: /home/xm/final_ws/install/ompl/include/ompl-1.6/ompl/datastructures/NearestNeighborsGNAT.h\n'}
+[3.070575] (ompl) StdoutLine: {'line': b'-- Up-to-date: /home/xm/final_ws/install/ompl/include/ompl-1.6/ompl/datastructures/DynamicSSSP.h\n'}
+[3.070602] (ompl) StdoutLine: {'line': b'-- Up-to-date: /home/xm/final_ws/install/ompl/include/ompl-1.6/ompl/datastructures/Permutation.h\n'}
+[3.070631] (ompl) StdoutLine: {'line': b'-- Up-to-date: /home/xm/final_ws/install/ompl/include/ompl-1.6/ompl/datastructures/NearestNeighborsGNATNoThreadSafety.h\n'}
+[3.070657] (ompl) StdoutLine: {'line': b'-- Up-to-date: /home/xm/final_ws/install/ompl/include/ompl-1.6/ompl/datastructures/NearestNeighbors.h\n'}
+[3.070682] (ompl) StdoutLine: {'line': b'-- Up-to-date: /home/xm/final_ws/install/ompl/include/ompl-1.6/ompl/datastructures/NearestNeighborsSqrtApprox.h\n'}
+[3.071280] (ompl) StdoutLine: {'line': b'-- Up-to-date: /home/xm/final_ws/install/ompl/include/ompl-1.6/ompl/datastructures/NearestNeighborsFLANN.h\n'}
+[3.071398] (ompl) StdoutLine: {'line': b'-- Up-to-date: /home/xm/final_ws/install/ompl/include/ompl-1.6/ompl/datastructures/Grid.h\n'}
+[3.071436] (ompl) StdoutLine: {'line': b'-- Up-to-date: /home/xm/final_ws/install/ompl/include/ompl-1.6/ompl/datastructures/GreedyKCenters.h\n'}
+[3.071465] (ompl) StdoutLine: {'line': b'-- Up-to-date: /home/xm/final_ws/install/ompl/include/ompl-1.6/ompl/datastructures/PDF.h\n'}
+[3.071609] (ompl) StdoutLine: {'line': b'-- Up-to-date: /home/xm/final_ws/install/ompl/include/ompl-1.6/ompl/datastructures/LPAstarOnGraph.h\n'}
+[3.071649] (ompl) StdoutLine: {'line': b'-- Up-to-date: /home/xm/final_ws/install/ompl/include/ompl-1.6/ompl/datastructures/AdjacencyList.h\n'}
+[3.071678] (ompl) StdoutLine: {'line': b'-- Up-to-date: /home/xm/final_ws/install/ompl/include/ompl-1.6/ompl/datastructures/BinaryHeap.h\n'}
+[3.071787] (ompl) StdoutLine: {'line': b'-- Up-to-date: /home/xm/final_ws/install/ompl/include/ompl-1.6/ompl/datastructures/GridN.h\n'}
+[3.071865] (ompl) StdoutLine: {'line': b'-- Up-to-date: /home/xm/final_ws/install/ompl/include/ompl-1.6/ompl/control\n'}
+[3.072270] (ompl) StdoutLine: {'line': b'-- Up-to-date: /home/xm/final_ws/install/ompl/include/ompl-1.6/ompl/control/PlannerDataStorage.h\n'}
+[3.079567] (ompl) StdoutLine: {'line': b'-- Up-to-date: /home/xm/final_ws/install/ompl/include/ompl-1.6/ompl/control/PlannerData.h\n'}
+[3.083634] (ompl) StdoutLine: {'line': b'-- Up-to-date: /home/xm/final_ws/install/ompl/include/ompl-1.6/ompl/control/PathControl.h\n'}
+[3.083711] (ompl) StdoutLine: {'line': b'-- Up-to-date: /home/xm/final_ws/install/ompl/include/ompl-1.6/ompl/control/DirectedControlSampler.h\n'}
+[3.083745] (ompl) StdoutLine: {'line': b'-- Up-to-date: /home/xm/final_ws/install/ompl/include/ompl-1.6/ompl/control/StatePropagator.h\n'}
+[3.083772] (ompl) StdoutLine: {'line': b'-- Up-to-date: /home/xm/final_ws/install/ompl/include/ompl-1.6/ompl/control/SimpleSetup.h\n'}
+[3.083798] (ompl) StdoutLine: {'line': b'-- Up-to-date: /home/xm/final_ws/install/ompl/include/ompl-1.6/ompl/control/ControlSpace.h\n'}
+[3.083824] (ompl) StdoutLine: {'line': b'-- Up-to-date: /home/xm/final_ws/install/ompl/include/ompl-1.6/ompl/control/ControlSpaceTypes.h\n'}
+[3.083859] (ompl) StdoutLine: {'line': b'-- Up-to-date: /home/xm/final_ws/install/ompl/include/ompl-1.6/ompl/control/Control.h\n'}
+[3.083885] (ompl) StdoutLine: {'line': b'-- Up-to-date: /home/xm/final_ws/install/ompl/include/ompl-1.6/ompl/control/ODESolver.h\n'}
+[3.083909] (ompl) StdoutLine: {'line': b'-- Up-to-date: /home/xm/final_ws/install/ompl/include/ompl-1.6/ompl/control/spaces\n'}
+[3.083934] (ompl) StdoutLine: {'line': b'-- Up-to-date: /home/xm/final_ws/install/ompl/include/ompl-1.6/ompl/control/spaces/RealVectorControlSpace.h\n'}
+[3.083959] (ompl) StdoutLine: {'line': b'-- Up-to-date: /home/xm/final_ws/install/ompl/include/ompl-1.6/ompl/control/spaces/DiscreteControlSpace.h\n'}
+[3.083984] (ompl) StdoutLine: {'line': b'-- Up-to-date: /home/xm/final_ws/install/ompl/include/ompl-1.6/ompl/control/SimpleDirectedControlSampler.h\n'}
+[3.084009] (ompl) StdoutLine: {'line': b'-- Up-to-date: /home/xm/final_ws/install/ompl/include/ompl-1.6/ompl/control/planners\n'}
+[3.084034] (ompl) StdoutLine: {'line': b'-- Up-to-date: /home/xm/final_ws/install/ompl/include/ompl-1.6/ompl/control/planners/kpiece\n'}
+[3.084058] (ompl) StdoutLine: {'line': b'-- Up-to-date: /home/xm/final_ws/install/ompl/include/ompl-1.6/ompl/control/planners/kpiece/KPIECE1.h\n'}
+[3.084082] (ompl) StdoutLine: {'line': b'-- Up-to-date: /home/xm/final_ws/install/ompl/include/ompl-1.6/ompl/control/planners/sst\n'}
+[3.084106] (ompl) StdoutLine: {'line': b'-- Up-to-date: /home/xm/final_ws/install/ompl/include/ompl-1.6/ompl/control/planners/sst/SST.h\n'}
+[3.084129] (ompl) StdoutLine: {'line': b'-- Up-to-date: /home/xm/final_ws/install/ompl/include/ompl-1.6/ompl/control/planners/pdst\n'}
+[3.084154] (ompl) StdoutLine: {'line': b'-- Up-to-date: /home/xm/final_ws/install/ompl/include/ompl-1.6/ompl/control/planners/pdst/PDST.h\n'}
+[3.084183] (ompl) StdoutLine: {'line': b'-- Up-to-date: /home/xm/final_ws/install/ompl/include/ompl-1.6/ompl/control/planners/PlannerIncludes.h\n'}
+[3.084215] (ompl) StdoutLine: {'line': b'-- Up-to-date: /home/xm/final_ws/install/ompl/include/ompl-1.6/ompl/control/planners/est\n'}
+[3.084240] (ompl) StdoutLine: {'line': b'-- Up-to-date: /home/xm/final_ws/install/ompl/include/ompl-1.6/ompl/control/planners/est/EST.h\n'}
+[3.084263] (ompl) StdoutLine: {'line': b'-- Up-to-date: /home/xm/final_ws/install/ompl/include/ompl-1.6/ompl/control/planners/syclop\n'}
+[3.084288] (ompl) StdoutLine: {'line': b'-- Up-to-date: /home/xm/final_ws/install/ompl/include/ompl-1.6/ompl/control/planners/syclop/GridDecomposition.h\n'}
+[3.084313] (ompl) StdoutLine: {'line': b'-- Up-to-date: /home/xm/final_ws/install/ompl/include/ompl-1.6/ompl/control/planners/syclop/SyclopEST.h\n'}
+[3.084336] (ompl) StdoutLine: {'line': b'-- Up-to-date: /home/xm/final_ws/install/ompl/include/ompl-1.6/ompl/control/planners/syclop/SyclopRRT.h\n'}
+[3.084360] (ompl) StdoutLine: {'line': b'-- Up-to-date: /home/xm/final_ws/install/ompl/include/ompl-1.6/ompl/control/planners/syclop/Decomposition.h\n'}
+[3.084384] (ompl) StdoutLine: {'line': b'-- Up-to-date: /home/xm/final_ws/install/ompl/include/ompl-1.6/ompl/control/planners/syclop/Syclop.h\n'}
+[3.084407] (ompl) StdoutLine: {'line': b'-- Up-to-date: /home/xm/final_ws/install/ompl/include/ompl-1.6/ompl/control/planners/rrt\n'}
+[3.084431] (ompl) StdoutLine: {'line': b'-- Up-to-date: /home/xm/final_ws/install/ompl/include/ompl-1.6/ompl/control/planners/rrt/RRT.h\n'}
+[3.084455] (ompl) StdoutLine: {'line': b'-- Up-to-date: /home/xm/final_ws/install/ompl/include/ompl-1.6/ompl/control/planners/ltl\n'}
+[3.084479] (ompl) StdoutLine: {'line': b'-- Up-to-date: /home/xm/final_ws/install/ompl/include/ompl-1.6/ompl/control/planners/ltl/PropositionalDecomposition.h\n'}
+[3.084502] (ompl) StdoutLine: {'line': b'-- Up-to-date: /home/xm/final_ws/install/ompl/include/ompl-1.6/ompl/control/planners/ltl/Automaton.h\n'}
+[3.084526] (ompl) StdoutLine: {'line': b'-- Up-to-date: /home/xm/final_ws/install/ompl/include/ompl-1.6/ompl/control/planners/ltl/World.h\n'}
+[3.084672] (ompl) StdoutLine: {'line': b'-- Up-to-date: /home/xm/final_ws/install/ompl/include/ompl-1.6/ompl/control/planners/ltl/LTLSpaceInformation.h\n'}
+[3.084758] (ompl) StdoutLine: {'line': b'-- Up-to-date: /home/xm/final_ws/install/ompl/include/ompl-1.6/ompl/control/planners/ltl/ProductGraph.h\n'}
+[3.084788] (ompl) StdoutLine: {'line': b'-- Up-to-date: /home/xm/final_ws/install/ompl/include/ompl-1.6/ompl/control/planners/ltl/LTLProblemDefinition.h\n'}
+[3.084814] (ompl) StdoutLine: {'line': b'-- Up-to-date: /home/xm/final_ws/install/ompl/include/ompl-1.6/ompl/control/planners/ltl/LTLPlanner.h\n'}
+[3.084840] (ompl) StdoutLine: {'line': b'-- Up-to-date: /home/xm/final_ws/install/ompl/include/ompl-1.6/ompl/control/SpaceInformation.h\n'}
+[3.084865] (ompl) StdoutLine: {'line': b'-- Up-to-date: /home/xm/final_ws/install/ompl/include/ompl-1.6/ompl/control/ControlSampler.h\n'}
+[3.084890] (ompl) StdoutLine: {'line': b'-- Up-to-date: /home/xm/final_ws/install/ompl/include/ompl-1.6/ompl/control/SteeredControlSampler.h\n'}
+[3.084916] (ompl) StdoutLine: {'line': b'-- Up-to-date: /home/xm/final_ws/install/ompl/include/ompl-1.6/ompl/extensions\n'}
+[3.084942] (ompl) StdoutLine: {'line': b'-- Up-to-date: /home/xm/final_ws/install/ompl/include/ompl-1.6/ompl/extensions/ode\n'}
+[3.084967] (ompl) StdoutLine: {'line': b'-- Up-to-date: /home/xm/final_ws/install/ompl/include/ompl-1.6/ompl/extensions/ode/OpenDESimpleSetup.h\n'}
+[3.084992] (ompl) StdoutLine: {'line': b'-- Up-to-date: /home/xm/final_ws/install/ompl/include/ompl-1.6/ompl/extensions/ode/OpenDEStateValidityChecker.h\n'}
+[3.085016] (ompl) StdoutLine: {'line': b'-- Up-to-date: /home/xm/final_ws/install/ompl/include/ompl-1.6/ompl/extensions/ode/OpenDEControlSpace.h\n'}
+[3.085040] (ompl) StdoutLine: {'line': b'-- Up-to-date: /home/xm/final_ws/install/ompl/include/ompl-1.6/ompl/extensions/ode/OpenDEEnvironment.h\n'}
+[3.085064] (ompl) StdoutLine: {'line': b'-- Up-to-date: /home/xm/final_ws/install/ompl/include/ompl-1.6/ompl/extensions/ode/OpenDEStateSpace.h\n'}
+[3.085087] (ompl) StdoutLine: {'line': b'-- Up-to-date: /home/xm/final_ws/install/ompl/include/ompl-1.6/ompl/extensions/ode/OpenDEStatePropagator.h\n'}
+[3.085110] (ompl) StdoutLine: {'line': b'-- Up-to-date: /home/xm/final_ws/install/ompl/include/ompl-1.6/ompl/extensions/triangle\n'}
+[3.085134] (ompl) StdoutLine: {'line': b'-- Up-to-date: /home/xm/final_ws/install/ompl/include/ompl-1.6/ompl/extensions/triangle/PropositionalTriangularDecomposition.h\n'}
+[3.085159] (ompl) StdoutLine: {'line': b'-- Up-to-date: /home/xm/final_ws/install/ompl/include/ompl-1.6/ompl/extensions/triangle/TriangularDecomposition.h\n'}
+[3.085184] (ompl) StdoutLine: {'line': b'-- Up-to-date: /home/xm/final_ws/install/ompl/include/ompl-1.6/ompl/extensions/morse\n'}
+[3.085207] (ompl) StdoutLine: {'line': b'-- Up-to-date: /home/xm/final_ws/install/ompl/include/ompl-1.6/ompl/extensions/morse/MorseControlSpace.h\n'}
+[3.085230] (ompl) StdoutLine: {'line': b'-- Up-to-date: /home/xm/final_ws/install/ompl/include/ompl-1.6/ompl/extensions/morse/MorseProjection.h\n'}
+[3.085254] (ompl) StdoutLine: {'line': b'-- Up-to-date: /home/xm/final_ws/install/ompl/include/ompl-1.6/ompl/extensions/morse/MorseTerminationCondition.h\n'}
+[3.085284] (ompl) StdoutLine: {'line': b'-- Up-to-date: /home/xm/final_ws/install/ompl/include/ompl-1.6/ompl/extensions/morse/MorseGoal.h\n'}
+[3.085366] (ompl) StdoutLine: {'line': b'-- Up-to-date: /home/xm/final_ws/install/ompl/include/ompl-1.6/ompl/extensions/morse/MorseStateSpace.h\n'}
+[3.085414] (ompl) StdoutLine: {'line': b'-- Up-to-date: /home/xm/final_ws/install/ompl/include/ompl-1.6/ompl/extensions/morse/MorseStateValidityChecker.h\n'}
+[3.085443] (ompl) StdoutLine: {'line': b'-- Up-to-date: /home/xm/final_ws/install/ompl/include/ompl-1.6/ompl/extensions/morse/MorseEnvironment.h\n'}
+[3.091901] (ompl) StdoutLine: {'line': b'-- Up-to-date: /home/xm/final_ws/install/ompl/include/ompl-1.6/ompl/extensions/morse/MorseSimpleSetup.h\n'}
+[3.092236] (ompl) StdoutLine: {'line': b'-- Up-to-date: /home/xm/final_ws/install/ompl/include/ompl-1.6/ompl/extensions/morse/MorseStatePropagator.h\n'}
+[3.105332] (ompl) StdoutLine: {'line': b'-- Up-to-date: /home/xm/final_ws/install/ompl/include/ompl-1.6/ompl/config.h\n'}
+[3.105411] (ompl) StdoutLine: {'line': b'-- Up-to-date: /home/xm/final_ws/install/ompl/lib/libompl.so.1.6.0\n'}
+[3.105441] (ompl) StdoutLine: {'line': b'-- Up-to-date: /home/xm/final_ws/install/ompl/lib/libompl.so.17\n'}
+[3.105467] (ompl) StdoutLine: {'line': b'-- Up-to-date: /home/xm/final_ws/install/ompl/lib/libompl.so\n'}
+[3.105493] (ompl) StdoutLine: {'line': b'-- Up-to-date: /home/xm/final_ws/install/ompl/share/ompl/demos/KinematicChainPathPlot.py\n'}
+[3.105519] (ompl) StdoutLine: {'line': b'-- Up-to-date: /home/xm/final_ws/install/ompl/share/ompl/demos/OptimalPlanning.py\n'}
+[3.105544] (ompl) StdoutLine: {'line': b'-- Up-to-date: /home/xm/final_ws/install/ompl/share/ompl/demos/PlannerData.py\n'}
+[3.105568] (ompl) StdoutLine: {'line': b'-- Up-to-date: /home/xm/final_ws/install/ompl/share/ompl/demos/Point2DPlanning.py\n'}
+[3.105591] (ompl) StdoutLine: {'line': b'-- Up-to-date: /home/xm/final_ws/install/ompl/share/ompl/demos/RandomWalkPlanner.py\n'}
+[3.105616] (ompl) StdoutLine: {'line': b'-- Up-to-date: /home/xm/final_ws/install/ompl/share/ompl/demos/RigidBodyPlanning.py\n'}
+[3.105670] (ompl) StdoutLine: {'line': b'-- Up-to-date: /home/xm/final_ws/install/ompl/share/ompl/demos/RigidBodyPlanningWithControls.py\n'}
+[3.105713] (ompl) StdoutLine: {'line': b'-- Up-to-date: /home/xm/final_ws/install/ompl/share/ompl/demos/RigidBodyPlanningWithODESolverAndControls.py\n'}
+[3.105740] (ompl) StdoutLine: {'line': b'-- Up-to-date: /home/xm/final_ws/install/ompl/share/ompl/demos/StateSampling.py\n'}
+[3.105765] (ompl) StdoutLine: {'line': b'-- Up-to-date: /home/xm/final_ws/install/ompl/share/ompl/demos/CForestCircleGridBenchmark.cpp\n'}
+[3.105790] (ompl) StdoutLine: {'line': b'-- Up-to-date: /home/xm/final_ws/install/ompl/share/ompl/demos/Diagonal.cpp\n'}
+[3.105816] (ompl) StdoutLine: {'line': b'-- Up-to-date: /home/xm/final_ws/install/ompl/share/ompl/demos/GeometricCarPlanning.cpp\n'}
+[3.105841] (ompl) StdoutLine: {'line': b'-- Up-to-date: /home/xm/final_ws/install/ompl/share/ompl/demos/HybridSystemPlanning.cpp\n'}
+[3.110879] (ompl) StdoutLine: {'line': b'-- Up-to-date: /home/xm/final_ws/install/ompl/share/ompl/demos/HypercubeBenchmark.cpp\n'}
+[3.110972] (ompl) StdoutLine: {'line': b'-- Up-to-date: /home/xm/final_ws/install/ompl/share/ompl/demos/KinematicChainBenchmark.cpp\n'}
+[3.111010] (ompl) StdoutLine: {'line': b'-- Up-to-date: /home/xm/final_ws/install/ompl/share/ompl/demos/LTLWithTriangulation.cpp\n'}
+[3.111038] (ompl) StdoutLine: {'line': b'-- Up-to-date: /home/xm/final_ws/install/ompl/share/ompl/demos/OpenDERigidBodyPlanning.cpp\n'}
+[3.111065] (ompl) StdoutLine: {'line': b'-- Up-to-date: /home/xm/final_ws/install/ompl/share/ompl/demos/OptimalPlanning.cpp\n'}
+[3.111091] (ompl) StdoutLine: {'line': b'-- Up-to-date: /home/xm/final_ws/install/ompl/share/ompl/demos/PlannerData.cpp\n'}
+[3.116755] (ompl) StdoutLine: {'line': b'-- Up-to-date: /home/xm/final_ws/install/ompl/share/ompl/demos/PlannerProgressProperties.cpp\n'}
+[3.116847] (ompl) StdoutLine: {'line': b'-- Up-to-date: /home/xm/final_ws/install/ompl/share/ompl/demos/Point2DPlanning.cpp\n'}
+[3.116882] (ompl) StdoutLine: {'line': b'-- Up-to-date: /home/xm/final_ws/install/ompl/share/ompl/demos/RigidBodyPlanning.cpp\n'}
+[3.116909] (ompl) StdoutLine: {'line': b'-- Up-to-date: /home/xm/final_ws/install/ompl/share/ompl/demos/RigidBodyPlanningWithControls.cpp\n'}
+[3.116936] (ompl) StdoutLine: {'line': b'-- Up-to-date: /home/xm/final_ws/install/ompl/share/ompl/demos/RigidBodyPlanningWithIK.cpp\n'}
+[3.116962] (ompl) StdoutLine: {'line': b'-- Up-to-date: /home/xm/final_ws/install/ompl/share/ompl/demos/RigidBodyPlanningWithIntegrationAndControls.cpp\n'}
+[3.116988] (ompl) StdoutLine: {'line': b'-- Up-to-date: /home/xm/final_ws/install/ompl/share/ompl/demos/RigidBodyPlanningWithODESolverAndControls.cpp\n'}
+[3.117014] (ompl) StdoutLine: {'line': b'-- Up-to-date: /home/xm/final_ws/install/ompl/share/ompl/demos/SpaceTimePlanning.cpp\n'}
+[3.117039] (ompl) StdoutLine: {'line': b'-- Up-to-date: /home/xm/final_ws/install/ompl/share/ompl/demos/StateSampling.cpp\n'}
+[3.138007] (ompl) StdoutLine: {'line': b'-- Up-to-date: /home/xm/final_ws/install/ompl/share/ompl/demos/ThunderLightning.cpp\n'}
+[3.138050] (ompl) StdoutLine: {'line': b'-- Up-to-date: /home/xm/final_ws/install/ompl/share/ompl/demos/TriangulationDemo.cpp\n'}
+[3.138081] (ompl) StdoutLine: {'line': b'-- Up-to-date: /home/xm/final_ws/install/ompl/share/ompl/demos/Koules\n'}
+[3.138109] (ompl) StdoutLine: {'line': b'-- Up-to-date: /home/xm/final_ws/install/ompl/share/ompl/demos/Koules/KoulesSimulator.h\n'}
+[3.138143] (ompl) StdoutLine: {'line': b'-- Up-to-date: /home/xm/final_ws/install/ompl/share/ompl/demos/Koules/KoulesSetup.h\n'}
+[3.138169] (ompl) StdoutLine: {'line': b'-- Up-to-date: /home/xm/final_ws/install/ompl/share/ompl/demos/Koules/KoulesProjection.h\n'}
+[3.138194] (ompl) StdoutLine: {'line': b'-- Up-to-date: /home/xm/final_ws/install/ompl/share/ompl/demos/Koules/KoulesStateSpace.cpp\n'}
+[3.138217] (ompl) StdoutLine: {'line': b'-- Up-to-date: /home/xm/final_ws/install/ompl/share/ompl/demos/Koules/KoulesStateSpace.h\n'}
+[3.138240] (ompl) StdoutLine: {'line': b'-- Up-to-date: /home/xm/final_ws/install/ompl/share/ompl/demos/Koules/KoulesPlayback.py\n'}
+[3.138264] (ompl) StdoutLine: {'line': b'-- Up-to-date: /home/xm/final_ws/install/ompl/share/ompl/demos/Koules/KoulesDirectedControlSampler.cpp\n'}
+[3.138287] (ompl) StdoutLine: {'line': b'-- Up-to-date: /home/xm/final_ws/install/ompl/share/ompl/demos/Koules/KoulesSetup.cpp\n'}
+[3.138311] (ompl) StdoutLine: {'line': b'-- Up-to-date: /home/xm/final_ws/install/ompl/share/ompl/demos/Koules/KoulesControlSpace.cpp\n'}
+[3.138334] (ompl) StdoutLine: {'line': b'-- Up-to-date: /home/xm/final_ws/install/ompl/share/ompl/demos/Koules/KoulesControlSpace.h\n'}
+[3.138363] (ompl) StdoutLine: {'line': b'-- Up-to-date: /home/xm/final_ws/install/ompl/share/ompl/demos/Koules/KoulesSimulator.cpp\n'}
+[3.138388] (ompl) StdoutLine: {'line': b'-- Up-to-date: /home/xm/final_ws/install/ompl/share/ompl/demos/Koules/KoulesGoal.cpp\n'}
+[3.138412] (ompl) StdoutLine: {'line': b'-- Up-to-date: /home/xm/final_ws/install/ompl/share/ompl/demos/Koules/Koules.cpp\n'}
+[3.138436] (ompl) StdoutLine: {'line': b'-- Up-to-date: /home/xm/final_ws/install/ompl/share/ompl/demos/Koules/KoulesDirectedControlSampler.h\n'}
+[3.138459] (ompl) StdoutLine: {'line': b'-- Up-to-date: /home/xm/final_ws/install/ompl/share/ompl/demos/Koules/KoulesStatePropagator.cpp\n'}
+[3.138483] (ompl) StdoutLine: {'line': b'-- Up-to-date: /home/xm/final_ws/install/ompl/share/ompl/demos/Koules/KoulesStatePropagator.h\n'}
+[3.138506] (ompl) StdoutLine: {'line': b'-- Up-to-date: /home/xm/final_ws/install/ompl/share/ompl/demos/Koules/KoulesGoal.h\n'}
+[3.138529] (ompl) StdoutLine: {'line': b'-- Up-to-date: /home/xm/final_ws/install/ompl/share/ompl/demos/Koules/KoulesConfig.h\n'}
+[3.138552] (ompl) StdoutLine: {'line': b'-- Up-to-date: /home/xm/final_ws/install/ompl/share/ompl/demos/Koules/KoulesDecomposition.h\n'}
+[3.138575] (ompl) StdoutLine: {'line': b'-- Up-to-date: /home/xm/final_ws/install/ompl/share/ompl/demos/VFRRT\n'}
+[3.138598] (ompl) StdoutLine: {'line': b'-- Up-to-date: /home/xm/final_ws/install/ompl/share/ompl/demos/VFRRT/VectorFieldNonconservative.cpp\n'}
+[3.138622] (ompl) StdoutLine: {'line': b'-- Up-to-date: /home/xm/final_ws/install/ompl/share/ompl/demos/VFRRT/VectorFieldConservative.cpp\n'}
+[3.138644] (ompl) StdoutLine: {'line': b'-- Up-to-date: /home/xm/final_ws/install/ompl/share/ompl/demos/VFRRT/plotConservative.py\n'}
+[3.138667] (ompl) StdoutLine: {'line': b'-- Up-to-date: /home/xm/final_ws/install/ompl/share/ompl/demos/VFRRT/plotNonconservative.py\n'}
+[3.139982] (ompl) StdoutLine: {'line': b'-- Up-to-date: /home/xm/final_ws/install/ompl/bin/ompl_benchmark_statistics.py\n'}
+[3.145285] (-) TimerEvent: {}
+[3.153629] (ompl) StdoutLine: {'line': b'-- Up-to-date: /home/xm/final_ws/install/ompl/share/man/man1/ompl_benchmark_statistics.1\n'}
+[3.153757] (ompl) StdoutLine: {'line': b'-- Up-to-date: /home/xm/final_ws/install/ompl/share/man/man1/plannerarena.1\n'}
+[3.153821] (ompl) CommandEnded: {'returncode': 0}
+[3.153980] (openarm_control) StdoutLine: {'line': b'Installing openarm_control_node script to /home/xm/final_ws/install/openarm_control/lib/openarm_control\n'}
+[3.154039] (openarm_control) StdoutLine: {'line': b'Installing send_left_arm_goal script to /home/xm/final_ws/install/openarm_control/lib/openarm_control\n'}
+[3.154067] (openarm_control) StdoutLine: {'line': b"writing list of installed files to '/home/xm/final_ws/build/openarm_control/install.log'\n"}
+[3.154095] (openarm_control) CommandEnded: {'returncode': 0}
+[3.162971] (openarm_control) JobEnded: {'identifier': 'openarm_control', 'rc': 0}
+[3.246179] (-) TimerEvent: {}
+[3.353703] (-) TimerEvent: {}
+[3.454028] (-) TimerEvent: {}
+[3.556623] (-) TimerEvent: {}
+[3.617971] (ompl) JobEnded: {'identifier': 'ompl', 'rc': 0}
+[3.633414] (-) EventReactorShutdown: {}

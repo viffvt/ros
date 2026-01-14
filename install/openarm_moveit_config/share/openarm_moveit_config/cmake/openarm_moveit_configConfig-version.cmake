@@ -1,0 +1,1 @@
+/home/xm/final_ws/build/openarm_moveit_config/ament_cmake_core/openarm_moveit_configConfig-version.cmake

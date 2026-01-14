@@ -1,0 +1,38 @@
+[0.215s] Invoking command in '/home/xm/final_ws/build/openarm_hardware': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/xm/final_ws/install/openarm_control:/opt/ros/humble /usr/bin/cmake --build /home/xm/final_ws/build/openarm_hardware -- -j6 -l6
+[0.305s] [ 25%] Built target gmock
+[0.306s] [ 41%] Built target gmock_main
+[0.307s] [ 83%] Built target openarm_hardware
+[0.329s] [100%] Built target test_openarm_hardware
+[0.460s] Invoked command in '/home/xm/final_ws/build/openarm_hardware' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/xm/final_ws/install/openarm_control:/opt/ros/humble /usr/bin/cmake --build /home/xm/final_ws/build/openarm_hardware -- -j6 -l6
+[0.733s] Invoking command in '/home/xm/final_ws/build/openarm_hardware': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/xm/final_ws/install/openarm_control:/opt/ros/humble /usr/bin/cmake --install /home/xm/final_ws/build/openarm_hardware
+[0.809s] -- Install configuration: ""
+[0.809s] -- Execute custom install script
+[0.809s] -- Up-to-date symlink: /home/xm/final_ws/install/openarm_hardware/share/openarm_hardware//openarm_hardware.xml
+[0.809s] -- Up-to-date symlink: /home/xm/final_ws/install/openarm_hardware/lib/libopenarm_hardware.so
+[0.810s] -- Up-to-date symlink: /home/xm/final_ws/install/openarm_hardware/include/openarm_hardware/canbus.hpp
+[0.810s] -- Up-to-date symlink: /home/xm/final_ws/install/openarm_hardware/include/openarm_hardware/motor.hpp
+[0.810s] -- Up-to-date symlink: /home/xm/final_ws/install/openarm_hardware/include/openarm_hardware/motor_control.hpp
+[0.810s] -- Up-to-date symlink: /home/xm/final_ws/install/openarm_hardware/include/openarm_hardware/openarm_hardware.hpp
+[0.810s] -- Up-to-date symlink: /home/xm/final_ws/install/openarm_hardware/include/openarm_hardware/visibility_control.h
+[0.810s] -- Up-to-date symlink: /home/xm/final_ws/install/openarm_hardware/share/openarm_hardware/environment/library_path.sh
+[0.810s] -- Up-to-date symlink: /home/xm/final_ws/install/openarm_hardware/share/openarm_hardware/environment/library_path.dsv
+[0.810s] -- Up-to-date symlink: /home/xm/final_ws/install/openarm_hardware/share/ament_index/resource_index/package_run_dependencies/openarm_hardware
+[0.810s] -- Up-to-date symlink: /home/xm/final_ws/install/openarm_hardware/share/ament_index/resource_index/parent_prefix_path/openarm_hardware
+[0.810s] -- Up-to-date symlink: /home/xm/final_ws/install/openarm_hardware/share/openarm_hardware/environment/ament_prefix_path.sh
+[0.810s] -- Up-to-date symlink: /home/xm/final_ws/install/openarm_hardware/share/openarm_hardware/environment/ament_prefix_path.dsv
+[0.810s] -- Up-to-date symlink: /home/xm/final_ws/install/openarm_hardware/share/openarm_hardware/environment/path.sh
+[0.810s] -- Up-to-date symlink: /home/xm/final_ws/install/openarm_hardware/share/openarm_hardware/environment/path.dsv
+[0.810s] -- Up-to-date symlink: /home/xm/final_ws/install/openarm_hardware/share/openarm_hardware/local_setup.bash
+[0.810s] -- Up-to-date symlink: /home/xm/final_ws/install/openarm_hardware/share/openarm_hardware/local_setup.sh
+[0.811s] -- Up-to-date symlink: /home/xm/final_ws/install/openarm_hardware/share/openarm_hardware/local_setup.zsh
+[0.811s] -- Up-to-date symlink: /home/xm/final_ws/install/openarm_hardware/share/openarm_hardware/local_setup.dsv
+[0.811s] -- Symlinking: /home/xm/final_ws/install/openarm_hardware/share/openarm_hardware/package.dsv
+[0.811s] -- Up-to-date symlink: /home/xm/final_ws/install/openarm_hardware/share/ament_index/resource_index/packages/openarm_hardware
+[0.811s] -- Up-to-date symlink: /home/xm/final_ws/install/openarm_hardware/share/ament_index/resource_index/hardware_interface__pluginlib__plugin/openarm_hardware
+[0.811s] -- Up-to-date symlink: /home/xm/final_ws/install/openarm_hardware/share/openarm_hardware/cmake/ament_cmake_export_include_directories-extras.cmake
+[0.811s] -- Up-to-date symlink: /home/xm/final_ws/install/openarm_hardware/share/openarm_hardware/cmake/ament_cmake_export_libraries-extras.cmake
+[0.811s] -- Up-to-date symlink: /home/xm/final_ws/install/openarm_hardware/share/openarm_hardware/cmake/ament_cmake_export_dependencies-extras.cmake
+[0.811s] -- Up-to-date symlink: /home/xm/final_ws/install/openarm_hardware/share/openarm_hardware/cmake/openarm_hardwareConfig.cmake
+[0.811s] -- Up-to-date symlink: /home/xm/final_ws/install/openarm_hardware/share/openarm_hardware/cmake/openarm_hardwareConfig-version.cmake
+[0.811s] -- Up-to-date symlink: /home/xm/final_ws/install/openarm_hardware/share/openarm_hardware/package.xml
+[0.927s] Invoked command in '/home/xm/final_ws/build/openarm_hardware' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/xm/final_ws/install/openarm_control:/opt/ros/humble /usr/bin/cmake --install /home/xm/final_ws/build/openarm_hardware

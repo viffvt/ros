@@ -1,0 +1,1 @@
+/home/xm/final_ws/src/openarm_moveit_config/launch/demo.launch.py

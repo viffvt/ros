@@ -1,0 +1,26 @@
+[0.171s] Invoking command in '/home/xm/final_ws/build/openarm_bringup': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/xm/final_ws/install/openarm_control:/opt/ros/humble /usr/bin/cmake --build /home/xm/final_ws/build/openarm_bringup -- -j6 -l6
+[0.509s] Invoked command in '/home/xm/final_ws/build/openarm_bringup' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/xm/final_ws/install/openarm_control:/opt/ros/humble /usr/bin/cmake --build /home/xm/final_ws/build/openarm_bringup -- -j6 -l6
+[0.632s] Invoking command in '/home/xm/final_ws/build/openarm_bringup': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/xm/final_ws/install/openarm_control:/opt/ros/humble /usr/bin/cmake --install /home/xm/final_ws/build/openarm_bringup
+[0.727s] -- Install configuration: ""
+[0.727s] -- Execute custom install script
+[0.727s] -- Up-to-date symlink: /home/xm/final_ws/install/openarm_bringup/share/openarm_bringup/launch/openarm.bimanual.launch.py
+[0.728s] -- Up-to-date symlink: /home/xm/final_ws/install/openarm_bringup/share/openarm_bringup/launch/openarm.launch.py
+[0.728s] -- Up-to-date symlink: /home/xm/final_ws/install/openarm_bringup/share/openarm_bringup/config/v10_controllers/openarm_v10_bimanual_controllers.yaml
+[0.728s] -- Up-to-date symlink: /home/xm/final_ws/install/openarm_bringup/share/openarm_bringup/config/v10_controllers/openarm_v10_bimanual_controllers_wildcard.yaml
+[0.728s] -- Up-to-date symlink: /home/xm/final_ws/install/openarm_bringup/share/openarm_bringup/config/v10_controllers/openarm_v10_controllers.yaml
+[0.728s] -- Up-to-date symlink: /home/xm/final_ws/install/openarm_bringup/share/ament_index/resource_index/package_run_dependencies/openarm_bringup
+[0.728s] -- Up-to-date symlink: /home/xm/final_ws/install/openarm_bringup/share/ament_index/resource_index/parent_prefix_path/openarm_bringup
+[0.728s] -- Up-to-date symlink: /home/xm/final_ws/install/openarm_bringup/share/openarm_bringup/environment/ament_prefix_path.sh
+[0.728s] -- Up-to-date symlink: /home/xm/final_ws/install/openarm_bringup/share/openarm_bringup/environment/ament_prefix_path.dsv
+[0.732s] -- Up-to-date symlink: /home/xm/final_ws/install/openarm_bringup/share/openarm_bringup/environment/path.sh
+[0.732s] -- Up-to-date symlink: /home/xm/final_ws/install/openarm_bringup/share/openarm_bringup/environment/path.dsv
+[0.732s] -- Up-to-date symlink: /home/xm/final_ws/install/openarm_bringup/share/openarm_bringup/local_setup.bash
+[0.732s] -- Up-to-date symlink: /home/xm/final_ws/install/openarm_bringup/share/openarm_bringup/local_setup.sh
+[0.732s] -- Up-to-date symlink: /home/xm/final_ws/install/openarm_bringup/share/openarm_bringup/local_setup.zsh
+[0.732s] -- Up-to-date symlink: /home/xm/final_ws/install/openarm_bringup/share/openarm_bringup/local_setup.dsv
+[0.732s] -- Symlinking: /home/xm/final_ws/install/openarm_bringup/share/openarm_bringup/package.dsv
+[0.732s] -- Up-to-date symlink: /home/xm/final_ws/install/openarm_bringup/share/ament_index/resource_index/packages/openarm_bringup
+[0.732s] -- Up-to-date symlink: /home/xm/final_ws/install/openarm_bringup/share/openarm_bringup/cmake/openarm_bringupConfig.cmake
+[0.732s] -- Up-to-date symlink: /home/xm/final_ws/install/openarm_bringup/share/openarm_bringup/cmake/openarm_bringupConfig-version.cmake
+[0.732s] -- Up-to-date symlink: /home/xm/final_ws/install/openarm_bringup/share/openarm_bringup/package.xml
+[0.743s] Invoked command in '/home/xm/final_ws/build/openarm_bringup' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/xm/final_ws/install/openarm_control:/opt/ros/humble /usr/bin/cmake --install /home/xm/final_ws/build/openarm_bringup

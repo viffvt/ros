@@ -1,0 +1,1 @@
+/home/xm/final_ws/src/openarm_moveit_config/launch/spawn_controllers.launch.py
